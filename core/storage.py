@@ -85,13 +85,47 @@ class PlayerStore:
             self._data[user_id].update(kwargs)
             self._save()
 
-    def add_exp(self, user_id: str, amount: int) -> int:
-        """增加经验，返回新经验值."""
+    def add_material(self, user_id: str, material: str, count: int):
+        """增加材料到背包."""
         if user_id in self._data:
-            self._data[user_id]["exp"] += amount
+            inv = self._data[user_id].get("inventory") or {}
+            inv[material] = inv.get(material, 0) + count
+            self._data[user_id]["inventory"] = inv
             self._save()
-            return self._data[user_id]["exp"]
-        return 0
+
+    def use_material_record(self, user_id: str, material: str) -> dict:
+        """扣减材料库存，更新使用记录."""
+        if user_id not in self._data:
+            return {}
+        inv = self._data[user_id].get("inventory") or {}
+        if inv.get(material, 0) <= 0:
+            return {}
+        inv[material] -= 1
+        if inv[material] == 0:
+            del inv[material]
+
+        usage = self._data[user_id].get("material_usage") or {}
+        today = time.strftime("%Y-%m-%d")
+        entry = usage.get(material, {})
+        if entry.get("date") != today:
+            entry = {"date": today, "count": 0, "last_use": 0}
+        entry["count"] += 1
+        entry["last_use"] = time.time()
+        usage[material] = entry
+        self._data[user_id]["material_usage"] = usage
+        self._save()
+        return entry
+
+    def get_material_usage(self, user_id: str, material: str) -> dict:
+        """获取材料今日使用记录."""
+        if user_id not in self._data:
+            return {"date": "", "count": 0, "last_use": 0}
+        usage = self._data[user_id].get("material_usage") or {}
+        entry = usage.get(material, {})
+        today = time.strftime("%Y-%m-%d")
+        if entry.get("date") != today:
+            return {"date": today, "count": 0, "last_use": 0}
+        return entry
 
     def get_all_players(self) -> list[dict]:
         """获取所有玩家，按经验降序."""

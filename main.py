@@ -198,6 +198,7 @@ class ImmortalPlugin(Star):
             "【冒险家协会】",
             "冒险家协会 — 查看可接任务等级与示例",
             "做任务 — 赚灵力与材料（冷却 30 分钟）",
+            "使用材料 <名> — 服用材料（每样有冷却与次数）",
             "【职业体系】",
             "剑士：剑士→剑客→大剑客→剑尊→剑魔",
             "　→剑鬼→剑尊→剑仙→剑神",
@@ -427,3 +428,116 @@ class ImmortalPlugin(Star):
         yield event.image_result(
             render_text_card("🏆 修仙排行榜", lines)
         )
+
+    # ---------------- 材料使用 ----------------
+
+    @filter.command("使用材料", alias={"使用", "服用"})
+    async def cmd_use_material(self, event: AstrMessageEvent, raw: str = ""):
+        """使用背包里的材料，获得灵力或副作用."""
+        user_id = str(event.get_sender_id())
+        if not self.store.has_player(user_id):
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+
+        material_name = (raw or "").strip()
+        if not material_name:
+            # 列出背包可用的材料
+            player = self.store.get_player(user_id)
+            inv = player.get("inventory") or {}
+            if not inv:
+                yield event.plain_result("背包是空的，先去做任务获取材料吧。")
+                return
+            lines = ["【可用材料】"]
+            for name, count in list(inv.items())[:15]:
+                info = self.materials.get(name, {})
+                lines.append(f"　· {name} ×{count}（{info.get('rarity', '')} · +{info.get('effect_value', 0)} 灵力）")
+            lines.append("发送 使用材料 <材料名> 使用")
+            yield event.image_result(render_text_card("🎒 我的背包", lines))
+            return
+
+        # 检查材料是否存在
+        mat_info = self.materials.get(material_name)
+        if not mat_info:
+            yield event.plain_result(f"没有这种材料：{material_name}")
+            return
+
+        player = self.store.get_player(user_id)
+        inv = player.get("inventory") or {}
+        if inv.get(material_name, 0) <= 0:
+            yield event.plain_result(f"你背包里没有 {material_name}。")
+            return
+
+        # 检查使用次数限制
+        usage = self.store.get_material_usage(user_id, material_name)
+        max_uses = mat_info.get("max_daily_uses", 5)
+        if usage["count"] >= max_uses:
+            yield event.plain_result(
+                f"{material_name} 今日已使用 {max_uses} 次，再多身体会吃不消。"
+            )
+            return
+
+        # 检查冷却时间
+        now = time.time()
+        last_use = usage.get("last_use", 0)
+        cooldown_s = mat_info.get("cooldown_minutes", 30) * 60
+        if last_use and now - last_use < cooldown_s:
+            left = int(cooldown_s - (now - last_use))
+            yield event.plain_result(
+                f"{material_name} 冷却中，还需 {left // 60} 分 {left % 60} 秒。"
+            )
+            return
+
+        # 判断是否过量副作用（使用次数达到上限时，有 30% 概率副作用）
+        side_effect = None
+        penalty = 0
+        if usage["count"] >= max_uses * 0.6 and random.random() < 0.3:
+            side_effect = mat_info.get("overdose_side_effect", "")
+            penalty = mat_info.get("overdose_penalty", 0)
+
+        if side_effect:
+            # 副作用
+            cur = player.get("spirit", 0)
+            new_spirit = max(0, cur - penalty)
+            self.store.update_player(user_id, spirit=new_spirit)
+            self.store.use_material_record(user_id, material_name)
+            inv[material_name] -= 1
+            if inv[material_name] == 0:
+                del inv[material_name]
+            self.store.update_player(user_id, inventory=inv)
+
+            yield event.image_result(
+                render_text_card(
+                    f"⚠️ 服用 {material_name} · 副作用",
+                    [
+                        "过量服用引发副作用：",
+                        side_effect,
+                        f"灵力变化：-{penalty}",
+                        f"当前灵力：{new_spirit}",
+                    ],
+                    accent_lines=[f"灵力变化：-{penalty}"],
+                )
+            )
+        else:
+            # 正常使用
+            gain = mat_info.get("effect_value", 20)
+            cur = player.get("spirit", 0)
+            new_spirit = cur + gain
+            self.store.update_player(user_id, spirit=new_spirit)
+            self.store.use_material_record(user_id, material_name)
+            inv[material_name] -= 1
+            if inv[material_name] == 0:
+                del inv[material_name]
+            self.store.update_player(user_id, inventory=inv)
+
+            yield event.image_result(
+                render_text_card(
+                    f"✨ 服用 {material_name}",
+                    [
+                        f"种类：{mat_info.get('rarity', '')} · {mat_info.get('category', '')}",
+                        f"作用：吸收灵力 {gain} 点",
+                        f"今日已用：{usage['count'] + 1}/{max_uses} 次",
+                        f"当前灵力：{new_spirit}",
+                    ],
+                    accent_lines=[f"作用：吸收灵力 {gain} 点"],
+                )
+            )
