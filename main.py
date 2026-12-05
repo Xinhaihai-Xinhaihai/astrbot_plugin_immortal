@@ -531,11 +531,8 @@ class ImmortalPlugin(Star):
             cur = player.get("spirit", 0)
             new_spirit = max(0, cur - penalty)
             self.store.update_player(user_id, spirit=new_spirit)
+            # use_material_record 内部已扣库存并记录用量
             self.store.use_material_record(user_id, material_name)
-            inv[material_name] -= 1
-            if inv[material_name] == 0:
-                del inv[material_name]
-            self.store.update_player(user_id, inventory=inv)
 
             yield event.image_result(
                 render_text_card(
@@ -555,11 +552,8 @@ class ImmortalPlugin(Star):
             cur = player.get("spirit", 0)
             new_spirit = cur + gain
             self.store.update_player(user_id, spirit=new_spirit)
+            # use_material_record 内部已扣库存并记录用量
             self.store.use_material_record(user_id, material_name)
-            inv[material_name] -= 1
-            if inv[material_name] == 0:
-                del inv[material_name]
-            self.store.update_player(user_id, inventory=inv)
 
             yield event.image_result(
                 render_text_card(
