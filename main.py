@@ -64,6 +64,21 @@ class ImmortalPlugin(Star):
         """可接任务的等级范围：当前级与低一级（不跨级、不接低两级及以下）."""
         return [lv for lv in (level, level - 1) if lv >= 1]
 
+    def _render_intro(self, death_reason: str) -> str:
+        """转世故事开场渲染."""
+        return render_text_card(
+            "转世",
+            [
+                "你上一世：",
+                death_reason,
+                "",
+                "如今你转世来到了洛普西斯大陆，",
+                "这是一个剑与魔法的世界。",
+                "",
+                "你是否愿意在此大陆开启你的传奇之旅？",
+            ],
+        )
+
     def _render_status(self, player: dict) -> str:
         """把玩家状态渲染成图片，返回路径."""
         levels = self._get_class_levels(player["char_class"])
@@ -200,10 +215,12 @@ class ImmortalPlugin(Star):
             "做任务 — 赚灵力与材料（冷却 30 分钟）",
             "使用材料 <名> — 服用材料（每样有冷却与次数）",
             "【职业体系】",
-            "剑士：剑士→剑客→大剑客→剑尊→剑魔",
-            "　→剑鬼→剑尊→剑仙→剑神",
-            "法师：法士→法师→大法师→法尊→法魔",
-            "　→法鬼→法尊→法仙→魔导师",
+            "剑士系（9 级）：",
+            "　剑士 → 剑客 → 大剑客 → 剑尊",
+            "　→ 剑魔 → 剑鬼 → 剑尊 → 剑仙 → 剑神",
+            "法师系（9 级）：",
+            "　法士 → 法师 → 大法师 → 法尊",
+            "　→ 法魔 → 法鬼 → 法尊 → 法仙 → 魔导师",
             "【元素】火 水 木 土 风 光 暗 冰 雷",
         ]
         yield event.image_result(
