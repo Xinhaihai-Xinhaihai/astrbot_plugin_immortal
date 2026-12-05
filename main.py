@@ -46,9 +46,18 @@ class ImmortalPlugin(Star):
     # ---------------- 内部工具 ----------------
 
     def _get_class_levels(self, char_class: str) -> list[dict]:
+        """按职业名匹配等级表。玩家存的是 剑士/魔法师，数据里是 剑士系/法师系."""
+        # 前缀匹配（剑士 -> 剑士系）
         for cls in self.classes:
             if cls["name"].startswith(char_class):
                 return cls["levels"]
+        # 特例：魔法师 -> 法师系
+        alias = {"魔法师": "法师系", "剑士": "剑士系"}
+        target = alias.get(char_class)
+        if target:
+            for cls in self.classes:
+                if cls["name"] == target:
+                    return cls["levels"]
         return []
 
     def _get_level_info(self, char_class: str, level: int) -> dict | None:
