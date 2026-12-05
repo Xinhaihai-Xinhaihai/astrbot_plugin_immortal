@@ -1,0 +1,98 @@
+"""修仙数据存储：玩家状态持久化."""
+
+from __future__ import annotations
+
+import json
+import time
+from pathlib import Path
+
+
+class PlayerStore:
+    """玩家状态存储，JSON 持久化."""
+
+    def __init__(self, path: Path):
+        self.path = Path(path)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self._data: dict = {}
+        self._load()
+
+    def _load(self):
+        try:
+            if self.path.exists():
+                self._data = json.loads(self.path.read_text(encoding="utf-8"))
+        except Exception as e:
+            import logging
+            logging.warning(f"[immortal] 加载失败: {e}")
+            self._data = {}
+
+    def _save(self):
+        try:
+            self.path.write_text(
+                json.dumps(self._data, ensure_ascii=False, indent=2), encoding="utf-8"
+            )
+        except Exception as e:
+            import logging
+            logging.warning(f"[immortal] 保存失败: {e}")
+
+    def get_player(self, user_id: str) -> dict | None:
+        """获取玩家状态."""
+        return self._data.get(user_id)
+
+    def create_player(self, user_id: str, nickname: str, death_reason_idx: int,
+                      element: str, char_class: str) -> dict:
+        """创建新玩家."""
+        player = {
+            "user_id": user_id,
+            "nickname": nickname,
+            "death_reason_idx": death_reason_idx,
+            "element": element,
+            "char_class": char_class,
+            "level": 1,
+            "spirit": 0,
+            "created_at": time.time(),
+            "last_mediate": 0,
+            "last_explore": 0,
+            "inventory": {},
+        }
+        self._data[user_id] = player
+        self._save()
+        return player
+
+    def set_pending(self, user_id: str, death_reason_idx: int, element: str):
+        """存储待选职业的临时数据."""
+        self._data[user_id] = {
+            "_pending": True,
+            "_pending_death_reason": death_reason_idx,
+            "_pending_element": element,
+        }
+        self._save()
+
+    def get_pending(self, user_id: str) -> dict | None:
+        """获取待创建的临时数据."""
+        data = self._data.get(user_id)
+        if data and data.get("_pending"):
+            return data
+        return None
+
+    def has_player(self, user_id: str) -> bool:
+        """检查是否已创建角色（非 pending 状态）."""
+        data = self._data.get(user_id)
+        return bool(data and not data.get("_pending"))
+
+    def update_player(self, user_id: str, **kwargs):
+        """更新玩家字段."""
+        if user_id in self._data:
+            self._data[user_id].update(kwargs)
+            self._save()
+
+    def add_exp(self, user_id: str, amount: int) -> int:
+        """增加经验，返回新经验值."""
+        if user_id in self._data:
+            self._data[user_id]["exp"] += amount
+            self._save()
+            return self._data[user_id]["exp"]
+        return 0
+
+    def get_all_players(self) -> list[dict]:
+        """获取所有玩家，按经验降序."""
+        return sorted(self._data.values(), key=lambda p: p.get("exp", 0), reverse=True)
