@@ -193,7 +193,7 @@ class ImmortalPlugin(Star):
         el = self._element_info(player["element"])
 
         yield event.image_result(
-            self._render_status(player, extra_title="✨ 觉醒")
+            self._render_status(player)
         ).message(f"你选择了 {raw} 之路，元素特性：{el.get('desc', '')}。发送 `修仙菜单` 查看所有玩法。")
 
     # ---------------- 菜单 ----------------
