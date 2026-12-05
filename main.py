@@ -8,9 +8,11 @@ import time
 from pathlib import Path
 
 from astrbot.api import logger
-from astrbot.api.event import AstrMessageEvent, filter
+from astrbot.api.event import AstrMessageEvent, MessageChain, filter
 from astrbot.api.star import Context, Star, StarTools
+from astrbot.api.message_components import Plain
 
+from .core.render import render_text_card
 from .core.storage import PlayerStore
 
 # 冷却时间（秒）
@@ -62,6 +64,40 @@ class ImmortalPlugin(Star):
         """可接任务的等级范围：当前级与低一级（不跨级、不接低两级及以下）."""
         return [lv for lv in (level, level - 1) if lv >= 1]
 
+    def _render_status(self, player: dict) -> str:
+        """把玩家状态渲染成图片，返回路径."""
+        levels = self._get_class_levels(player["char_class"])
+        level = player.get("level", 1)
+        info = levels[level - 1] if 0 < level <= len(levels) else {}
+        next_info = levels[level] if level < len(levels) else None
+
+        spirit = player.get("spirit", 0)
+        lines = [
+            f"职业：{player['char_class']} {info.get('name', '')}（Lv.{level}）",
+            f"元素：{player['element']}",
+        ]
+
+        if next_info:
+            lines.append(f"灵力：{spirit} / {next_info['spirit']}")
+            lines.append(f"下一级：{next_info['name']}（需 {next_info['spirit']} 灵力）")
+        else:
+            lines.append(f"灵力：{spirit}")
+            lines.append("已达此职业最高境界")
+
+        inv = player.get("inventory") or {}
+        if inv:
+            items = "、".join(f"{k}×{v}" for k, v in list(inv.items())[:5])
+            if len(inv) > 5:
+                items += f" 等 {len(inv)} 种"
+            lines.append("【材料】")
+            lines.append(items)
+
+        lines.append("【前世】")
+        lines.append(self.death_reasons[player.get("death_reason_idx", 0)])
+
+        title = f"{player['nickname']} 的修仙状态"
+        return render_text_card(title, lines)
+
     def _format_player_status(self, player: dict) -> str:
         element_info = self._element_info(player["element"])
         element_emoji = element_info.get("emoji", "")
@@ -104,7 +140,7 @@ class ImmortalPlugin(Star):
 
         if self.store.has_player(user_id):
             player = self.store.get_player(user_id)
-            yield event.plain_result(f"你已经在这片大陆上了！\n\n{self._format_player_status(player)}")
+            yield event.image_result(self._render_status(player)).message("你已经在这片大陆上了！")
             return
 
         death_reason_idx = random.randint(0, len(self.death_reasons) - 1)
@@ -112,13 +148,8 @@ class ImmortalPlugin(Star):
         element = random.choice(self.elements)
         self.store.set_pending(user_id, death_reason_idx, element["name"])
 
-        yield event.plain_result(
-            f"🌙 **转世**\n\n"
-            f"你上一世：{death_reason}\n\n"
-            f"如今你转世来到了**洛普西斯大陆**，\n"
-            f"这是一个剑与魔法的世界。\n\n"
-            f"你是否愿意在此大陆开启你的传奇之旅？\n\n"
-            f"发送 `选择职业 剑士` 或 `选择职业 魔法师` 开始你的旅程！"
+        yield event.image_result(self._render_intro(death_reason)).message(
+            "发送 `选择职业 剑士` 或 `选择职业 魔法师` 开始你的旅程！"
         )
 
     @filter.command("选择职业", alias={"选职业"})
@@ -146,46 +177,36 @@ class ImmortalPlugin(Star):
         )
         el = self._element_info(player["element"])
 
-        yield event.plain_result(
-            f"✨ **觉醒**\n\n"
-            f"你选择了 **{raw}** 之路，觉醒了 **{player['element']}** 元素亲和。\n"
-            f"元素特性：{el.get('desc', '')}\n\n"
-            f"═══════════════════\n"
-            f"{self._format_player_status(player)}\n\n"
-            f"发送 `修仙菜单` 查看所有玩法。"
-        )
+        yield event.image_result(
+            self._render_status(player, extra_title="✨ 觉醒")
+        ).message(f"你选择了 {raw} 之路，元素特性：{el.get('desc', '')}。发送 `修仙菜单` 查看所有玩法。")
 
     # ---------------- 菜单 ----------------
 
     @filter.command("修仙菜单", alias={"修仙帮助", "修仙说明"})
     async def cmd_menu(self, event: AstrMessageEvent):
         """修仙插件功能一览."""
-        yield event.plain_result(
-            "📜 **洛普西斯大陆 · 修仙指南**\n"
-            "═══════════════════\n"
-            "【角色】\n"
-            "`开始修仙` 转世投胎，随机前世与元素\n"
-            "`选择职业 剑士/魔法师` 选定职业正式启程\n"
-            "`我的修为` 查看境界、灵力、材料、前世\n"
-            "`修仙排行榜` 全服境界排行\n\n"
-            "【修炼】\n"
-            "`打坐` 静坐引元素入体，获得灵力\n"
-            "　└ 冷却 10 分钟\n"
-            "`突破` 灵力达标后冲击下一境界\n"
-            "　└ 越往上成功率越低，失败会掉灵力\n\n"
-            "【冒险家协会】\n"
-            "`冒险家协会` 查看当前可接的任务等级与示例\n"
-            "`做任务` 随机接取一个任务，赚灵力与材料\n"
-            "　└ 只接本等级和低一级的任务，不能跨级\n"
-            "　└ 冷却 30 分钟\n\n"
-            "【职业体系】\n"
-            "剑士：剑士→剑客→大剑客→剑尊→剑魔\n"
-            "　　　→剑鬼→剑尊→剑仙→剑神\n"
-            "法师：法士→法师→大法师→法尊→法魔\n"
-            "　　　→法鬼→法尊→法仙→魔导师\n\n"
-            "【元素】火 水 木 土 风 光 暗 冰 雷\n"
-            "═══════════════════\n"
-            "发送上述任一命令开始你的传奇之旅！"
+        body = [
+            "【角色】",
+            "开始修仙 — 转世投胎，随机前世与元素",
+            "选择职业 剑士/魔法师 — 正式启程",
+            "我的修为 — 查看境界、灵力、材料、前世",
+            "修仙排行榜 — 全服境界排行",
+            "【修炼】",
+            "打坐 — 获得灵力（冷却 10 分钟）",
+            "突破 — 冲击下一境界，成功率越往上越低",
+            "【冒险家协会】",
+            "冒险家协会 — 查看可接任务等级与示例",
+            "做任务 — 赚灵力与材料（冷却 30 分钟）",
+            "【职业体系】",
+            "剑士：剑士→剑客→大剑客→剑尊→剑魔",
+            "　→剑鬼→剑尊→剑仙→剑神",
+            "法师：法士→法师→大法师→法尊→法魔",
+            "　→法鬼→法尊→法仙→魔导师",
+            "【元素】火 水 木 土 风 光 暗 冰 雷",
+        ]
+        yield event.image_result(
+            render_text_card("洛普西斯大陆 · 修仙指南", body)
         )
 
     @filter.command("我的修为", alias={"修为"})
@@ -195,7 +216,8 @@ class ImmortalPlugin(Star):
         if not self.store.has_player(user_id):
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
             return
-        yield event.plain_result(self._format_player_status(self.store.get_player(user_id)))
+        player = self.store.get_player(user_id)
+        yield event.image_result(self._render_status(player))
 
     # ---------------- 修炼 ----------------
 
@@ -218,12 +240,16 @@ class ImmortalPlugin(Star):
         new_spirit = player.get("spirit", 0) + spirit_gain
         self.store.update_player(user_id, spirit=new_spirit, last_mediate=now)
 
-        el = self._element_info(player["element"])
-        yield event.plain_result(
-            f"🧘 打坐修炼...\n\n"
-            f"你静坐调息，引导 {el.get('emoji', '')} {player['element']} 元素入体，\n"
-            f"获得 **{spirit_gain}** 点灵力。\n\n"
-            f"当前灵力：{new_spirit}"
+        yield event.image_result(
+            render_text_card(
+                "打坐修炼",
+                [
+                    f"你静坐调息，引导 {player['element']} 元素入体",
+                    f"获得灵力：+{spirit_gain}",
+                    f"当前灵力：{new_spirit}",
+                ],
+                accent_lines=[f"获得灵力：+{spirit_gain}"],
+            )
         )
 
     @filter.command("突破", alias={"升级"})
@@ -255,22 +281,32 @@ class ImmortalPlugin(Star):
 
         if random.random() < rate:
             self.store.update_player(user_id, spirit=cur - need, level=level + 1)
-            yield event.plain_result(
-                f"🌟 **突破成功！**\n\n"
-                f"你成功突破到 **{next_info['name']}** (Lv.{level + 1})！\n\n"
-                f"消耗灵力：{need}\n剩余灵力：{cur - need}\n\n"
-                f"继续修炼，向着更高的境界迈进！"
+            yield event.image_result(
+                render_text_card(
+                    "🌟 突破成功",
+                    [
+                        f"你成功突破到 {next_info['name']}（Lv.{level + 1}）",
+                        f"消耗灵力：{need}",
+                        f"剩余灵力：{cur - need}",
+                        "继续修炼，向着更高的境界迈进！",
+                    ],
+                )
             )
         else:
             lost = int(need * self.break_config["fail_penalty"])
             new_spirit = max(0, cur - lost)
             self.store.update_player(user_id, spirit=new_spirit)
-            yield event.plain_result(
-                f"💥 **突破失败！**\n\n"
-                f"你尝试突破到 **{next_info['name']}**，\n"
-                f"但灵力失控，反噬自身。\n\n"
-                f"灵力倒退：{lost}\n当前灵力：{new_spirit}\n\n"
-                f"不要气馁，继续修炼！"
+            yield event.image_result(
+                render_text_card(
+                    "💥 突破失败",
+                    [
+                        f"你尝试突破到 {next_info['name']}",
+                        "但灵力失控，反噬自身",
+                        f"灵力倒退：{lost}",
+                        f"当前灵力：{new_spirit}",
+                        "不要气馁，继续修炼",
+                    ],
+                )
             )
 
     # ---------------- 冒险家协会 ----------------
@@ -289,23 +325,20 @@ class ImmortalPlugin(Star):
         allowed = self._quest_range(level)
 
         lines = [
-            "🏛️ **冒险家协会**",
-            "═══════════════════",
-            f"你的境界：{level_info.get('name', '')} (Lv.{level})",
+            f"你的境界：{level_info.get('name', '')}（Lv.{level}）",
             f"可接任务等级：{'、'.join(f'Lv.{lv}' for lv in allowed)}",
             "（不跨级接任务，也不能接比自己低两级及以下的任务）",
-            "",
         ]
         for lv in allowed:
             pool = self.tasks.get(str(lv), [])
-            samples = random.sample(pool, min(3, len(pool)))
+            samples = random.sample(pool, min(5, len(pool)))
             lines.append(f"【Lv.{lv} 任务 · 共 {len(pool)} 个】")
             for t in samples:
-                lines.append(f"  · {t['name']}（约 {t['spirit_base']} 灵力）")
-            lines.append("")
-
-        lines.append("发送 `做任务` 随机接取一个任务")
-        yield event.plain_result("\n".join(lines))
+                lines.append(f"　· {t['name']}")
+        lines.append("发送 做任务 随机接取一个任务")
+        yield event.image_result(
+            render_text_card("🏛 冒险家协会", lines)
+        )
 
     @filter.command("做任务", alias={"接任务", "冒险"})
     async def cmd_quest(self, event: AstrMessageEvent):
@@ -353,20 +386,19 @@ class ImmortalPlugin(Star):
             user_id, spirit=new_spirit, inventory=inventory, last_quest=now
         )
 
-        # 格式化材料描述
+        # 材料行
         mat_lines = []
         for m, c in got_materials.items():
-            desc = self.materials.get(m, "")
-            mat_lines.append(f"  · {m} ×{c}" + (f"（{desc}）" if desc else ""))
+            mat_lines.append(f"　· {m} ×{c}")
 
-        yield event.plain_result(
-            f"📜 **接取任务：{task['name']}** (Lv.{lv})\n"
-            f"═══════════════════\n"
-            f"{task['desc']}\n\n"
-            f"✅ 任务完成！\n\n"
-            f"获得灵力：**{spirit_gain}**\n"
-            f"获得材料：\n" + "\n".join(mat_lines) + "\n\n"
-            f"当前灵力：{new_spirit}"
+        body = [f"任务：{task['name']}（Lv.{lv}）", task["desc"], "✅ 任务完成"]
+        body.append(f"获得灵力：+{spirit_gain}")
+        body.append("【获得材料】")
+        body.extend(mat_lines)
+        body.append(f"当前灵力：{new_spirit}")
+
+        yield event.image_result(
+            render_text_card("📜 做任务", body, accent_lines=[f"获得灵力：+{spirit_gain}"])
         )
 
     # ---------------- 排行榜 ----------------
@@ -385,11 +417,13 @@ class ImmortalPlugin(Star):
         )
 
         medals = ["🥇", "🥈", "🥉"]
-        lines = ["🏆 **修仙排行榜**\n"]
+        lines = []
         for i, p in enumerate(players[:10]):
             medal = medals[i] if i < 3 else f"{i + 1}."
             info = self._get_level_info(p["char_class"], p.get("level", 1)) or {}
             lines.append(
-                f"{medal} {p['nickname']}：{info.get('name', '')} (灵力 {p.get('spirit', 0)})"
+                f"{medal} {p['nickname']} · {info.get('name', '')} · 灵力 {p.get('spirit', 0)}"
             )
-        yield event.plain_result("\n".join(lines))
+        yield event.image_result(
+            render_text_card("🏆 修仙排行榜", lines)
+        )
