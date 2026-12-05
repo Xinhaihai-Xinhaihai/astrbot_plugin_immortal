@@ -108,6 +108,12 @@ class ImmortalPlugin(Star):
             lines.append(f"灵力：{spirit}")
             lines.append("已达此职业最高境界")
 
+        # 等级划分：列出本职业 9 个境界，当前境界加标记
+        lines.append("【境界划分】")
+        for lv in levels:
+            mark = "▶ " if lv["level"] == level else ("● " if lv["level"] < level else "○ ")
+            lines.append(f"{mark}{lv['level']}级 {lv['name']}（{lv['spirit']} 灵力）")
+
         inv = player.get("inventory") or {}
         if inv:
             items = "、".join(f"{k}×{v}" for k, v in list(inv.items())[:5])
@@ -228,7 +234,7 @@ class ImmortalPlugin(Star):
             "　剑士 → 剑客 → 大剑客 → 剑宗",
             "　→ 剑魔 → 剑鬼 → 剑尊 → 剑仙 → 剑神",
             "法师系（9 级）：",
-            "　法师 → 法师 → 大法师 → 法宗",
+            "　法士 → 法师 → 大法师 → 法宗",
             "　→ 法魔 → 法鬼 → 法尊 → 法仙 → 魔导师",
             "【元素】火 水 木 土 风 光 暗 冰 雷",
         ]
