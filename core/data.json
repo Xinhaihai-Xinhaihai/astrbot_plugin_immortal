@@ -12,50 +12,168 @@
     "为救苍生，献祭自身于封魔台，魂飞魄散"
   ],
   "elements": [
-    {"name": "火", "emoji": "🔥", "desc": "炽热毁灭，焚天煮海"},
-    {"name": "水", "emoji": "💧", "desc": "柔韧包容，润物无声"},
-    {"name": "木", "emoji": "🌿", "desc": "生生不息，万木回春"},
-    {"name": "土", "emoji": "🏔️", "desc": "厚重稳固，承载万物"},
-    {"name": "风", "emoji": "🌪️", "desc": "迅捷飘逸，无影无形"},
-    {"name": "光", "emoji": "✨", "desc": "圣洁净化，驱散黑暗"},
-    {"name": "暗", "emoji": "🌑", "desc": "幽深诡谲，吞噬一切"},
-    {"name": "冰", "emoji": "❄️", "desc": "极寒凝冻，万物寂灭"},
-    {"name": "雷", "emoji": "⚡", "desc": "雷霆万钧，破灭虚妄"}
+    {
+      "name": "火",
+      "emoji": "🔥",
+      "desc": "炽热毁灭，焚天煮海"
+    },
+    {
+      "name": "水",
+      "emoji": "💧",
+      "desc": "柔韧包容，润物无声"
+    },
+    {
+      "name": "木",
+      "emoji": "🌿",
+      "desc": "生生不息，万木回春"
+    },
+    {
+      "name": "土",
+      "emoji": "🏔️",
+      "desc": "厚重稳固，承载万物"
+    },
+    {
+      "name": "风",
+      "emoji": "🌪️",
+      "desc": "迅捷飘逸，无影无形"
+    },
+    {
+      "name": "光",
+      "emoji": "✨",
+      "desc": "圣洁净化，驱散黑暗"
+    },
+    {
+      "name": "暗",
+      "emoji": "🌑",
+      "desc": "幽深诡谲，吞噬一切"
+    },
+    {
+      "name": "冰",
+      "emoji": "❄️",
+      "desc": "极寒凝冻，万物寂灭"
+    },
+    {
+      "name": "雷",
+      "emoji": "⚡",
+      "desc": "雷霆万钧，破灭虚妄"
+    }
   ],
   "classes": [
     {
       "name": "剑士系",
       "levels": [
-        {"level": 1, "name": "剑士", "spirit": 10},
-        {"level": 2, "name": "剑客", "spirit": 100},
-        {"level": 3, "name": "大剑客", "spirit": 1000},
-        {"level": 4, "name": "剑尊", "spirit": 5000},
-        {"level": 5, "name": "剑魔", "spirit": 15000},
-        {"level": 6, "name": "剑鬼", "spirit": 30000},
-        {"level": 7, "name": "剑尊", "spirit": 60000},
-        {"level": 8, "name": "剑仙", "spirit": 100000},
-        {"level": 9, "name": "剑神", "spirit": 300000}
+        {
+          "level": 1,
+          "name": "剑士",
+          "spirit": 10
+        },
+        {
+          "level": 2,
+          "name": "剑客",
+          "spirit": 100
+        },
+        {
+          "level": 3,
+          "name": "大剑客",
+          "spirit": 1000
+        },
+        {
+          "level": 4,
+          "name": "剑宗",
+          "spirit": 5000
+        },
+        {
+          "level": 5,
+          "name": "剑魔",
+          "spirit": 15000
+        },
+        {
+          "level": 6,
+          "name": "剑鬼",
+          "spirit": 30000
+        },
+        {
+          "level": 7,
+          "name": "剑尊",
+          "spirit": 60000
+        },
+        {
+          "level": 8,
+          "name": "剑仙",
+          "spirit": 100000
+        },
+        {
+          "level": 9,
+          "name": "剑神",
+          "spirit": 300000
+        }
       ]
     },
     {
       "name": "法师系",
       "levels": [
-        {"level": 1, "name": "法士", "spirit": 10},
-        {"level": 2, "name": "法师", "spirit": 100},
-        {"level": 3, "name": "大法师", "spirit": 1000},
-        {"level": 4, "name": "法尊", "spirit": 5000},
-        {"level": 5, "name": "法魔", "spirit": 15000},
-        {"level": 6, "name": "法鬼", "spirit": 30000},
-        {"level": 7, "name": "法尊", "spirit": 60000},
-        {"level": 8, "name": "法仙", "spirit": 100000},
-        {"level": 9, "name": "魔导师", "spirit": 300000}
+        {
+          "level": 1,
+          "name": "法师",
+          "spirit": 10
+        },
+        {
+          "level": 2,
+          "name": "法师",
+          "spirit": 100
+        },
+        {
+          "level": 3,
+          "name": "大法师",
+          "spirit": 1000
+        },
+        {
+          "level": 4,
+          "name": "法宗",
+          "spirit": 5000
+        },
+        {
+          "level": 5,
+          "name": "法魔",
+          "spirit": 15000
+        },
+        {
+          "level": 6,
+          "name": "法鬼",
+          "spirit": 30000
+        },
+        {
+          "level": 7,
+          "name": "法尊",
+          "spirit": 60000
+        },
+        {
+          "level": 8,
+          "name": "法仙",
+          "spirit": 100000
+        },
+        {
+          "level": 9,
+          "name": "魔导师",
+          "spirit": 300000
+        }
       ]
     }
   ],
   "break_config": {
     "base_minutes": 5,
     "multiplier_per_level": 1.5,
-    "success_rates": [0.95, 0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.2],
+    "success_rates": [
+      0.95,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2
+    ],
     "fail_penalty": 0.5,
     "fail_message": "突破失败！灵力倒退 {lost} 点，需重新积累"
   }
