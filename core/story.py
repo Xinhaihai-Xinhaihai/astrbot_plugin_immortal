@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import random
+import time
 from pathlib import Path
 
 from .render import render_text_card
@@ -20,6 +21,7 @@ def _load_story() -> dict:
 
 
 STORY = _load_story()
+SIDE_COOLDOWN_S = STORY.get("cooldown_minutes", 15) * 60
 CHAPTERS = STORY["chapters"]
 
 NEED_PER_CHAPTER = 3   # 每章完成 3 条支线解锁下一章
@@ -46,7 +48,10 @@ def story_view(plugin, player: dict):
         mark = "✓" if q["id"] in done else "·"
         lock = "" if q["level_need"] <= player.get("level", 1) else f"（需 {q['level_need']} 级）"
         lines.append(f"{mark} {q['name']}{lock}")
-    lines.append("发送 做支线 <支线名> 推进剧情")
+    left = SIDE_COOLDOWN_S - (time.time() - player.get("last_side_quest", 0))
+    if left > 0:
+        lines.append(f"冷却中，还需 {int(left // 60)} 分 {int(left % 60)} 秒")
+    lines.append("发送 做支线 <支线名> 推进剧情（15 分钟冷却）")
     return render_text_card("主线 · 残魂永夜", lines), None
 
 
@@ -64,6 +69,10 @@ def do_side_quest(plugin, uid: str, player: dict, name: str):
         return None, f"「{name}」已经做完了。"
     if player.get("level", 1) < q["level_need"]:
         return None, f"「{name}」需要 {q['level_need']} 级，你现在 {player.get('level', 1)} 级。"
+
+    left = SIDE_COOLDOWN_S - (time.time() - player.get("last_side_quest", 0))
+    if left > 0:
+        return None, f"刚做完支线，还需 {int(left // 60)} 分 {int(left % 60)} 秒。"
 
     rw = ch["reward"]
     rate = rw["success_rate"]
@@ -102,7 +111,7 @@ def do_side_quest(plugin, uid: str, player: dict, name: str):
         uid, story={"chapter": prog["chapter"], "done": done},
         coins=player.get("coins", 0) + coins,
         spirit=player.get("spirit", 0) + spirit,
-        inventory=inv,
+        inventory=inv, last_side_quest=time.time(),
     )
 
     lines = [f"完成支线：{q['name']}", f"难度判定：{int(rate * 100)}%（成功）",

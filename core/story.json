@@ -401,5 +401,6 @@
     "need_slots": 3
    }
   }
- ]
+ ],
+ "cooldown_minutes": 15
 }

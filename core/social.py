@@ -9,7 +9,7 @@ from __future__ import annotations
 import random
 import time
 
-from .duel import Duel, DuelRegistry, MAX_ROUNDS
+from .duel import ACCEPT_TIMEOUT, Duel, DuelInvite, DuelRegistry, MAX_ROUNDS
 from .render import render_text_card
 from .sect import LEAVE_COOLDOWN, NAME_MAX_LEN
 from .economy import equip_stats
@@ -36,10 +36,11 @@ def duel_begin(plugin, uid: str, player: dict, group_id: str, target_id: str, ta
         return None, "只能和本群的人切磋。"
     if not store.has_player(target_id):
         return None, "对方还没开启修仙之旅。"
-    if DUELS.get(group_id):
-        d = DUELS.get(group_id)
-        if not d.finished:
-            return None, f"本群还有一场切磋没打完（{d.a_name} vs {d.b_name}）。"
+    existing = DUELS.get(group_id)
+    if existing and not existing.finished:
+        return None, f"本群还有一场切磋没打完（{existing.a_name} vs {existing.b_name}）。"
+    if DUELS.pop_invite(group_id, target_id):
+        return None, "对方还没回应上一次邀请，这次邀请作废。"
 
     now = time.time()
     left = player.get("last_pvp", 0) + PVP_COOLDOWN - now
@@ -52,18 +53,69 @@ def duel_begin(plugin, uid: str, player: dict, group_id: str, target_id: str, ta
     a_hp = 200 + player.get("level", 1) * 120 + a_stats["armor"] * 2 + a_stats.get("bonus_hp", 0)
     b_hp = 200 + target.get("level", 1) * 120 + b_stats["armor"] * 2 + b_stats.get("bonus_hp", 0)
 
-    duel = Duel(group_id, uid, player["nickname"], a_hp,
-                target_id, target["nickname"], b_hp)
+    inv = DuelInvite(group_id, uid, player["nickname"], target_id, target["nickname"])
+    DUELS.add_invite(inv)
     store.update_player(uid, last_pvp=now)
+    img = render_text_card("切磋邀请", [
+        f"{player['nickname']}（Lv.{player.get('level', 1)}）向你发起切磋",
+        f"对方气血：{a_hp}　你的气血：{b_hp}",
+        "",
+        "由被邀请方 `同意切磋` 或 `拒绝切磋` 回应，",
+        f"{ACCEPT_TIMEOUT} 秒内未回应判被邀请方输",
+        "同意后进入回合制对战，每回合 30 秒内不出手自动跳过",
+    ])
+    return img, None
+
+
+def duel_accept(plugin, uid: str, player: dict, group_id: str, accept: bool):
+    """被邀请方回应切磋。超时未回应（邀请已过期）判对方赢."""
+    store, book = plugin.store, plugin.book
+    inv = DUELS.pop_invite(group_id, uid)
+    if not inv:
+        return None, "没有待你回应的切磋邀请。"
+
+    if not accept:
+        store.update_player(uid, pvp_lose=player.get("pvp_lose", 0) + 1)
+        return None, f"你拒绝了 {inv.a_name} 的切磋，判你输。"
+
+    from .economy import equip_stats
+    a = store.get_player(inv.a_id)
+    b = store.get_player(uid)
+    if not a or not b:
+        return None, "双方数据异常，切磋取消。"
+    a_stats = equip_stats(plugin.eco, a)
+    b_stats = equip_stats(plugin.eco, b)
+    a_hp = 200 + a.get("level", 1) * 120 + a_stats["armor"] * 2 + a_stats.get("bonus_hp", 0)
+    b_hp = 200 + b.get("level", 1) * 120 + b_stats["armor"] * 2 + b_stats.get("bonus_hp", 0)
+
+    duel = Duel(group_id, inv.a_id, inv.a_name, a_hp, uid, inv.b_name, b_hp)
     DUELS.start(duel)
     img = render_text_card("切磋开始", [
-        f"{player['nickname']}　气血 {a_hp}",
-        f"{target['nickname']}　气血 {b_hp}",
-        "双方轮流出手（技能或普攻），每回合 30 秒内未出手自动跳过",
+        f"{inv.a_name}　气血 {a_hp}",
+        f"{inv.b_name}　气血 {b_hp}",
+        "双方轮流出手，每回合 30 秒内未出手自动跳过",
         "每回合可：出招 <技能名> / 普攻 / 喝药 <药水> / 认输",
         duel.tend_fn(uid),
     ])
     return img, None
+
+
+def duel_check_timeout(plugin, group_id: str):
+    """检查邀请是否超时：超时判被邀请方输."""
+    store = plugin.store
+    for (gid, b_id), inv in list(DUELS._invites.items()):
+        if gid != group_id:
+            continue
+        if inv.timeout_left() > 0:
+            continue
+        DUELS.drop_invite(gid, b_id)
+        p = store.get_player(b_id) or {}
+        store.update_player(b_id, pvp_lose=p.get("pvp_lose", 0) + 1)
+        return render_text_card("切磋超时", [
+            f"{inv.b_name} 未在 {ACCEPT_TIMEOUT} 秒内回应邀请",
+            "判负，切磋取消",
+        ]), None
+    return None, None
 
 
 def _duel_view(d: Duel) -> str:
@@ -74,6 +126,9 @@ def duel_action(plugin, uid: str, player: dict, group_id: str, kind: str, arg: s
     """处理一次出手：kind = skill / attack / giveup."""
     d = DUELS.get(group_id)
     if not d or d.finished:
+        # 没有进行中的战斗时，趁机结算过期的邀请（判被邀请方输）
+        if any(gid == group_id for gid, _ in DUELS._invites):
+            return duel_check_timeout(plugin, group_id)
         return None, "这个群没有进行中的切磋。发 `切磋 @群友` 开一场。"
     if not d.is_player(uid):
         return None, "你不是这场切磋的参与者。"

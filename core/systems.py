@@ -63,6 +63,8 @@ class Maze:
         self.prof_gain = data["proficiency_gain"]
         self.floors = data["floors"]
         self.max_floor = len(self.floors)
+        self.level10_boost = data.get("level10_boost", 2.0)
+        self.level10_reward_boost = data.get("level10_reward_boost", 2.0)
         battle = data.get("battle", {})
         self.rounds = battle.get("rounds", 5)
         self.normal_attack = battle.get("normal_attack_per_level", 5)
@@ -70,15 +72,17 @@ class Maze:
     def floor(self, n: int) -> dict:
         return self.floors[n - 1]
 
-    def win_rate_pct(self, level: int, floor: int) -> int:
-        """通关率（整数百分比），避免浮点误差."""
+    def win_rate_pct(self, level: int, floor: int, boost: float = 1.0) -> int:
+        """通关率（整数百分比）。boost 为满级加成（10 级翻倍），最终上限 100%."""
         if floor >= self.max_floor:
-            return int(round(self.last_rate * 100))
+            return min(100, int(round(self.last_rate * 100 * boost)))
         safe = self.safe_floor.get(level, 1)
         if floor <= safe:
             return 100
         pct = 100 - int(round(self.decay * 100)) * (floor - safe)
-        return max(int(round(self.min_rate * 100)), pct)
+        pct = max(int(round(self.min_rate * 100)), pct)
+        # 满级加成：概率翻倍，上限 100%
+        return min(100, int(round(pct * boost)))
 
     def roll_materials(self, floor: int, materials: dict) -> dict[str, int]:
         """按该层稀有度池随机掉落材料."""
@@ -124,6 +128,48 @@ def battle_damage(book: SkillBook, maze: Maze, player: dict, mp: int,
         else:
             total += level * maze.normal_attack + atk
     return int(total * atk_mult), mp, used
+
+
+def battle_rounds(book: SkillBook, maze: Maze, player: dict, mp: int,
+                  hp: int, stats: dict | None = None) -> tuple[int, int, list[str], int]:
+    """逐回合模拟，怪物血量扣到 0 就停（不再溢出计算）。
+
+    返回 (实际造成伤害, 剩余魔力, 用过的技能, 用了几个回合)。
+    """
+    level = player.get("level", 1)
+    owned = player.get("skills") or {}
+    stats = stats or {}
+    atk = stats.get("attack", 0) + stats.get("magic", 0)
+    mp_reduce = stats.get("mp_reduce", 0)
+    buffs = player.get("buffs") or {}
+    atk_mult = (1 + (buffs.get("temp_atk") or 0)) * (1 + stats.get("elem_all", 0))
+
+    ranked = sorted(
+        ((name, book.effective_power(name, o),
+          max(1, int(book.by_name[name]["mp_cost"] * (1 - mp_reduce))))
+         for name, o in owned.items() if name in book.by_name),
+        key=lambda x: x[1], reverse=True,
+    )
+
+    total, used, remain_hp = 0, [], hp
+    rounds_used = 0
+    for _ in range(maze.rounds):
+        rounds_used += 1
+        pick = next((r for r in ranked if r[2] <= mp), None)
+        if pick:
+            dmg = int((pick[1] + atk) * atk_mult)
+            mp -= pick[2]
+            if pick[0] not in used:
+                used.append(pick[0])
+        else:
+            dmg = int((level * maze.normal_attack + atk) * atk_mult)
+        # 只结算到怪物血量归零为止
+        applied = min(dmg, remain_hp)
+        total += applied
+        remain_hp -= applied
+        if remain_hp <= 0:
+            break
+    return total, mp, used, rounds_used
 
 
 def incoming_reduced(stats: dict, raw: int) -> int:

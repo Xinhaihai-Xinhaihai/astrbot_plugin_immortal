@@ -149,6 +149,42 @@ def sell(plugin, uid: str, player: dict, raw: str):
     return None, f"出售 {name} ×{cnt}，获得 {gain} 辰。当前辰：{player.get('coins', 0) + gain}"
 
 
+RARITY_ORDER = ["常见", "少见", "稀有", "史诗", "传说", "神话", "神域", "圣域", "彼岸"]
+
+
+def bulk_sell(plugin, uid: str, player: dict, rarity: str):
+    """一键出售某个品级及以下的全部材料."""
+    eco, store = plugin.eco, plugin.store
+    rarity = (rarity or "").strip()
+    if rarity not in RARITY_ORDER:
+        return None, (f"没有「{rarity}」这个品级。可选：{'、'.join(RARITY_ORDER)}\n"
+                      f"用法：一键出售 稀有")
+    limit = RARITY_ORDER.index(rarity)
+    inv = player.get("inventory") or {}
+    kept, sold = {}, {}
+    total = 0
+    for name, cnt in inv.items():
+        r = (plugin.materials.get(name) or {}).get("rarity", "常见")
+        if RARITY_ORDER.index(r) <= limit:
+            price = eco.price_of(name, plugin.materials)
+            total += price * cnt
+            sold[name] = cnt
+        else:
+            kept[name] = cnt
+    if not sold:
+        return None, f"背包里没有 {rarity} 及以下的材料。"
+    store.update_player(uid, inventory=kept, coins=player.get("coins", 0) + total)
+    lines = [f"出售 {rarity} 及以下材料，共获得 {total} 辰",
+             f"当前辰：{player.get('coins', 0) + total}",
+             f"已出售 {len(sold)} 种材料："]
+    lines += [f"　· {n} ×{c}" for n, c in list(sold.items())[:12]]
+    if len(sold) > 12:
+        lines.append(f"　……等 {len(sold)} 种")
+    if kept:
+        lines.append(f"保留 {len(kept)} 种更高品级材料")
+    return render_text_card("一键出售", lines, accent_lines=[f"共获得 {total} 辰"]), None
+
+
 def shop_list(plugin, player: dict):
     """米灵药剂铺：出售药水."""
     eco = plugin.eco
@@ -185,6 +221,19 @@ def use_potion(plugin, uid: str, player: dict, name: str):
     level = player.get("level", 1)
     if p["effect"] == "heal":
         return None, f"{name} 是切磋中回气血的，留着对战的时候喝。"
+
+    if p["effect"] == "element":
+        # 万象轮回丹：重选元素（只换元素，不影响已学技能的威力计算）
+        cur = player.get("element", "")
+        pool = [e for e in plugin.elements if e["name"] != cur]
+        new_el = random.choice(pool)["name"]
+        plugin.store.update_player(uid, inventory=inv, element=new_el)
+        skill_cnt = len(player.get("skills") or {})
+        warn = ""
+        if skill_cnt:
+            warn = (f"\n注意：你已学的 {skill_cnt} 个技能属于「{cur}」系，如不匹配将无法在战斗中生效。\n"
+                    f"建议先用 `遗忘技能` 清空，或去 `技能列表` 重新学{new_el}系技能。")
+        return None, f"万象轮转，元素亲和从「{cur}」转为「{new_el}」！{warn}"
     inv[name] -= 1
     if inv[name] <= 0:
         del inv[name]

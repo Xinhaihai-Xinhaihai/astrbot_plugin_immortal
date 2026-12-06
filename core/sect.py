@@ -5,8 +5,9 @@
 
 from __future__ import annotations
 
+from astrbot.api import logger
+
 import json
-import logging
 import time
 from pathlib import Path
 
@@ -32,7 +33,7 @@ class SectStore:
                 self._sects = d.get("sects", {})
                 self._left_at = d.get("left_at", {})
         except Exception as e:
-            logging.warning(f"[immortal] 宗门数据加载失败: {e}")
+            logger.warning(f"[immortal] 宗门数据加载失败: {e}")
 
     def _save(self):
         try:
@@ -42,7 +43,7 @@ class SectStore:
                 encoding="utf-8",
             )
         except Exception as e:
-            logging.warning(f"[immortal] 宗门数据保存失败: {e}")
+            logger.warning(f"[immortal] 宗门数据保存失败: {e}")
 
     # ---------- 查询 ----------
 

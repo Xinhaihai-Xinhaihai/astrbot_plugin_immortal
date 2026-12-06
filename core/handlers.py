@@ -95,10 +95,12 @@ def my_skills(plugin, player: dict) -> tuple[str | None, str | None]:
         s = book.by_name.get(name)
         if not s:
             continue
-        lines.append(
-            f"{name}　威力 {book.effective_power(name, owned)} · 耗蓝 {s['mp_cost']}"
-            f" · 熟练 {owned.get('prof', 0)}/{book.prof_max}"
-        )
+        prof = owned.get("prof", 0)
+        filled = int(prof / max(1, book.prof_max) * 10)
+        bar = "█" * filled + "░" * (10 - filled)
+        lines.append(f"{name}　威力 {book.effective_power(name, owned)} · 耗蓝 {s['mp_cost']}")
+        lines.append(f"    熟练度 {bar} {prof}/{book.prof_max}（+{prof / max(1, book.prof_max) * 50:.0f}% 威力）")
+    lines.append("熟练度满 100 时威力 ×1.5；在迷宫里用到技能就会涨")
     return render_text_card("我的技能", lines), None
 
 
@@ -107,6 +109,7 @@ def my_skills(plugin, player: dict) -> tuple[str | None, str | None]:
 def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str | None, str | None]:
     """进入迷宫（start_new）或继续往下打一层."""
     maze, book, store = plugin.maze, plugin.book, plugin.store
+    maze_lvl10_boost = getattr(maze, "level10_boost", 2.0)
     now = time.time()
     state = player.get("maze") or {}
     level = player.get("level", 1)
@@ -199,6 +202,7 @@ def maze_exit(plugin, user_id: str, player: dict) -> tuple[str | None, str | Non
 
 def maze_status(plugin, player: dict) -> tuple[str | None, str | None]:
     maze = plugin.maze
+    maze_lvl10_boost = getattr(maze, "level10_boost", 2.0)
     state = player.get("maze") or {}
     level = player.get("level", 1)
     safe = maze.safe_floor.get(level, 1)

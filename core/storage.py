@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from astrbot.api import logger
+
 import json
 import time
 from pathlib import Path
@@ -21,8 +23,7 @@ class PlayerStore:
             if self.path.exists():
                 self._data = json.loads(self.path.read_text(encoding="utf-8"))
         except Exception as e:
-            import logging
-            logging.warning(f"[immortal] 加载失败: {e}")
+            logger.warning(f"[immortal] 加载失败: {e}")
             self._data = {}
 
     def _save(self):
@@ -31,8 +32,7 @@ class PlayerStore:
                 json.dumps(self._data, ensure_ascii=False, indent=2), encoding="utf-8"
             )
         except Exception as e:
-            import logging
-            logging.warning(f"[immortal] 保存失败: {e}")
+            logger.warning(f"[immortal] 保存失败: {e}")
 
     def get_player(self, user_id: str) -> dict | None:
         """获取玩家状态."""

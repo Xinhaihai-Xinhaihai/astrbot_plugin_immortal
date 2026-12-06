@@ -8,6 +8,8 @@ from __future__ import annotations
 import time
 
 TURN_TIMEOUT = 30          # 每回合等待时长（秒）
+ACCEPT_TIMEOUT = 30       # 切磋邀请等待时长（秒）
+MAX_ROUNDS = 10            # 最多 10 回合，打不完按剩余血量判
 MAX_ROUNDS = 10            # 最多 10 回合，打不完按剩余血量判
 DEFAULT_ACTION = "普攻"
 
@@ -107,11 +109,38 @@ class Duel:
                 f"{self.timeout_left()} 秒内未出手将跳过")
 
 
+class DuelInvite:
+    """一次待确认的切磋邀请."""
+
+    def __init__(self, group_id: str, a_id: str, a_name: str, b_id: str, b_name: str):
+        self.group_id = group_id
+        self.a_id, self.b_id = a_id, b_id
+        self.a_name, self.b_name = a_name, b_name
+        self.sent_at = time.time()
+
+    def timeout_left(self) -> int:
+        return max(0, int(ACCEPT_TIMEOUT - (time.time() - self.sent_at)))
+
+
 class DuelRegistry:
-    """群内正在进行的切磋，每群最多一场."""
+    """群内正在进行的切磋 / 待确认的邀请."""
 
     def __init__(self):
         self._by_group: dict[str, Duel] = {}
+        self._invites: dict[tuple[str, str], DuelInvite] = {}
+
+    # ---- 邀请 ----
+    def add_invite(self, inv: DuelInvite):
+        self._invites[(inv.group_id, inv.b_id)] = inv
+
+    def pop_invite(self, group_id: str, b_id: str) -> DuelInvite | None:
+        inv = self._invites.get((group_id, b_id))
+        # 过期也算自动拒绝
+        self._invites.pop((group_id, b_id), None)
+        return inv
+
+    def drop_invite(self, group_id: str, b_id: str):
+        self._invites.pop((group_id, b_id), None)
 
     def get(self, group_id: str) -> Duel | None:
         return self._by_group.get(group_id)

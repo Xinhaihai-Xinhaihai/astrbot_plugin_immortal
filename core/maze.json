@@ -8,7 +8,8 @@
   "6": 50,
   "7": 60,
   "8": 75,
-  "9": 85
+  "9": 85,
+  "10": 99
  },
  "decay_per_floor": 0.05,
  "min_rate": 0.05,
@@ -1523,5 +1524,7 @@
  "battle": {
   "rounds": 5,
   "normal_attack_per_level": 5
- }
+ },
+ "level10_boost": 2.0,
+ "level10_reward_boost": 2.0
 }

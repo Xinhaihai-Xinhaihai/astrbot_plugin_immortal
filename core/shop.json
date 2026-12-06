@@ -133,6 +133,14 @@
     "月见草": 3,
     "净化砂": 1
    }
+  },
+  {
+   "name": "万象轮回丹",
+   "price": 0,
+   "effect": "element",
+   "value": 0,
+   "desc": "重选元素亲和（开局赠送）",
+   "materials": {}
   }
  ],
  "craft": {
@@ -276,5 +284,6 @@
     }
    }
   }
- }
+ },
+ "element_reroll_price": 50000
 }
