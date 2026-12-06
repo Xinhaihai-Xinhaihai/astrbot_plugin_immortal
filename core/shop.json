@@ -188,5 +188,34 @@
   "矿灯": 120,
   "油灯": 60,
   "桥钉": 20
+ },
+ "enhance_materials": {
+  "精炼石": {
+   "price": 800,
+   "desc": "强化时消耗，成功率 +10%",
+   "bonus_rate": 0.1
+  },
+  "幸运符": {
+   "price": 3000,
+   "desc": "强化时消耗，失败不掉级、不碎裂",
+   "protect": true
+  },
+  "星尘砂": {
+   "price": 12000,
+   "desc": "强化时消耗，成功率 +25%",
+   "bonus_rate": 0.25
+  }
+ },
+ "buy_equip_multiplier": 3.0,
+ "body_training": {
+  "cooldown_minutes": 20,
+  "base_gain": {
+   "attack": 2,
+   "hp": 15,
+   "defense": 1
+  },
+  "per_level_scale": 1.35,
+  "max_per_day": 6,
+  "fee": 120
  }
 }

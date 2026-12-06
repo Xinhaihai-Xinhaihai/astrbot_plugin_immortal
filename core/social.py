@@ -49,8 +49,8 @@ def duel_begin(plugin, uid: str, player: dict, group_id: str, target_id: str, ta
     target = store.get_player(target_id)
     a_stats = equip_stats(plugin.eco, player)
     b_stats = equip_stats(plugin.eco, target)
-    a_hp = 200 + player.get("level", 1) * 120 + a_stats["armor"] * 2
-    b_hp = 200 + target.get("level", 1) * 120 + b_stats["armor"] * 2
+    a_hp = 200 + player.get("level", 1) * 120 + a_stats["armor"] * 2 + a_stats.get("bonus_hp", 0)
+    b_hp = 200 + target.get("level", 1) * 120 + b_stats["armor"] * 2 + b_stats.get("bonus_hp", 0)
 
     duel = Duel(group_id, uid, player["nickname"], a_hp,
                 target_id, target["nickname"], b_hp)

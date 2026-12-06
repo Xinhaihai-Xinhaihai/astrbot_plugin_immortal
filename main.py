@@ -265,6 +265,10 @@ class ImmortalPlugin(Star):
             "主线 — 查看当前章节与 50 条支线",
             "做支线 <名> — 推进剧情，每章完成 3 条解锁下一章",
             "【商店 · 货币 辰】",
+            "商城 — 总览：材料 / 药水 / 强化材料 / 装备",
+            "购买强化材料 <名> — 精炼石/幸运符/星尘砂，强化时自动消耗",
+            "购买装备 <名> — 成品直购，比自制贵 3 倍但不用等",
+            "体修 — 锻炼肉体，提升攻击/气血/防御（20 分钟冷却，每日 6 次）",
             "杂货铺 / 购买杂货 <名> — 伍珉贤，常规材料",
             "商店 — 出售材料换辰（出售 <材料> [数量]）",
             "药剂铺 / 购买 <药水> / 喝药 <药水> — 米灵",
@@ -807,6 +811,42 @@ class ImmortalPlugin(Star):
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
             return
         yield self._reply(event, *economy.my_panel(self, player))
+
+    @filter.command("商城", alias={"万宝商城", "总店"})
+    async def cmd_mall(self, event: AstrMessageEvent):
+        """商城总览：材料 / 药水 / 强化材料 / 装备."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.mall(self, player))
+
+    @filter.command("购买强化材料", alias={"买强化材料"})
+    async def cmd_buy_enh_mat(self, event: AstrMessageEvent, raw: str = ""):
+        """购买强化材料 <名字> [数量]."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.buy_enhance_material(self, uid, player, raw or ""))
+
+    @filter.command("购买装备", alias={"买装备"})
+    async def cmd_buy_equip(self, event: AstrMessageEvent, raw: str = ""):
+        """购买装备 <装备名>，直接到手（比自制贵）."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.buy_equipment(self, uid, player, raw or ""))
+
+    @filter.command("体修", alias={"锻炼", "淬体"})
+    async def cmd_body_train(self, event: AstrMessageEvent):
+        """锻炼肉体，提升攻击 / 气血 / 防御."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.body_train(self, uid, player))
 
     @filter.command("修仙排行榜", alias={"修仙榜", "修炼榜"})
     async def cmd_ranking(self, event: AstrMessageEvent):

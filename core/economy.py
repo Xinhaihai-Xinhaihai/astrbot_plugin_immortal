@@ -37,6 +37,9 @@ class Economy:
             "material_count": craft["material_count"],
         }
         self.enhance = shop["enhance"]
+        self.enhance_materials = shop.get("enhance_materials", {})
+        self.buy_equip_mult = shop.get("buy_equip_multiplier", 3.0)
+        self.body_training = shop.get("body_training", {})
         self.equip = _load("equipment.json")["sets"]
         # 装备名 -> (件定义, 套装定义)
         self.item_by_name: dict[str, tuple[dict, dict]] = {}
@@ -95,6 +98,12 @@ def equip_stats(economy: Economy, player: dict) -> dict:
             total["mp_reduce"] += b4.get("mp_reduce", 0)
             total["dmg_reduce"] += b4.get("dmg_reduce", 0)
             total["elem_all"] += b4.get("elem_all", 0)
+
+    # 体修加成
+    trained = player.get("trained") or {}
+    total["attack"] += trained.get("attack", 0)
+    total["armor"] += trained.get("defense", 0)
+    total["bonus_hp"] = trained.get("hp", 0)
 
     total["mp_reduce"] = min(0.5, round(total["mp_reduce"], 3))
     total["dmg_reduce"] = min(0.5, round(total["dmg_reduce"], 3))
@@ -193,6 +202,71 @@ def use_potion(plugin, uid: str, player: dict, name: str):
     buffs[eff] = val
     store.update_player(uid, inventory=inv, buffs=buffs)
     return None, f"服下 {name}，{p['desc']}。"
+
+
+def mall(plugin, player: dict):
+    """商城总览：四个分区."""
+    eco = plugin.eco
+    lines = [f"当前辰：{player.get('coins', 0)}", "",
+             "【材料 · 杂货铺】20~60 辰（购买杂货 <名>）",
+             "【药水 · 药剂铺】120~2400 辰（购买 <药水>）",
+             "【强化材料】"]
+    for name, cfg in eco.enhance_materials.items():
+        lines.append(f"　· {name}　{cfg['price']} 辰　{cfg['desc']}")
+    lv = player.get("level", 1)
+    price = int(eco.craft["fee_by_level"][lv] * eco.buy_equip_mult)
+    lines += ["【装备 · 成品直购】",
+              f"　当前 {lv} 级装备每件约 {price} 辰（比自制贵 3 倍，但不用等）",
+              "　购买装备 <装备名> 直接到手",
+              "", "发 `商店` 看材料售价，`铁匠铺` 看可造装备与强化"]
+    return render_text_card("万宝商城", lines), None
+
+
+def buy_enhance_material(plugin, uid: str, player: dict, raw: str):
+    """购买强化材料."""
+    eco, store = plugin.eco, plugin.store
+    raw = (raw or "").strip()
+    if not raw:
+        return None, "用法：购买强化材料 <名字> [数量]"
+    parts = raw.rsplit(" ", 1)
+    name, cnt = raw, 1
+    if len(parts) == 2 and parts[1].isdigit():
+        name, cnt = parts[0].strip(), int(parts[1])
+    cfg = eco.enhance_materials.get(name)
+    if not cfg:
+        return None, f"商城没有「{name}」，发 `商城` 看看。"
+    total = cfg["price"] * cnt
+    coins = player.get("coins", 0)
+    if coins < total:
+        return None, f"辰不够，{name} ×{cnt} 需要 {total} 辰，你有 {coins}。"
+    inv = dict(player.get("inventory") or {})
+    inv[name] = inv.get(name, 0) + cnt
+    store.update_player(uid, coins=coins - total, inventory=inv)
+    return None, f"购买 {name} ×{cnt}，花费 {total} 辰，剩余 {coins - total} 辰。"
+
+
+def buy_equipment(plugin, uid: str, player: dict, name: str):
+    """成品装备直购：比自制贵，但立即到手."""
+    eco, store = plugin.eco, plugin.store
+    name = (name or "").strip()
+    if name not in eco.item_by_name:
+        return None, f"没有叫「{name}」的装备。发 `铁匠铺` 看看本职业套装。"
+    item, setdef = eco.item_by_name[name]
+    if setdef["class"] != player["char_class"]:
+        return None, f"{name} 是{setdef['class']}的装备。"
+    if item["learn_level"] > player.get("level", 1):
+        return None, f"{name} 需要 {item['learn_level']} 级。"
+    if (player.get("equipped") or {}).get(item["slot"], {}).get("name") == name:
+        return None, f"你已经装备着 {name} 了。"
+
+    price = int(eco.craft["fee_by_level"][item["learn_level"]] * eco.buy_equip_mult)
+    coins = player.get("coins", 0)
+    if coins < price:
+        return None, f"辰不够，{name} 售价 {price} 辰，你有 {coins}。"
+    equipped = dict(player.get("equipped") or {})
+    equipped[item["slot"]] = {"name": name, "plus": 0}
+    store.update_player(uid, coins=coins - price, equipped=equipped)
+    return None, f"购买 {name} 并装备，花费 {price} 辰，剩余 {coins - price} 辰。"
 
 
 def general_store(plugin, player: dict):
@@ -335,9 +409,28 @@ def enhance(plugin, uid: str, player: dict, slot: str):
     if player.get("coins", 0) < fee:
         return None, f"强化到 +{target} 需要 {fee} 辰，你只有 {player.get('coins', 0)}。"
 
-    store.update_player(uid, coins=player.get("coins", 0) - fee)
+    # 可选择消耗强化材料提升成功率（精炼石/星尘砂用第一个可用的）
+    inv = dict(player.get("inventory") or {})
+    used_mat, bonus, protect = None, 0.0, False
+    # 优先消耗带成功率加成的材料，保护型留到最后兜底
+    ordered = sorted(eco.enhance_materials.items(),
+                     key=lambda kv: (kv[1].get("protect", False),
+                                     -kv[1].get("bonus_rate", 0)))
+    for mname, mcfg in ordered:
+        if inv.get(mname, 0) > 0:
+            used_mat = mname
+            bonus = mcfg.get("bonus_rate", 0)
+            protect = mcfg.get("protect", False)
+            inv[mname] -= 1
+            if inv[mname] <= 0:
+                del inv[mname]
+            break
+
+    store.update_player(uid, coins=player.get("coins", 0) - fee, inventory=inv)
     cfg = eco.enhance
-    rate = cfg["success_by_target"].get(str(target), 0.3)
+    base_rate = cfg["success_by_target"].get(str(target), 0.3)
+    rate = min(1.0, base_rate + bonus)
+    extra = f"（消耗 {used_mat}，成功率 +{bonus * 100:.0f}%）" if used_mat else ""
 
     if random.random() < rate:
         rec["plus"] = target
@@ -346,6 +439,10 @@ def enhance(plugin, uid: str, player: dict, slot: str):
         return None, f"强化成功！{rec['name']} 现在是 +{target}（成功率 {rate*100:.0f}%）。"
 
     # 失败：+9 有概率直接碎掉，+5 起掉一级，低于 +5 只是白花辰
+    if protect:
+        equipped[slot] = rec
+        store.update_player(uid, equipped=equipped)
+        return None, f"强化失败，但 {used_mat} 护住了装备，{rec['name']} 仍是 +{plus}{extra}。"
     if target >= cfg["fail_destroy_from"] and random.random() < cfg["destroy_chance"]:
         del equipped[slot]
         store.update_player(uid, equipped=equipped)
@@ -360,6 +457,56 @@ def enhance(plugin, uid: str, player: dict, slot: str):
     return None, f"强化失败！{rec['name']} 保持 +{plus}（成功率 {rate*100:.0f}%），{fee} 辰没了。"
 
 
+def body_train(plugin, uid: str, player: dict):
+    """体修：锻炼肉体，提升攻击/气血/防御."""
+    eco, store = plugin.eco, plugin.store
+    cfg = eco.body_training
+    now = time.time()
+    state = player.get("body") or {}
+    today = time.strftime("%Y-%m-%d")
+
+    # 每日次数重置
+    if state.get("date") != today:
+        state = {"date": today, "times": 0, "last": 0}
+    left_cd = state.get("last", 0) + cfg["cooldown_minutes"] * 60 - now
+    if left_cd > 0:
+        return None, f"肉体还没缓过来，还需 {int(left_cd // 60)} 分 {int(left_cd % 60)} 秒。"
+    if state["times"] >= cfg["max_per_day"]:
+        return None, f"今日已锻炼 {cfg['max_per_day']} 次，过量伤身，明天再来。"
+
+    fee = cfg["fee"]
+    coins = player.get("coins", 0)
+    if coins < fee:
+        return None, f"锻炼需要 {fee} 辰（药浴），你只有 {coins}。"
+
+    level = player.get("level", 1)
+    scale = cfg["per_level_scale"] ** (level - 1)
+    gain_atk = max(1, int(cfg["base_gain"]["attack"] * scale))
+    gain_hp = max(1, int(cfg["base_gain"]["hp"] * scale))
+    gain_def = max(1, int(cfg["base_gain"]["defense"] * scale))
+
+    trained = dict(player.get("trained") or {})
+    trained["attack"] = trained.get("attack", 0) + gain_atk
+    trained["hp"] = trained.get("hp", 0) + gain_hp
+    trained["defense"] = trained.get("defense", 0) + gain_def
+
+    state.update(times=state["times"] + 1, last=now)
+    store.update_player(uid, coins=coins - fee, trained=trained, body=state)
+
+    total = (trained["attack"], trained["hp"], trained["defense"])
+    lines = [
+        f"你打熬筋骨、药浴淬体。",
+        f"消耗辰：{fee}",
+        f"攻击 +{gain_atk}　气血 +{gain_hp}　防御 +{gain_def}",
+        "",
+        f"今日已锻炼 {state['times']}/{cfg['max_per_day']} 次",
+        f"体修累计：攻击 {total[0]}　气血 {total[1]}　防御 {total[2]}",
+        f"下次锻炼需 {cfg['cooldown_minutes']} 分钟后",
+    ]
+    return render_text_card("体修 · 淬体", lines,
+                            accent_lines=[f"攻击 +{gain_atk}　气血 +{gain_hp}　防御 +{gain_def}"]), None
+
+
 def my_panel(plugin, player: dict):
     """个人面板：境界、辰、装备属性、套装效果."""
     eco = plugin.eco
@@ -371,6 +518,7 @@ def my_panel(plugin, player: dict):
         f"灵力：{player.get('spirit', 0)}　魔力：{player.get('mp', 0)}",
         f"总护甲：{stats['armor']}　减伤：{stats['dmg_reduce'] * 100:.0f}%　减蓝耗：{stats['mp_reduce'] * 100:.0f}%",
         f"攻击：{stats['attack']}　法强：{stats['magic']}　全元素伤害：+{stats['elem_all'] * 100:.0f}%",
+        f"体修：攻击 {stats['attack']} · 气血 {stats.get('bonus_hp', 0)} · 护甲 {stats['armor']}",
         "【装备】",
     ]
     for slot in ("头", "身", "裤", "鞋"):
