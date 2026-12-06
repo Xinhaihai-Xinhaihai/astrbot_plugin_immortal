@@ -301,17 +301,28 @@ def enhance(plugin, uid: str, player: dict, slot: str):
         return None, f"强化到 +{target} 需要 {fee} 辰，你只有 {player.get('coins', 0)}。"
 
     store.update_player(uid, coins=player.get("coins", 0) - fee)
-    fail_from = eco.enhance["fail_destroy_from"]
-    if target >= fail_from and random.random() < 0.25:
+    cfg = eco.enhance
+    rate = cfg["success_by_target"].get(str(target), 0.3)
+
+    if random.random() < rate:
+        rec["plus"] = target
+        equipped[slot] = rec
+        store.update_player(uid, equipped=equipped)
+        return None, f"强化成功！{rec['name']} 现在是 +{target}（成功率 {rate*100:.0f}%）。"
+
+    # 失败：+9 有概率直接碎掉，+5 起掉一级，低于 +5 只是白花辰
+    if target >= cfg["fail_destroy_from"] and random.random() < cfg["destroy_chance"]:
+        del equipped[slot]
+        store.update_player(uid, equipped=equipped)
+        return None, f"强化失败！{rec['name']} 承受不住力量，碎裂了。{fee} 辰打了水漂。"
+    if target >= cfg["fail_drop_from"]:
         rec["plus"] = max(0, plus - 1)
         equipped[slot] = rec
         store.update_player(uid, equipped=equipped)
-        return None, f"强化失败！{rec['name']} 掉到 +{rec['plus']}，{fee} 辰没了。"
-
-    rec["plus"] = target
+        return None, f"强化失败！{rec['name']} 掉到 +{rec['plus']}（成功率 {rate*100:.0f}%），{fee} 辰没了。"
     equipped[slot] = rec
     store.update_player(uid, equipped=equipped)
-    return None, f"强化成功！{rec['name']} 现在是 +{target}。"
+    return None, f"强化失败！{rec['name']} 保持 +{plus}（成功率 {rate*100:.0f}%），{fee} 辰没了。"
 
 
 def my_panel(plugin, player: dict):

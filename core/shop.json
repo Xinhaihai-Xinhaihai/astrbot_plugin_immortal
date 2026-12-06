@@ -154,6 +154,19 @@
   ],
   "max_level": 9,
   "per_level_pct": 0.12,
-  "fail_destroy_from": 7
+  "success_by_target": {
+   "1": 1.0,
+   "2": 1.0,
+   "3": 0.95,
+   "4": 0.88,
+   "5": 0.8,
+   "6": 0.7,
+   "7": 0.58,
+   "8": 0.45,
+   "9": 0.32
+  },
+  "fail_drop_from": 5,
+  "fail_destroy_from": 9,
+  "destroy_chance": 0.3
  }
 }
