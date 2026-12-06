@@ -60,7 +60,7 @@ def duel_begin(plugin, uid: str, player: dict, group_id: str, target_id: str, ta
         f"{player['nickname']}　气血 {a_hp}",
         f"{target['nickname']}　气血 {b_hp}",
         "双方轮流出手（技能或普攻），每回合 30 秒内未出手自动跳过",
-        "发送 出招 <技能名> / 普攻 / 认输",
+        "每回合可：出招 <技能名> / 普攻 / 喝药 <药水> / 认输",
         duel.tend_fn(uid),
     ])
     return img, None
@@ -89,6 +89,45 @@ def duel_action(plugin, uid: str, player: dict, group_id: str, kind: str, arg: s
         d.winner = d.other(uid)
         d.log.append(f"{d.name_of(uid)} 认输")
         return _settle(plugin, d), None
+
+    # 回合内喝药：消耗本回合，换来增益/回复
+    if kind == "potion":
+        pname = (arg or "").strip()
+        inv = dict(player.get("inventory") or {})
+        pdef = plugin.eco.potion_by_name.get(pname)
+        if not pdef:
+            return None, f"没有叫「{pname}」的药水。发 `药剂铺` 看看。"
+        if inv.get(pname, 0) <= 0:
+            return None, f"背包里没有 {pname}。"
+        inv[pname] -= 1
+        if inv[pname] <= 0:
+            del inv[pname]
+
+        eff, val = pdef["effect"], pdef["value"]
+        if eff == "mp":
+            cap = plugin.book.max_mp(player.get("level", 1))
+            plugin.store.update_player(uid, inventory=inv,
+                                       mp=min(cap, player.get("mp", cap) + val))
+            note = f"回复魔力 {val}"
+        elif eff == "spirit":
+            plugin.store.update_player(uid, inventory=inv,
+                                       spirit=player.get("spirit", 0) + val)
+            note = f"回复灵力 {val}"
+        elif eff == "heal":
+            d.hp[uid] = min(d.max_hp[uid], d.hp[uid] + val)
+            plugin.store.update_player(uid, inventory=inv)
+            note = f"回复气血 {val}（现 {d.hp[uid]}）"
+        else:
+            buffs = dict(player.get("buffs") or {})
+            buffs[eff] = val
+            plugin.store.update_player(uid, inventory=inv, buffs=buffs)
+            note = f"获得增益：{pdef['desc']}"
+        d.log.append(f"第 {d.round} 回合 · {d.name_of(uid)} 喝下「{pname}」，{note}")
+        d._advance_turn()
+        d.check_round_limit()
+        if d.finished:
+            return _settle(plugin, d), None
+        return _duel_view(d), None
 
     book = plugin.book
     stats = equip_stats(plugin.eco, player)

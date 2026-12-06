@@ -72,7 +72,7 @@
     "name": "灭仓库老鼠",
     "desc": "粮仓里的老鼠快成灾了。",
     "materials": [
-     "鼠尾"
+     "鼠须草"
     ],
     "spirit_base": 5
    },
@@ -90,7 +90,7 @@
     "name": "寻找丢失的铜铃",
     "desc": "庙里的铜铃不知被谁拿走。",
     "materials": [
-     "铜铃"
+     "铜铃草"
     ],
     "spirit_base": 5
    },
@@ -99,7 +99,7 @@
     "name": "陪商人走夜路",
     "desc": "商人不放心独自走夜路。",
     "materials": [
-     "铜币袋"
+     "铜砂"
     ],
     "spirit_base": 5
    },
@@ -127,7 +127,7 @@
     "name": "寻找迷路的小孩",
     "desc": "有个孩子跑进树林没回来。",
     "materials": [
-     "童鞋"
+     "旧布片"
     ],
     "spirit_base": 5
    },
@@ -154,7 +154,7 @@
     "name": "修补渔网",
     "desc": "渔夫的网被鱼咬穿了。",
     "materials": [
-     "鱼骨"
+     "鱼鳞片"
     ],
     "spirit_base": 5
    },
@@ -293,7 +293,7 @@
     "name": "护卫商队",
     "desc": "商队要穿过一段不太平的路。",
     "materials": [
-     "商队徽记"
+     "铜徽片"
     ],
     "spirit_base": 12
    },
@@ -302,7 +302,7 @@
     "name": "探索废弃农舍",
     "desc": "农舍里传出怪异声响。",
     "materials": [
-     "旧钥匙"
+     "锈铁片"
     ],
     "spirit_base": 12
    },
@@ -357,7 +357,7 @@
     "name": "寻找遗失的剑",
     "desc": "铁匠的成名之作丢了。",
     "materials": [
-     "断剑"
+     "断刃残片"
     ],
     "spirit_base": 12
    },
@@ -402,7 +402,7 @@
     "name": "寻找宝箱钥匙",
     "desc": "废墟里藏着一个宝箱。",
     "materials": [
-     "宝箱钥匙"
+     "匣心铁"
     ],
     "spirit_base": 12
    },
@@ -447,7 +447,7 @@
     "name": "寻找丢失的账本",
     "desc": "商人把账本弄丢了。",
     "materials": [
-     "账本"
+     "旧纸页"
     ],
     "spirit_base": 12
    },
@@ -483,7 +483,7 @@
     "name": "讨伐野狼头目",
     "desc": "狼群有个狡猾的头目。",
     "materials": [
-     "狼头皮"
+     "狼鬃毛"
     ],
     "spirit_base": 12
    },
@@ -642,7 +642,7 @@
     "name": "护送逃犯",
     "desc": "这个逃犯其实是冤枉的。",
     "materials": [
-     "真凭据"
+     "朱砂印"
     ],
     "spirit_base": 35
    },
@@ -705,7 +705,7 @@
     "name": "寻找被掳的村民",
     "desc": "有村民被魔兽掳走了。",
     "materials": [
-     "村民信物"
+     "木刻符"
     ],
     "spirit_base": 35
    },
@@ -751,7 +751,7 @@
     "name": "寻找失传的药方",
     "desc": "药师的祖传药方丢了。",
     "materials": [
-     "残页"
+     "残卷页"
     ],
     "spirit_base": 35
    },
@@ -787,7 +787,7 @@
     "name": "护送囚车",
     "desc": "囚车要押送到主城。",
     "materials": [
-     "押送令牌"
+     "铁令牌"
     ],
     "spirit_base": 35
    },
@@ -854,7 +854,7 @@
     "name": "守护要塞三日",
     "desc": "边境要塞告急。",
     "materials": [
-     "要塞徽章"
+     "要塞铁片"
     ],
     "spirit_base": 80
    },
@@ -963,7 +963,7 @@
     "name": "清理古代墓穴",
     "desc": "古墓里的亡灵开始苏醒。",
     "materials": [
-     "墓穴金饰"
+     "墓穴金片"
     ],
     "spirit_base": 80
    },
@@ -1028,7 +1028,7 @@
     "name": "调查失踪的船只",
     "desc": "港口有一艘船莫名其妙失踪。",
     "materials": [
-     "船锚"
+     "沉船铁锚"
     ],
     "spirit_base": 80
    },
@@ -1037,7 +1037,7 @@
     "name": "守护祭典",
     "desc": "祭典期间需要有人巡逻。",
     "materials": [
-     "祭典令牌"
+     "祭典木牌"
     ],
     "spirit_base": 80
    },
@@ -1100,7 +1100,7 @@
     "name": "护送流民",
     "desc": "流民要去安全的城镇。",
     "materials": [
-     "流民信物"
+     "流民布符"
     ],
     "spirit_base": 80
    }
@@ -1121,7 +1121,7 @@
     "name": "探索禁地",
     "desc": "大陆上有七处禁地不可轻易踏入。",
     "materials": [
-     "禁地封印石"
+     "禁地符石"
     ],
     "spirit_base": 200
    },
@@ -1130,7 +1130,7 @@
     "name": "猎杀深渊领主",
     "desc": "一位深渊领主入侵了边境。",
     "materials": [
-     "深渊令"
+     "深渊铁令"
     ],
     "spirit_base": 200
    },
@@ -1166,7 +1166,7 @@
     "name": "守护主城",
     "desc": "主城正在遭受魔物围攻。",
     "materials": [
-     "主城勋章"
+     "主城铁章"
     ],
     "spirit_base": 200
    },
@@ -1220,7 +1220,7 @@
     "name": "探索幽灵船",
     "desc": "幽灵船在这片海域漂流了百年。",
     "materials": [
-     "幽灵船锚"
+     "幽灵铁锚"
     ],
     "spirit_base": 200
    },
@@ -1229,7 +1229,7 @@
     "name": "寻找失落的王冠",
     "desc": "王冠被藏在某个古墓。",
     "materials": [
-     "王冠碎片"
+     "冠冕金片"
     ],
     "spirit_base": 200
    },
@@ -1247,7 +1247,7 @@
     "name": "潜入深渊要塞",
     "desc": "要塞里有不为人知的秘密。",
     "materials": [
-     "要塞钥匙"
+     "锈铜钥"
     ],
     "spirit_base": 200
    },
@@ -1328,7 +1328,7 @@
     "name": "护送大祭司",
     "desc": "大祭司要前往神殿朝圣。",
     "materials": [
-     "神官印"
+     "神官玉牌"
     ],
     "spirit_base": 200
    },
@@ -1337,7 +1337,7 @@
     "name": "寻找遗失的神器",
     "desc": "一件神器不翼而飞。",
     "materials": [
-     "神器残片"
+     "神器晶片"
     ],
     "spirit_base": 200
    },
@@ -1384,7 +1384,7 @@
     "name": "讨伐十大魔将",
     "desc": "十大魔将之一入侵了大陆。",
     "materials": [
-     "魔将令",
+     "魔将铁令",
      "魔将血"
     ],
     "spirit_base": 450
@@ -1421,7 +1421,7 @@
     "name": "讨伐灭世教团",
     "desc": "灭世教团准备毁灭一个王国。",
     "materials": [
-     "教团圣印"
+     "黑曜石印"
     ],
     "spirit_base": 450
    },
@@ -1439,7 +1439,7 @@
     "name": "潜入魔界",
     "desc": "魔界深处藏着重大的秘密。",
     "materials": [
-     "魔界通行令"
+     "魔界铁令"
     ],
     "spirit_base": 450
    },
@@ -1592,7 +1592,7 @@
     "name": "潜入天空之城",
     "desc": "天空之城漂浮在云层之上。",
     "materials": [
-     "天空城令"
+     "云铁令"
     ],
     "spirit_base": 450
    },
@@ -1637,7 +1637,7 @@
     "name": "守护封印之门",
     "desc": "门后封印着一位上古邪神。",
     "materials": [
-     "封印钥匙"
+     "封印钥晶"
     ],
     "spirit_base": 450
    },
@@ -1793,7 +1793,7 @@
     "name": "潜入天界",
     "desc": "天界的秘密不能被凡人知道。",
     "materials": [
-     "天界令"
+     "天界玉令"
     ],
     "spirit_base": 1000
    },
@@ -1811,7 +1811,7 @@
     "name": "寻找创世神器",
     "desc": "能创造世界的武器。",
     "materials": [
-     "创世神器碎片"
+     "神器晶核"
     ],
     "spirit_base": 1000
    },
@@ -1865,7 +1865,7 @@
     "name": "潜入神界议会",
     "desc": "神界议会暗流涌动。",
     "materials": [
-     "议会令牌"
+     "议会议事牌"
     ],
     "spirit_base": 1000
    },
@@ -2338,7 +2338,7 @@
     "name": "潜入天界议会",
     "desc": "天界议会的秘密扑朔迷离。",
     "materials": [
-     "议会密印"
+     "议会玉印"
     ],
     "spirit_base": 6000
    },
@@ -2478,7 +2478,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "史莱姆凝胶",
+   "group": "灵材",
+   "use": "direct"
   },
   "野兔皮": {
    "rarity": "常见",
@@ -2487,7 +2490,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "野兔皮",
+   "group": "器材",
+   "use": "craft"
   },
   "铜矿石": {
    "rarity": "常见",
@@ -2496,7 +2502,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "铜矿石",
+   "group": "器材",
+   "use": "craft"
   },
   "晨露草": {
    "rarity": "常见",
@@ -2505,7 +2514,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "晨露草",
+   "group": "灵材",
+   "use": "direct"
   },
   "木材": {
    "rarity": "常见",
@@ -2514,7 +2526,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "木材",
+   "group": "器材",
+   "use": "craft"
   },
   "铁钉": {
    "rarity": "常见",
@@ -2523,7 +2538,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "铁钉",
+   "group": "器材",
+   "use": "craft"
   },
   "山羊毛": {
    "rarity": "常见",
@@ -2532,7 +2550,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "山羊毛",
+   "group": "奇物",
+   "use": "craft"
   },
   "青苔": {
    "rarity": "常见",
@@ -2541,16 +2562,22 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "青苔",
+   "group": "灵材",
+   "use": "direct"
   },
-  "鼠尾": {
+  "鼠须草": {
    "rarity": "常见",
    "category": "任务物品",
    "effect_value": 20,
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "鼠须草",
+   "group": "奇物",
+   "use": "craft"
   },
   "粗铁矿": {
    "rarity": "常见",
@@ -2559,25 +2586,34 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "粗铁矿",
+   "group": "器材",
+   "use": "craft"
   },
-  "铜铃": {
+  "铜铃草": {
    "rarity": "常见",
    "category": "任务物品",
    "effect_value": 20,
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "铜铃草",
+   "group": "奇物",
+   "use": "craft"
   },
-  "铜币袋": {
+  "铜砂": {
    "rarity": "常见",
    "category": "货币类",
    "effect_value": 20,
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "铜砂",
+   "group": "奇物",
+   "use": "craft"
   },
   "野果": {
    "rarity": "常见",
@@ -2586,7 +2622,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "野果",
+   "group": "灵材",
+   "use": "direct"
   },
   "藤蔓": {
    "rarity": "常见",
@@ -2595,7 +2634,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "藤蔓",
+   "group": "灵材",
+   "use": "direct"
   },
   "虫壳": {
    "rarity": "常见",
@@ -2604,16 +2646,22 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "虫壳",
+   "group": "灵材",
+   "use": "direct"
   },
-  "童鞋": {
+  "旧布片": {
    "rarity": "常见",
    "category": "任务物品",
    "effect_value": 20,
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "旧布片",
+   "group": "奇物",
+   "use": "craft"
   },
   "乌鸦羽": {
    "rarity": "常见",
@@ -2622,7 +2670,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "乌鸦羽",
+   "group": "器材",
+   "use": "craft"
   },
   "萤火虫": {
    "rarity": "少见",
@@ -2631,16 +2682,22 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "萤火虫",
+   "group": "丹材",
+   "use": "craft"
   },
-  "鱼骨": {
+  "鱼鳞片": {
    "rarity": "常见",
    "category": "任务物品",
    "effect_value": 20,
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "鱼鳞片",
+   "group": "奇物",
+   "use": "craft"
   },
   "铜戒": {
    "rarity": "少见",
@@ -2649,7 +2706,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "铜戒",
+   "group": "器材",
+   "use": "craft"
   },
   "粮袋": {
    "rarity": "常见",
@@ -2658,7 +2718,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "粮袋",
+   "group": "灵材",
+   "use": "direct"
   },
   "蜂蜜": {
    "rarity": "少见",
@@ -2667,7 +2730,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "蜂蜜",
+   "group": "灵材",
+   "use": "direct"
   },
   "蜂蜡": {
    "rarity": "少见",
@@ -2676,7 +2742,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "蜂蜡",
+   "group": "灵材",
+   "use": "direct"
   },
   "野猪獠牙": {
    "rarity": "常见",
@@ -2685,7 +2754,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "野猪獠牙",
+   "group": "器材",
+   "use": "craft"
   },
   "淤泥石": {
    "rarity": "常见",
@@ -2694,7 +2766,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "淤泥石",
+   "group": "器材",
+   "use": "craft"
   },
   "干药材": {
    "rarity": "常见",
@@ -2703,7 +2778,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "干药材",
+   "group": "灵材",
+   "use": "direct"
   },
   "止血草": {
    "rarity": "常见",
@@ -2712,7 +2790,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "止血草",
+   "group": "灵材",
+   "use": "direct"
   },
   "碎石": {
    "rarity": "常见",
@@ -2721,7 +2802,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "碎石",
+   "group": "器材",
+   "use": "craft"
   },
   "药包": {
    "rarity": "少见",
@@ -2730,7 +2814,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "药包",
+   "group": "灵材",
+   "use": "direct"
   },
   "猫铃铛": {
    "rarity": "少见",
@@ -2739,7 +2826,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "猫铃铛",
+   "group": "器材",
+   "use": "craft"
   },
   "枯枝": {
    "rarity": "常见",
@@ -2748,7 +2838,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "枯枝",
+   "group": "丹材",
+   "use": "craft"
   },
   "蝙蝠翼膜": {
    "rarity": "少见",
@@ -2757,7 +2850,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "蝙蝠翼膜",
+   "group": "灵材",
+   "use": "direct"
   },
   "狼牙": {
    "rarity": "常见",
@@ -2766,7 +2862,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "狼牙",
+   "group": "器材",
+   "use": "craft"
   },
   "狼皮": {
    "rarity": "常见",
@@ -2775,25 +2874,34 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "狼皮",
+   "group": "器材",
+   "use": "craft"
   },
-  "商队徽记": {
+  "铜徽片": {
    "rarity": "常见",
    "category": "任务物品",
    "effect_value": 20,
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "铜徽片",
+   "group": "奇物",
+   "use": "craft"
   },
-  "旧钥匙": {
+  "锈铁片": {
    "rarity": "少见",
    "category": "任务物品",
    "effect_value": 50,
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "锈铁片",
+   "group": "奇物",
+   "use": "craft"
   },
   "夜色花": {
    "rarity": "少见",
@@ -2802,7 +2910,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "夜色花",
+   "group": "灵材",
+   "use": "direct"
   },
   "铁刀": {
    "rarity": "少见",
@@ -2811,7 +2922,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "铁刀",
+   "group": "器材",
+   "use": "craft"
   },
   "粗金块": {
    "rarity": "少见",
@@ -2820,7 +2934,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "粗金块",
+   "group": "奇物",
+   "use": "craft"
   },
   "矿工头灯": {
    "rarity": "少见",
@@ -2829,7 +2946,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "矿工头灯",
+   "group": "奇物",
+   "use": "craft"
   },
   "符纸": {
    "rarity": "少见",
@@ -2838,7 +2958,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "符纸",
+   "group": "器材",
+   "use": "craft"
   },
   "野猪王獠牙": {
    "rarity": "少见",
@@ -2847,16 +2970,22 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "野猪王獠牙",
+   "group": "器材",
+   "use": "craft"
   },
-  "断剑": {
+  "断刃残片": {
    "rarity": "少见",
    "category": "任务物品",
    "effect_value": 50,
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "断刃残片",
+   "group": "奇物",
+   "use": "craft"
   },
   "枯萎样本": {
    "rarity": "少见",
@@ -2865,7 +2994,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "枯萎样本",
+   "group": "奇物",
+   "use": "craft"
   },
   "毒蛙腺体": {
    "rarity": "少见",
@@ -2874,7 +3006,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "毒蛙腺体",
+   "group": "丹材",
+   "use": "craft"
   },
   "盗贼匕首": {
    "rarity": "少见",
@@ -2883,7 +3018,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "盗贼匕首",
+   "group": "器材",
+   "use": "craft"
   },
   "油灯": {
    "rarity": "常见",
@@ -2892,16 +3030,22 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "油灯",
+   "group": "奇物",
+   "use": "craft"
   },
-  "宝箱钥匙": {
+  "匣心铁": {
    "rarity": "少见",
    "category": "任务物品",
    "effect_value": 50,
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "匣心铁",
+   "group": "奇物",
+   "use": "craft"
   },
   "羊毛": {
    "rarity": "常见",
@@ -2910,7 +3054,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "羊毛",
+   "group": "奇物",
+   "use": "craft"
   },
   "巨蜥鳞": {
    "rarity": "少见",
@@ -2919,7 +3066,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "巨蜥鳞",
+   "group": "器材",
+   "use": "craft"
   },
   "月见草": {
    "rarity": "少见",
@@ -2928,7 +3078,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "月见草",
+   "group": "灵材",
+   "use": "direct"
   },
   "桥钉": {
    "rarity": "常见",
@@ -2937,16 +3090,22 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "桥钉",
+   "group": "器材",
+   "use": "craft"
   },
-  "账本": {
+  "旧纸页": {
    "rarity": "少见",
    "category": "任务物品",
    "effect_value": 50,
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "旧纸页",
+   "group": "奇物",
+   "use": "craft"
   },
   "狼王牙": {
    "rarity": "少见",
@@ -2955,7 +3114,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "狼王牙",
+   "group": "器材",
+   "use": "craft"
   },
   "木马": {
    "rarity": "常见",
@@ -2964,7 +3126,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "木马",
+   "group": "奇物",
+   "use": "craft"
   },
   "泉眼石": {
    "rarity": "少见",
@@ -2973,16 +3138,22 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "泉眼石",
+   "group": "丹材",
+   "use": "craft"
   },
-  "狼头皮": {
+  "狼鬃毛": {
    "rarity": "少见",
    "category": "任务物品",
    "effect_value": 50,
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "狼鬃毛",
+   "group": "奇物",
+   "use": "craft"
   },
   "旧砖": {
    "rarity": "常见",
@@ -2991,7 +3162,10 @@
    "cooldown_minutes": 30,
    "max_daily_uses": 5,
    "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "overdose_penalty": 10,
+   "name": "旧砖",
+   "group": "器材",
+   "use": "craft"
   },
   "猎户弓": {
    "rarity": "少见",
@@ -3000,7 +3174,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "猎户弓",
+   "group": "器材",
+   "use": "craft"
   },
   "铁线藤": {
    "rarity": "少见",
@@ -3009,7 +3186,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "铁线藤",
+   "group": "灵材",
+   "use": "direct"
   },
   "古井苔": {
    "rarity": "少见",
@@ -3018,7 +3198,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "古井苔",
+   "group": "灵材",
+   "use": "direct"
   },
   "庙石": {
    "rarity": "少见",
@@ -3027,7 +3210,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "庙石",
+   "group": "器材",
+   "use": "craft"
   },
   "低阶水晶": {
    "rarity": "少见",
@@ -3036,7 +3222,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "低阶水晶",
+   "group": "丹材",
+   "use": "craft"
   },
   "雾精尘": {
    "rarity": "少见",
@@ -3045,7 +3234,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "雾精尘",
+   "group": "丹材",
+   "use": "craft"
   },
   "妖精翅膀": {
    "rarity": "稀有",
@@ -3054,7 +3246,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "妖精翅膀",
+   "group": "丹材",
+   "use": "craft"
   },
   "迷雾露": {
    "rarity": "稀有",
@@ -3063,7 +3258,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "迷雾露",
+   "group": "灵材",
+   "use": "direct"
   },
   "藤心": {
    "rarity": "稀有",
@@ -3072,7 +3270,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "藤心",
+   "group": "丹材",
+   "use": "craft"
   },
   "毒刺": {
    "rarity": "稀有",
@@ -3081,7 +3282,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "毒刺",
+   "group": "器材",
+   "use": "craft"
   },
   "矿灯": {
    "rarity": "少见",
@@ -3090,7 +3294,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "矿灯",
+   "group": "奇物",
+   "use": "craft"
   },
   "洞窟晶石": {
    "rarity": "稀有",
@@ -3099,7 +3306,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "洞窟晶石",
+   "group": "丹材",
+   "use": "craft"
   },
   "雷角": {
    "rarity": "稀有",
@@ -3108,7 +3318,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "雷角",
+   "group": "器材",
+   "use": "craft"
   },
   "药材包": {
    "rarity": "少见",
@@ -3117,7 +3330,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "药材包",
+   "group": "灵材",
+   "use": "direct"
   },
   "矿脉样本": {
    "rarity": "稀有",
@@ -3126,7 +3342,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "矿脉样本",
+   "group": "奇物",
+   "use": "craft"
   },
   "鹰羽": {
    "rarity": "稀有",
@@ -3135,7 +3354,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "鹰羽",
+   "group": "器材",
+   "use": "craft"
   },
   "鹰喙": {
    "rarity": "稀有",
@@ -3144,7 +3366,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "鹰喙",
+   "group": "器材",
+   "use": "craft"
   },
   "诅咒样本": {
    "rarity": "稀有",
@@ -3153,7 +3378,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "诅咒样本",
+   "group": "奇物",
+   "use": "craft"
   },
   "魔虫甲壳": {
    "rarity": "稀有",
@@ -3162,16 +3390,22 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "魔虫甲壳",
+   "group": "器材",
+   "use": "craft"
   },
-  "真凭据": {
+  "朱砂印": {
    "rarity": "稀有",
    "category": "任务物品",
    "effect_value": 120,
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "朱砂印",
+   "group": "奇物",
+   "use": "craft"
   },
   "法师杖头": {
    "rarity": "稀有",
@@ -3180,7 +3414,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "法师杖头",
+   "group": "器材",
+   "use": "craft"
   },
   "怨灵泪": {
    "rarity": "稀有",
@@ -3189,7 +3426,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "怨灵泪",
+   "group": "丹材",
+   "use": "craft"
   },
   "月光石": {
    "rarity": "稀有",
@@ -3198,7 +3438,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "月光石",
+   "group": "丹材",
+   "use": "craft"
   },
   "岩甲壳": {
    "rarity": "稀有",
@@ -3207,7 +3450,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "岩甲壳",
+   "group": "器材",
+   "use": "craft"
   },
   "阵纹石": {
    "rarity": "稀有",
@@ -3216,7 +3462,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "阵纹石",
+   "group": "器材",
+   "use": "craft"
   },
   "火蜥鳞": {
    "rarity": "稀有",
@@ -3225,16 +3474,22 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "火蜥鳞",
+   "group": "器材",
+   "use": "craft"
   },
-  "村民信物": {
+  "木刻符": {
    "rarity": "稀有",
    "category": "任务物品",
    "effect_value": 120,
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "木刻符",
+   "group": "奇物",
+   "use": "craft"
   },
   "毒气囊": {
    "rarity": "稀有",
@@ -3243,7 +3498,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "毒气囊",
+   "group": "丹材",
+   "use": "craft"
   },
   "船钉": {
    "rarity": "少见",
@@ -3252,7 +3510,10 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "船钉",
+   "group": "器材",
+   "use": "craft"
   },
   "水精石": {
    "rarity": "稀有",
@@ -3261,7 +3522,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "水精石",
+   "group": "丹材",
+   "use": "craft"
   },
   "冰狼心": {
    "rarity": "稀有",
@@ -3270,7 +3534,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "冰狼心",
+   "group": "丹材",
+   "use": "craft"
   },
   "遗迹图": {
    "rarity": "稀有",
@@ -3279,16 +3546,22 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "遗迹图",
+   "group": "奇物",
+   "use": "craft"
   },
-  "残页": {
+  "残卷页": {
    "rarity": "稀有",
    "category": "任务物品",
    "effect_value": 120,
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "残卷页",
+   "group": "奇物",
+   "use": "craft"
   },
   "净化砂": {
    "rarity": "稀有",
@@ -3297,7 +3570,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "净化砂",
+   "group": "丹材",
+   "use": "craft"
   },
   "影豹皮": {
    "rarity": "稀有",
@@ -3306,7 +3582,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "影豹皮",
+   "group": "器材",
+   "use": "craft"
   },
   "兽骨": {
    "rarity": "少见",
@@ -3315,16 +3594,22 @@
    "cooldown_minutes": 60,
    "max_daily_uses": 3,
    "overdose_side_effect": "灵力紊乱，损失 30 点灵力",
-   "overdose_penalty": 30
+   "overdose_penalty": 30,
+   "name": "兽骨",
+   "group": "奇物",
+   "use": "craft"
   },
-  "押送令牌": {
+  "铁令牌": {
    "rarity": "稀有",
    "category": "任务物品",
    "effect_value": 120,
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "铁令牌",
+   "group": "奇物",
+   "use": "craft"
   },
   "古剑碎片": {
    "rarity": "稀有",
@@ -3333,7 +3618,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "古剑碎片",
+   "group": "器材",
+   "use": "craft"
   },
   "亡魂铁": {
    "rarity": "稀有",
@@ -3342,7 +3630,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "亡魂铁",
+   "group": "器材",
+   "use": "craft"
   },
   "星辰砂": {
    "rarity": "稀有",
@@ -3351,7 +3642,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "星辰砂",
+   "group": "丹材",
+   "use": "craft"
   },
   "战场残铁": {
    "rarity": "稀有",
@@ -3360,7 +3654,10 @@
    "cooldown_minutes": 120,
    "max_daily_uses": 2,
    "overdose_side_effect": "灵力逆流，损失 80 点灵力",
-   "overdose_penalty": 80
+   "overdose_penalty": 80,
+   "name": "战场残铁",
+   "group": "器材",
+   "use": "craft"
   },
   "血月牙": {
    "rarity": "史诗",
@@ -3369,7 +3666,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "血月牙",
+   "group": "器材",
+   "use": "craft"
   },
   "魔狼皮": {
    "rarity": "史诗",
@@ -3378,7 +3678,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "魔狼皮",
+   "group": "器材",
+   "use": "craft"
   },
   "深渊石": {
    "rarity": "史诗",
@@ -3387,7 +3690,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "深渊石",
+   "group": "丹材",
+   "use": "craft"
   },
   "裂隙晶": {
    "rarity": "史诗",
@@ -3396,16 +3702,22 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "裂隙晶",
+   "group": "丹材",
+   "use": "craft"
   },
-  "要塞徽章": {
+  "要塞铁片": {
    "rarity": "史诗",
    "category": "任务物品",
    "effect_value": 300,
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "要塞铁片",
+   "group": "奇物",
+   "use": "craft"
   },
   "鳄鱼皮": {
    "rarity": "史诗",
@@ -3414,7 +3726,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "鳄鱼皮",
+   "group": "器材",
+   "use": "craft"
   },
   "巨鳄牙": {
    "rarity": "史诗",
@@ -3423,7 +3738,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "巨鳄牙",
+   "group": "器材",
+   "use": "craft"
   },
   "秘银块": {
    "rarity": "史诗",
@@ -3432,7 +3750,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "秘银块",
+   "group": "器材",
+   "use": "craft"
   },
   "狂化晶核": {
    "rarity": "史诗",
@@ -3441,7 +3762,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "狂化晶核",
+   "group": "丹材",
+   "use": "craft"
   },
   "邪教符骨": {
    "rarity": "史诗",
@@ -3450,7 +3774,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "邪教符骨",
+   "group": "丹材",
+   "use": "craft"
   },
   "圣物封印盒": {
    "rarity": "史诗",
@@ -3459,7 +3786,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "圣物封印盒",
+   "group": "奇物",
+   "use": "craft"
   },
   "遗迹石板": {
    "rarity": "史诗",
@@ -3468,7 +3798,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "遗迹石板",
+   "group": "奇物",
+   "use": "craft"
   },
   "瘟疫样本": {
    "rarity": "史诗",
@@ -3477,7 +3810,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "瘟疫样本",
+   "group": "奇物",
+   "use": "craft"
   },
   "幽灵珠": {
    "rarity": "史诗",
@@ -3486,7 +3822,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "幽灵珠",
+   "group": "丹材",
+   "use": "craft"
   },
   "熔岩核心": {
    "rarity": "史诗",
@@ -3495,7 +3834,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "熔岩核心",
+   "group": "器材",
+   "use": "craft"
   },
   "商队旗": {
    "rarity": "史诗",
@@ -3504,7 +3846,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "商队旗",
+   "group": "奇物",
+   "use": "craft"
   },
   "刺客匕首": {
    "rarity": "史诗",
@@ -3513,16 +3858,22 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "刺客匕首",
+   "group": "器材",
+   "use": "craft"
   },
-  "墓穴金饰": {
+  "墓穴金片": {
    "rarity": "史诗",
    "category": "财富",
    "effect_value": 300,
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "墓穴金片",
+   "group": "奇物",
+   "use": "craft"
   },
   "雪熊毛皮": {
    "rarity": "史诗",
@@ -3531,7 +3882,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "雪熊毛皮",
+   "group": "器材",
+   "use": "craft"
   },
   "熊胆": {
    "rarity": "史诗",
@@ -3540,7 +3894,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "熊胆",
+   "group": "灵材",
+   "use": "direct"
   },
   "树妖之心": {
    "rarity": "史诗",
@@ -3549,7 +3906,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "树妖之心",
+   "group": "丹材",
+   "use": "craft"
   },
   "使者密函": {
    "rarity": "史诗",
@@ -3558,7 +3918,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "使者密函",
+   "group": "奇物",
+   "use": "craft"
   },
   "符文石": {
    "rarity": "史诗",
@@ -3567,7 +3930,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "符文石",
+   "group": "器材",
+   "use": "craft"
   },
   "魔物牙": {
    "rarity": "史诗",
@@ -3576,7 +3942,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "魔物牙",
+   "group": "器材",
+   "use": "craft"
   },
   "矿石": {
    "rarity": "史诗",
@@ -3585,7 +3954,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "矿石",
+   "group": "器材",
+   "use": "craft"
   },
   "食梦粉": {
    "rarity": "史诗",
@@ -3594,25 +3966,34 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "食梦粉",
+   "group": "丹材",
+   "use": "craft"
   },
-  "船锚": {
+  "沉船铁锚": {
    "rarity": "史诗",
    "category": "任务物品",
    "effect_value": 300,
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "沉船铁锚",
+   "group": "奇物",
+   "use": "craft"
   },
-  "祭典令牌": {
+  "祭典木牌": {
    "rarity": "史诗",
    "category": "任务物品",
    "effect_value": 300,
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "祭典木牌",
+   "group": "奇物",
+   "use": "craft"
   },
   "神木心": {
    "rarity": "史诗",
@@ -3621,7 +4002,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "神木心",
+   "group": "奇物",
+   "use": "craft"
   },
   "雷鸟羽": {
    "rarity": "史诗",
@@ -3630,7 +4014,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "雷鸟羽",
+   "group": "器材",
+   "use": "craft"
   },
   "蠕虫甲": {
    "rarity": "史诗",
@@ -3639,7 +4026,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "蠕虫甲",
+   "group": "器材",
+   "use": "craft"
   },
   "秘法残卷": {
    "rarity": "史诗",
@@ -3648,7 +4038,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "秘法残卷",
+   "group": "奇物",
+   "use": "craft"
   },
   "神庙核心": {
    "rarity": "史诗",
@@ -3657,7 +4050,10 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "神庙核心",
+   "group": "奇物",
+   "use": "craft"
   },
   "黑巫血晶": {
    "rarity": "史诗",
@@ -3666,16 +4062,22 @@
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "黑巫血晶",
+   "group": "丹材",
+   "use": "craft"
   },
-  "流民信物": {
+  "流民布符": {
    "rarity": "史诗",
    "category": "任务物品",
    "effect_value": 300,
    "cooldown_minutes": 180,
    "max_daily_uses": 1,
    "overdose_side_effect": "经脉受损，损失 150 点灵力",
-   "overdose_penalty": 150
+   "overdose_penalty": 150,
+   "name": "流民布符",
+   "group": "奇物",
+   "use": "craft"
   },
   "虚空碎片": {
    "rarity": "传说",
@@ -3684,7 +4086,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "虚空碎片",
+   "group": "丹材",
+   "use": "craft"
   },
   "魔物之核": {
    "rarity": "传说",
@@ -3693,25 +4098,34 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "魔物之核",
+   "group": "丹材",
+   "use": "craft"
   },
-  "禁地封印石": {
+  "禁地符石": {
    "rarity": "传说",
    "category": "封印材料",
    "effect_value": 800,
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "禁地符石",
+   "group": "器材",
+   "use": "craft"
   },
-  "深渊令": {
+  "深渊铁令": {
    "rarity": "传说",
    "category": "任务物品",
    "effect_value": 800,
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "深渊铁令",
+   "group": "奇物",
+   "use": "craft"
   },
   "龙牙": {
    "rarity": "传说",
@@ -3720,7 +4134,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "龙牙",
+   "group": "器材",
+   "use": "craft"
   },
   "堕化圣契": {
    "rarity": "传说",
@@ -3729,7 +4146,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "堕化圣契",
+   "group": "丹材",
+   "use": "craft"
   },
   "时空砂": {
    "rarity": "传说",
@@ -3738,16 +4158,22 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "时空砂",
+   "group": "奇物",
+   "use": "craft"
   },
-  "主城勋章": {
+  "主城铁章": {
    "rarity": "传说",
    "category": "荣誉",
    "effect_value": 800,
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "主城铁章",
+   "group": "奇物",
+   "use": "craft"
   },
   "王宫禁制碎片": {
    "rarity": "传说",
@@ -3756,7 +4182,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "王宫禁制碎片",
+   "group": "器材",
+   "use": "craft"
   },
   "血魔之血": {
    "rarity": "传说",
@@ -3765,7 +4194,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "血魔之血",
+   "group": "丹材",
+   "use": "craft"
   },
   "精灵之泪": {
    "rarity": "传说",
@@ -3774,7 +4206,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "精灵之泪",
+   "group": "丹材",
+   "use": "craft"
   },
   "暗影龙鳞": {
    "rarity": "传说",
@@ -3783,7 +4218,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "暗影龙鳞",
+   "group": "器材",
+   "use": "craft"
   },
   "熔火犬牙": {
    "rarity": "传说",
@@ -3792,25 +4230,34 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "熔火犬牙",
+   "group": "器材",
+   "use": "craft"
   },
-  "幽灵船锚": {
+  "幽灵铁锚": {
    "rarity": "传说",
    "category": "任务物品",
    "effect_value": 800,
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "幽灵铁锚",
+   "group": "奇物",
+   "use": "craft"
   },
-  "王冠碎片": {
+  "冠冕金片": {
    "rarity": "传说",
    "category": "任务物品",
    "effect_value": 800,
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "冠冕金片",
+   "group": "奇物",
+   "use": "craft"
   },
   "死灵法典": {
    "rarity": "传说",
@@ -3819,16 +4266,22 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "死灵法典",
+   "group": "奇物",
+   "use": "craft"
   },
-  "要塞钥匙": {
+  "锈铜钥": {
    "rarity": "传说",
    "category": "任务物品",
    "effect_value": 800,
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "锈铜钥",
+   "group": "奇物",
+   "use": "craft"
   },
   "天蚀羽": {
    "rarity": "传说",
@@ -3837,7 +4290,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "天蚀羽",
+   "group": "器材",
+   "use": "craft"
   },
   "冥河石": {
    "rarity": "传说",
@@ -3846,7 +4302,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "冥河石",
+   "group": "丹材",
+   "use": "craft"
   },
   "堕天使羽": {
    "rarity": "传说",
@@ -3855,7 +4314,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "堕天使羽",
+   "group": "器材",
+   "use": "craft"
   },
   "古龙鳞": {
    "rarity": "传说",
@@ -3864,7 +4326,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "古龙鳞",
+   "group": "器材",
+   "use": "craft"
   },
   "炎魔之心": {
    "rarity": "传说",
@@ -3873,7 +4338,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "炎魔之心",
+   "group": "丹材",
+   "use": "craft"
   },
   "圣光结晶": {
    "rarity": "传说",
@@ -3882,7 +4350,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "圣光结晶",
+   "group": "丹材",
+   "use": "craft"
   },
   "暗影教令": {
    "rarity": "传说",
@@ -3891,7 +4362,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "暗影教令",
+   "group": "奇物",
+   "use": "craft"
   },
   "混沌晶核": {
    "rarity": "传说",
@@ -3900,25 +4374,34 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "混沌晶核",
+   "group": "丹材",
+   "use": "craft"
   },
-  "神官印": {
+  "神官玉牌": {
    "rarity": "传说",
    "category": "荣誉",
    "effect_value": 800,
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "神官玉牌",
+   "group": "奇物",
+   "use": "craft"
   },
-  "神器残片": {
+  "神器晶片": {
    "rarity": "传说",
    "category": "神器材料",
    "effect_value": 800,
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "神器晶片",
+   "group": "奇物",
+   "use": "craft"
   },
   "怨魂王之冠": {
    "rarity": "传说",
@@ -3927,7 +4410,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "怨魂王之冠",
+   "group": "奇物",
+   "use": "craft"
   },
   "星陨核": {
    "rarity": "传说",
@@ -3936,7 +4422,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "星陨核",
+   "group": "丹材",
+   "use": "craft"
   },
   "永冻之心": {
    "rarity": "传说",
@@ -3945,7 +4434,10 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "永冻之心",
+   "group": "丹材",
+   "use": "craft"
   },
   "巨蛇鳞": {
    "rarity": "传说",
@@ -3954,16 +4446,22 @@
    "cooldown_minutes": 240,
    "max_daily_uses": 1,
    "overdose_side_effect": "灵力枯竭，损失 400 点灵力",
-   "overdose_penalty": 400
+   "overdose_penalty": 400,
+   "name": "巨蛇鳞",
+   "group": "器材",
+   "use": "craft"
   },
-  "魔将令": {
+  "魔将铁令": {
    "rarity": "神话",
    "category": "任务物品",
    "effect_value": 2000,
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "魔将铁令",
+   "group": "奇物",
+   "use": "craft"
   },
   "魔将血": {
    "rarity": "神话",
@@ -3972,7 +4470,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "魔将血",
+   "group": "丹材",
+   "use": "craft"
   },
   "禁区之印": {
    "rarity": "神话",
@@ -3981,7 +4482,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "禁区之印",
+   "group": "器材",
+   "use": "craft"
   },
   "天灾之核": {
    "rarity": "神话",
@@ -3990,7 +4494,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "天灾之核",
+   "group": "丹材",
+   "use": "craft"
   },
   "结界核心": {
    "rarity": "神话",
@@ -3999,16 +4506,22 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "结界核心",
+   "group": "器材",
+   "use": "craft"
   },
-  "教团圣印": {
+  "黑曜石印": {
    "rarity": "神话",
    "category": "任务物品",
    "effect_value": 2000,
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "黑曜石印",
+   "group": "奇物",
+   "use": "craft"
   },
   "创世残片": {
    "rarity": "神话",
@@ -4017,16 +4530,22 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "创世残片",
+   "group": "奇物",
+   "use": "craft"
   },
-  "魔界通行令": {
+  "魔界铁令": {
    "rarity": "神话",
    "category": "任务物品",
    "effect_value": 2000,
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "魔界铁令",
+   "group": "奇物",
+   "use": "craft"
   },
   "六翼龙鳞": {
    "rarity": "神话",
@@ -4035,7 +4554,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "六翼龙鳞",
+   "group": "器材",
+   "use": "craft"
   },
   "文明遗物": {
    "rarity": "神话",
@@ -4044,7 +4566,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "文明遗物",
+   "group": "奇物",
+   "use": "craft"
   },
   "虚空之心": {
    "rarity": "神话",
@@ -4053,7 +4578,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "虚空之心",
+   "group": "丹材",
+   "use": "craft"
   },
   "世界树之叶": {
    "rarity": "神话",
@@ -4062,7 +4590,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "世界树之叶",
+   "group": "灵材",
+   "use": "direct"
   },
   "不死草": {
    "rarity": "神话",
@@ -4071,7 +4602,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "不死草",
+   "group": "灵材",
+   "use": "direct"
   },
   "大公之冠": {
    "rarity": "神话",
@@ -4080,7 +4614,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "大公之冠",
+   "group": "奇物",
+   "use": "craft"
   },
   "封印符文": {
    "rarity": "神话",
@@ -4089,7 +4626,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "封印符文",
+   "group": "器材",
+   "use": "craft"
   },
   "三头犬首": {
    "rarity": "神话",
@@ -4098,7 +4638,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "三头犬首",
+   "group": "奇物",
+   "use": "craft"
   },
   "神灵遗骨": {
    "rarity": "神话",
@@ -4107,7 +4650,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "神灵遗骨",
+   "group": "丹材",
+   "use": "craft"
   },
   "狼皇之心": {
    "rarity": "神话",
@@ -4116,7 +4662,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "狼皇之心",
+   "group": "丹材",
+   "use": "craft"
   },
   "神血瓶": {
    "rarity": "神话",
@@ -4125,7 +4674,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "神血瓶",
+   "group": "灵材",
+   "use": "direct"
   },
   "永恒水滴": {
    "rarity": "神话",
@@ -4134,7 +4686,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "永恒水滴",
+   "group": "丹材",
+   "use": "craft"
   },
   "巨头徽记": {
    "rarity": "神话",
@@ -4143,7 +4698,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "巨头徽记",
+   "group": "奇物",
+   "use": "craft"
   },
   "圣火种子": {
    "rarity": "神话",
@@ -4152,7 +4710,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "圣火种子",
+   "group": "器材",
+   "use": "craft"
   },
   "永恒火种": {
    "rarity": "神话",
@@ -4161,7 +4722,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "永恒火种",
+   "group": "器材",
+   "use": "craft"
   },
   "罪恶龙鳞": {
    "rarity": "神话",
@@ -4170,16 +4734,22 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "罪恶龙鳞",
+   "group": "器材",
+   "use": "craft"
   },
-  "天空城令": {
+  "云铁令": {
    "rarity": "神话",
    "category": "任务物品",
    "effect_value": 2000,
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "云铁令",
+   "group": "奇物",
+   "use": "craft"
   },
   "黄昏之羽": {
    "rarity": "神话",
@@ -4188,7 +4758,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "黄昏之羽",
+   "group": "器材",
+   "use": "craft"
   },
   "时间碎片": {
    "rarity": "神话",
@@ -4197,7 +4770,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "时间碎片",
+   "group": "奇物",
+   "use": "craft"
   },
   "天罚之矛": {
    "rarity": "神话",
@@ -4206,7 +4782,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "天罚之矛",
+   "group": "器材",
+   "use": "craft"
   },
   "星之泪": {
    "rarity": "神话",
@@ -4215,16 +4794,22 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "星之泪",
+   "group": "丹材",
+   "use": "craft"
   },
-  "封印钥匙": {
+  "封印钥晶": {
    "rarity": "神话",
    "category": "任务物品",
    "effect_value": 2000,
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "封印钥晶",
+   "group": "奇物",
+   "use": "craft"
   },
   "末日龙鳞": {
    "rarity": "神话",
@@ -4233,7 +4818,10 @@
    "cooldown_minutes": 360,
    "max_daily_uses": 1,
    "overdose_side_effect": "神魂震荡，损失 1000 点灵力",
-   "overdose_penalty": 1000
+   "overdose_penalty": 1000,
+   "name": "末日龙鳞",
+   "group": "器材",
+   "use": "craft"
   },
   "长老龙鳞": {
    "rarity": "神域",
@@ -4242,7 +4830,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "长老龙鳞",
+   "group": "器材",
+   "use": "craft"
   },
   "龙之精血": {
    "rarity": "神域",
@@ -4251,7 +4842,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "龙之精血",
+   "group": "丹材",
+   "use": "craft"
   },
   "神域印记": {
    "rarity": "神域",
@@ -4260,7 +4854,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "神域印记",
+   "group": "奇物",
+   "use": "craft"
   },
   "天界鹰羽": {
    "rarity": "神域",
@@ -4269,7 +4866,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "天界鹰羽",
+   "group": "器材",
+   "use": "craft"
   },
   "恶魔王冠": {
    "rarity": "神域",
@@ -4278,7 +4878,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "恶魔王冠",
+   "group": "奇物",
+   "use": "craft"
   },
   "真神遗骨": {
    "rarity": "神域",
@@ -4287,7 +4890,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "真神遗骨",
+   "group": "丹材",
+   "use": "craft"
   },
   "深渊锁链": {
    "rarity": "神域",
@@ -4296,7 +4902,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "深渊锁链",
+   "group": "器材",
+   "use": "craft"
   },
   "星兽晶核": {
    "rarity": "神域",
@@ -4305,7 +4914,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "星兽晶核",
+   "group": "丹材",
+   "use": "craft"
   },
   "梦境碎片": {
    "rarity": "神域",
@@ -4314,7 +4926,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "梦境碎片",
+   "group": "丹材",
+   "use": "craft"
   },
   "永恒鳞": {
    "rarity": "神域",
@@ -4323,7 +4938,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "永恒鳞",
+   "group": "器材",
+   "use": "craft"
   },
   "虚空令": {
    "rarity": "神域",
@@ -4332,7 +4950,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "虚空令",
+   "group": "奇物",
+   "use": "craft"
   },
   "世界之心": {
    "rarity": "神域",
@@ -4341,7 +4962,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "世界之心",
+   "group": "奇物",
+   "use": "craft"
   },
   "天道碑文": {
    "rarity": "神域",
@@ -4350,7 +4974,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "天道碑文",
+   "group": "奇物",
+   "use": "craft"
   },
   "堕落神性": {
    "rarity": "神域",
@@ -4359,7 +4986,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "堕落神性",
+   "group": "丹材",
+   "use": "craft"
   },
   "混沌源": {
    "rarity": "神域",
@@ -4368,7 +4998,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "混沌源",
+   "group": "丹材",
+   "use": "craft"
   },
   "神话兽核": {
    "rarity": "神域",
@@ -4377,16 +5010,22 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "神话兽核",
+   "group": "丹材",
+   "use": "craft"
   },
-  "天界令": {
+  "天界玉令": {
    "rarity": "神域",
    "category": "任务物品",
    "effect_value": 3500,
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "天界玉令",
+   "group": "奇物",
+   "use": "craft"
   },
   "审判之剑": {
    "rarity": "神域",
@@ -4395,16 +5034,22 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "审判之剑",
+   "group": "器材",
+   "use": "craft"
   },
-  "创世神器碎片": {
+  "神器晶核": {
    "rarity": "神域",
    "category": "神器材料",
    "effect_value": 3500,
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "神器晶核",
+   "group": "奇物",
+   "use": "craft"
   },
   "亘古印记": {
    "rarity": "神域",
@@ -4413,7 +5058,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "亘古印记",
+   "group": "奇物",
+   "use": "craft"
   },
   "教皇权冠": {
    "rarity": "神域",
@@ -4422,7 +5070,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "教皇权冠",
+   "group": "奇物",
+   "use": "craft"
   },
   "星辰之砂": {
    "rarity": "神域",
@@ -4431,7 +5082,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "星辰之砂",
+   "group": "丹材",
+   "use": "craft"
   },
   "复活古卷": {
    "rarity": "神域",
@@ -4440,7 +5094,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "复活古卷",
+   "group": "丹材",
+   "use": "craft"
   },
   "领主之冠": {
    "rarity": "神域",
@@ -4449,16 +5106,22 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "领主之冠",
+   "group": "奇物",
+   "use": "craft"
   },
-  "议会令牌": {
+  "议会议事牌": {
    "rarity": "神域",
    "category": "任务物品",
    "effect_value": 3500,
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "议会议事牌",
+   "group": "奇物",
+   "use": "craft"
   },
   "噬星魔晶": {
    "rarity": "神域",
@@ -4467,7 +5130,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "噬星魔晶",
+   "group": "丹材",
+   "use": "craft"
   },
   "虚无之尘": {
    "rarity": "神域",
@@ -4476,7 +5142,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "虚无之尘",
+   "group": "丹材",
+   "use": "craft"
   },
   "时间密钥": {
    "rarity": "神域",
@@ -4485,7 +5154,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "时间密钥",
+   "group": "奇物",
+   "use": "craft"
   },
   "生命之泉": {
    "rarity": "神域",
@@ -4494,7 +5166,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "生命之泉",
+   "group": "灵材",
+   "use": "direct"
   },
   "命运碎片": {
    "rarity": "神域",
@@ -4503,7 +5178,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "命运碎片",
+   "group": "奇物",
+   "use": "craft"
   },
   "终焉之核": {
    "rarity": "神域",
@@ -4512,7 +5190,10 @@
    "cooldown_minutes": 420,
    "max_daily_uses": 1,
    "overdose_side_effect": "神识受创，损失 1700 点灵力",
-   "overdose_penalty": 1700
+   "overdose_penalty": 1700,
+   "name": "终焉之核",
+   "group": "丹材",
+   "use": "craft"
   },
   "神王印记": {
    "rarity": "圣域",
@@ -4521,7 +5202,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "神王印记",
+   "group": "奇物",
+   "use": "craft"
   },
   "彼岸之桥": {
    "rarity": "圣域",
@@ -4530,7 +5214,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "彼岸之桥",
+   "group": "奇物",
+   "use": "craft"
   },
   "灭世之核": {
    "rarity": "圣域",
@@ -4539,7 +5226,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "灭世之核",
+   "group": "丹材",
+   "use": "craft"
   },
   "骑士徽记": {
    "rarity": "圣域",
@@ -4548,7 +5238,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "骑士徽记",
+   "group": "奇物",
+   "use": "craft"
   },
   "原初碎片": {
    "rarity": "圣域",
@@ -4557,7 +5250,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "原初碎片",
+   "group": "奇物",
+   "use": "craft"
   },
   "真理之典": {
    "rarity": "圣域",
@@ -4566,7 +5262,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "真理之典",
+   "group": "奇物",
+   "use": "craft"
   },
   "君王之戒": {
    "rarity": "圣域",
@@ -4575,7 +5274,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "君王之戒",
+   "group": "奇物",
+   "use": "craft"
   },
   "轮回之纹": {
    "rarity": "圣域",
@@ -4584,7 +5286,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "轮回之纹",
+   "group": "奇物",
+   "use": "craft"
   },
   "星核": {
    "rarity": "圣域",
@@ -4593,7 +5298,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "星核",
+   "group": "丹材",
+   "use": "craft"
   },
   "先知法杖": {
    "rarity": "圣域",
@@ -4602,7 +5310,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "先知法杖",
+   "group": "器材",
+   "use": "craft"
   },
   "神格碎片": {
    "rarity": "圣域",
@@ -4611,7 +5322,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "神格碎片",
+   "group": "奇物",
+   "use": "craft"
   },
   "创世之叶": {
    "rarity": "圣域",
@@ -4620,7 +5334,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "创世之叶",
+   "group": "奇物",
+   "use": "craft"
   },
   "炼狱之火": {
    "rarity": "圣域",
@@ -4629,7 +5346,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "炼狱之火",
+   "group": "丹材",
+   "use": "craft"
   },
   "无光之影": {
    "rarity": "圣域",
@@ -4638,7 +5358,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "无光之影",
+   "group": "丹材",
+   "use": "craft"
   },
   "混沌龙鳞": {
    "rarity": "圣域",
@@ -4647,7 +5370,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "混沌龙鳞",
+   "group": "器材",
+   "use": "craft"
   },
   "冥府之钥": {
    "rarity": "圣域",
@@ -4656,7 +5382,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "冥府之钥",
+   "group": "奇物",
+   "use": "craft"
   },
   "命运之丝": {
    "rarity": "圣域",
@@ -4665,7 +5394,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "命运之丝",
+   "group": "奇物",
+   "use": "craft"
   },
   "永恒之冠": {
    "rarity": "圣域",
@@ -4674,7 +5406,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "永恒之冠",
+   "group": "奇物",
+   "use": "craft"
   },
   "太阳之核": {
    "rarity": "圣域",
@@ -4683,7 +5418,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "太阳之核",
+   "group": "丹材",
+   "use": "craft"
   },
   "雷劫之石": {
    "rarity": "圣域",
@@ -4692,7 +5430,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "雷劫之石",
+   "group": "丹材",
+   "use": "craft"
   },
   "轮回钥匙": {
    "rarity": "圣域",
@@ -4701,7 +5442,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "轮回钥匙",
+   "group": "奇物",
+   "use": "craft"
   },
   "记忆晶石": {
    "rarity": "圣域",
@@ -4710,7 +5454,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "记忆晶石",
+   "group": "丹材",
+   "use": "craft"
   },
   "虚无印记": {
    "rarity": "圣域",
@@ -4719,7 +5466,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "虚无印记",
+   "group": "丹材",
+   "use": "craft"
   },
   "光暗之心": {
    "rarity": "圣域",
@@ -4728,7 +5478,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "光暗之心",
+   "group": "丹材",
+   "use": "craft"
   },
   "万古兽骨": {
    "rarity": "圣域",
@@ -4737,7 +5490,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "万古兽骨",
+   "group": "奇物",
+   "use": "craft"
   },
   "万象之沙": {
    "rarity": "圣域",
@@ -4746,7 +5502,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "万象之沙",
+   "group": "丹材",
+   "use": "craft"
   },
   "审判印记": {
    "rarity": "圣域",
@@ -4755,7 +5514,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "审判印记",
+   "group": "奇物",
+   "use": "craft"
   },
   "起源之石": {
    "rarity": "圣域",
@@ -4764,7 +5526,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "起源之石",
+   "group": "奇物",
+   "use": "craft"
   },
   "星轨之纹": {
    "rarity": "圣域",
@@ -4773,7 +5538,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "星轨之纹",
+   "group": "奇物",
+   "use": "craft"
   },
   "初代魔核": {
    "rarity": "圣域",
@@ -4782,7 +5550,10 @@
    "cooldown_minutes": 480,
    "max_daily_uses": 1,
    "overdose_side_effect": "道基受损，损失 2500 点灵力",
-   "overdose_penalty": 2500
+   "overdose_penalty": 2500,
+   "name": "初代魔核",
+   "group": "丹材",
+   "use": "craft"
   },
   "神遗之骨": {
    "rarity": "彼岸",
@@ -4791,7 +5562,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "神遗之骨",
+   "group": "奇物",
+   "use": "craft"
   },
   "神性精华": {
    "rarity": "彼岸",
@@ -4800,7 +5574,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "神性精华",
+   "group": "奇物",
+   "use": "craft"
   },
   "本源之光": {
    "rarity": "彼岸",
@@ -4809,7 +5586,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "本源之光",
+   "group": "奇物",
+   "use": "craft"
   },
   "终极神核": {
    "rarity": "彼岸",
@@ -4818,7 +5598,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "终极神核",
+   "group": "丹材",
+   "use": "craft"
   },
   "造物之印": {
    "rarity": "彼岸",
@@ -4827,7 +5610,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "造物之印",
+   "group": "奇物",
+   "use": "craft"
   },
   "真理结晶": {
    "rarity": "彼岸",
@@ -4836,7 +5622,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "真理结晶",
+   "group": "奇物",
+   "use": "craft"
   },
   "终焉钥匙": {
    "rarity": "彼岸",
@@ -4845,7 +5634,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "终焉钥匙",
+   "group": "奇物",
+   "use": "craft"
   },
   "灭世神格": {
    "rarity": "彼岸",
@@ -4854,7 +5646,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "灭世神格",
+   "group": "奇物",
+   "use": "craft"
   },
   "虚空本源": {
    "rarity": "彼岸",
@@ -4863,7 +5658,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "虚空本源",
+   "group": "奇物",
+   "use": "craft"
   },
   "神父之冠": {
    "rarity": "彼岸",
@@ -4872,7 +5670,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "神父之冠",
+   "group": "奇物",
+   "use": "craft"
   },
   "魔君之血": {
    "rarity": "彼岸",
@@ -4881,7 +5682,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "魔君之血",
+   "group": "丹材",
+   "use": "craft"
   },
   "创世本源": {
    "rarity": "彼岸",
@@ -4890,7 +5694,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "创世本源",
+   "group": "奇物",
+   "use": "craft"
   },
   "世界心跳": {
    "rarity": "彼岸",
@@ -4899,7 +5706,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "世界心跳",
+   "group": "奇物",
+   "use": "craft"
   },
   "永恒之暗": {
    "rarity": "彼岸",
@@ -4908,7 +5718,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "永恒之暗",
+   "group": "丹材",
+   "use": "craft"
   },
   "神魔碑文": {
    "rarity": "彼岸",
@@ -4917,7 +5730,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "神魔碑文",
+   "group": "奇物",
+   "use": "craft"
   },
   "宇宙之核": {
    "rarity": "彼岸",
@@ -4926,16 +5742,22 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "宇宙之核",
+   "group": "丹材",
+   "use": "craft"
   },
-  "议会密印": {
+  "议会玉印": {
    "rarity": "彼岸",
    "category": "任务物品",
    "effect_value": 10000,
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "议会玉印",
+   "group": "奇物",
+   "use": "craft"
   },
   "命运之心": {
    "rarity": "彼岸",
@@ -4944,7 +5766,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "命运之心",
+   "group": "奇物",
+   "use": "craft"
   },
   "神之起源": {
    "rarity": "彼岸",
@@ -4953,7 +5778,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "神之起源",
+   "group": "奇物",
+   "use": "craft"
   },
   "时间之源": {
    "rarity": "彼岸",
@@ -4962,7 +5790,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "时间之源",
+   "group": "奇物",
+   "use": "craft"
   },
   "混沌始祖之印": {
    "rarity": "彼岸",
@@ -4971,7 +5802,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "混沌始祖之印",
+   "group": "丹材",
+   "use": "craft"
   },
   "诸天之印": {
    "rarity": "彼岸",
@@ -4980,7 +5814,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "诸天之印",
+   "group": "奇物",
+   "use": "craft"
   },
   "灵魂之珠": {
    "rarity": "彼岸",
@@ -4989,7 +5826,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "灵魂之珠",
+   "group": "丹材",
+   "use": "craft"
   },
   "审判终极印": {
    "rarity": "彼岸",
@@ -4998,7 +5838,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "审判终极印",
+   "group": "奇物",
+   "use": "craft"
   },
   "真理之巅石": {
    "rarity": "彼岸",
@@ -5007,7 +5850,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "真理之巅石",
+   "group": "奇物",
+   "use": "craft"
   },
   "魔神之核": {
    "rarity": "彼岸",
@@ -5016,7 +5862,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "魔神之核",
+   "group": "丹材",
+   "use": "craft"
   },
   "无归之印": {
    "rarity": "彼岸",
@@ -5025,7 +5874,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "无归之印",
+   "group": "奇物",
+   "use": "craft"
   },
   "创世敌对晶": {
    "rarity": "彼岸",
@@ -5034,7 +5886,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "创世敌对晶",
+   "group": "奇物",
+   "use": "craft"
   },
   "永恒之息": {
    "rarity": "彼岸",
@@ -5043,7 +5898,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "永恒之息",
+   "group": "奇物",
+   "use": "craft"
   },
   "万物之心": {
    "rarity": "彼岸",
@@ -5052,7 +5910,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "万物之心",
+   "group": "奇物",
+   "use": "craft"
   },
   "终结之核": {
    "rarity": "彼岸",
@@ -5061,7 +5922,10 @@
    "cooldown_minutes": 720,
    "max_daily_uses": 1,
    "overdose_side_effect": "存在的根基被动摇，损失 5000 点灵力",
-   "overdose_penalty": 5000
+   "overdose_penalty": 5000,
+   "name": "终结之核",
+   "group": "丹材",
+   "use": "craft"
   }
  }
 }

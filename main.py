@@ -244,7 +244,8 @@ class ImmortalPlugin(Star):
             "【冒险家协会】",
             "冒险家协会 — 查看可接任务等级与示例",
             "做任务 — 赚灵力与材料（冷却 30 分钟）",
-            "使用材料 <名> — 服用材料（每样有冷却与次数）",
+            "使用材料 <名> — 服用灵材（每样有冷却与次数）",
+            "材料 — 按灵材/丹材/器材/奇物分类看背包",
             "【迷宫 · 共 100 层】",
             "挑战迷宫 — 从第 1 层开始闯",
             "继续 — 通关后挑战下一层",
@@ -261,9 +262,11 @@ class ImmortalPlugin(Star):
             "　突破后已学技能保留，威力继承提升至 1.25 倍",
             "　熟练度越高威力越强，满熟练为 1.5 倍",
             "　法术与剑术消耗魔力，打坐时回满",
-            "【主线 · 残魂永夜】",
-            "主线 — 查看当前章节与 50 条支线",
-            "做支线 <名> — 推进剧情，每章完成 3 条解锁下一章",
+            "【主线 · 残魂永夜（10 章 50 条支线）】",
+            "主线 — 看当前章节故事和支线清单",
+            "做支线 <名> — 完成一条，每章做满 3 条就解锁下一章",
+            "　成功率逐章递减 95% → 30%，失败不丢进度，可重复尝试",
+            "　奖励逐章暴涨：辰 1000 → 1500 万，灵力 800 → 2500 万，材料常见→彼岸",
             "【商店 · 货币 辰】",
             "商城 — 总览：材料 / 药水 / 强化材料 / 装备",
             "购买强化材料 <名> — 精炼石/幸运符/星尘砂，强化时自动消耗",
@@ -277,7 +280,7 @@ class ImmortalPlugin(Star):
             "个人面板 — 装备属性、总护甲、减伤、套装效果",
             "【切磋 · 仅限本群】",
             "切磋 @群友 — 回合制对战，胜者夺取 5% 灵力",
-            "出招 <技能> / 普攻 / 认输 — 每回合 30 秒内出手，超时跳过",
+            "出招 <技能> / 普攻 / 喝药 <药水> / 认输 — 每回合 30 秒内出手，超时跳过",
             "切磋状态 — 查看进行中的对战",
             "　冷却 30 分钟 · 切磋榜 看本群战绩",
             "【宗门 · 全服通用】",
@@ -758,12 +761,27 @@ class ImmortalPlugin(Star):
             return
         yield self._reply(event, *economy.buy_potion(self, uid, player, raw or ""))
 
-    @filter.command("喝药", alias={"使用药水"})
-    async def cmd_drink(self, event: AstrMessageEvent, raw: str = ""):
-        """喝药 <药水名>."""
+    @filter.command("材料", alias={"材料背包", "背包"})
+    async def cmd_material_bag(self, event: AstrMessageEvent, raw: str = ""):
+        """材料背包：按灵材/丹材/器材/奇物分类查看."""
         uid, player = self._need_player(event)
         if not player:
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.material_bag(self, player, raw or ""))
+
+    @filter.command("喝药", alias={"使用药水", "切磋喝药"})
+    async def cmd_drink(self, event: AstrMessageEvent, raw: str = ""):
+        """喝药 <药水名>；切磋中喝药消耗一回合."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        gid = str(event.get_group_id() or "")
+        duel = social.DUELS.get(gid) if gid else None
+        if duel and not duel.finished and duel.is_player(uid):
+            img, text = social.duel_action(self, uid, player, gid, "potion", raw or "")
+            yield self._reply(event, img, text)
             return
         yield self._reply(event, *economy.use_potion(self, uid, player, raw or ""))
 

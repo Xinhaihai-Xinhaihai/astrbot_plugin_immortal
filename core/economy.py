@@ -183,6 +183,8 @@ def use_potion(plugin, uid: str, player: dict, name: str):
     if not p:
         return None, f"没有叫「{name}」的药水。"
     level = player.get("level", 1)
+    if p["effect"] == "heal":
+        return None, f"{name} 是切磋中回气血的，留着对战的时候喝。"
     inv[name] -= 1
     if inv[name] <= 0:
         del inv[name]
@@ -505,6 +507,49 @@ def body_train(plugin, uid: str, player: dict):
     ]
     return render_text_card("体修 · 淬体", lines,
                             accent_lines=[f"攻击 +{gain_atk}　气血 +{gain_hp}　防御 +{gain_def}"]), None
+
+
+GROUP_DESC = {
+ "灵材": "可直接服用，吃了回灵力",
+ "丹材": "炼药/炼金的辅材，需与灵材合成药水",
+ "器材": "锻造成装备的原料",
+ "奇物": "特殊用途与凭证类，多用于任务与合成",
+}
+
+
+def material_bag(plugin, player: dict, group: str = ""):
+    """材料背包：按类别分组列出，标明是否可直接使用."""
+    eco, mats = plugin.eco, plugin.materials
+    inv = player.get("inventory") or {}
+    if not inv:
+        return None, "背包里还没有材料，去做任务或闯迷宫吧。"
+
+    groups: dict[str, list] = {}
+    for name, cnt in inv.items():
+        info = mats.get(name) or {}
+        g = info.get("group", "奇物")
+        groups.setdefault(g, []).append((name, cnt, info))
+
+    want = (group or "").strip()
+    show = {want: groups[want]} if want in groups else groups
+
+    lines = [f"当前辰：{player.get('coins', 0)}",
+             f"材料共 {len(inv)} 种 / {sum(inv.values())} 件", ""]
+    for g in ("灵材", "丹材", "器材", "奇物"):
+        if g not in show:
+            continue
+        items = sorted(show[g], key=lambda x: -x[1])
+        lines.append(f"【{g}】{GROUP_DESC.get(g, '')}")
+        for name, cnt, info in items[:12]:
+            tag = "可直接使用" if info.get("use") == "direct" else "需合成/锻造"
+            price = eco.price_of(name, mats)
+            lines.append(f"· {name} ×{cnt}　{info.get('rarity','')}　{tag}　售 {price}")
+        if len(items) > 12:
+            lines.append(f"　……还有 {len(items) - 12} 种")
+        lines.append("")
+    lines.append("发 材料 灵材 / 丹材 / 器材 / 奇物 只看一类")
+    lines.append("直接可用的发 使用材料 <名>，其余需合成")
+    return render_text_card("材料背包", lines), None
 
 
 def my_panel(plugin, player: dict):
