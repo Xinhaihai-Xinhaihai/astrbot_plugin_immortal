@@ -93,16 +93,23 @@ class Maze:
         return {k: random.randint(1, top) for k in kinds}
 
 
-def battle_damage(book: SkillBook, maze: Maze, player: dict, mp: int) -> tuple[int, int, list[str]]:
+def battle_damage(book: SkillBook, maze: Maze, player: dict, mp: int,
+                  stats: dict | None = None) -> tuple[int, int, list[str]]:
     """模拟一层战斗：最多打 maze.rounds 回合，每回合用蓝够的最强技能，蓝不够就普攻.
 
+    stats 传入装备汇总属性时：攻击力加伤、减蓝耗生效、临时增益也算上。
     返回 (总伤害, 剩余魔力, 用过的技能名)。
     """
     level = player.get("level", 1)
     owned = player.get("skills") or {}
-    # 按实际威力从高到低排
+    stats = stats or {}
+    atk = stats.get("attack", 0) + stats.get("magic", 0)
+    mp_reduce = stats.get("mp_reduce", 0)
+    buffs = player.get("buffs") or {}
+    atk_mult = 1 + (buffs.get("temp_atk") or 0)
+
     ranked = sorted(
-        ((name, book.effective_power(name, o), book.by_name[name]["mp_cost"])
+        ((name, book.effective_power(name, o), max(1, int(book.by_name[name]["mp_cost"] * (1 - mp_reduce))))
          for name, o in owned.items() if name in book.by_name),
         key=lambda x: x[1], reverse=True,
     )
@@ -110,13 +117,20 @@ def battle_damage(book: SkillBook, maze: Maze, player: dict, mp: int) -> tuple[i
     for _ in range(maze.rounds):
         pick = next((r for r in ranked if r[2] <= mp), None)
         if pick:
-            total += pick[1]
+            total += pick[1] + atk
             mp -= pick[2]
             if pick[0] not in used:
                 used.append(pick[0])
         else:
-            total += level * maze.normal_attack
-    return total, mp, used
+            total += level * maze.normal_attack + atk
+    return int(total * atk_mult), mp, used
+
+
+def incoming_reduced(stats: dict, raw: int) -> int:
+    """受到的伤害：先按护甲值直接抵（1 护甲抵 1 伤害），再按减伤百分比."""
+    armor = stats.get("armor", 0) + (stats.get("temp_armor") or 0)
+    dmg = max(0, raw - armor)
+    return int(dmg * (1 - stats.get("dmg_reduce", 0)))
 
 
 def win_rate_by_power(base_pct: int, damage: int, hp: int) -> int:

@@ -1,0 +1,356 @@
+"""经济系统：货币（辰）、商店出售、NPC（铁匠/药剂师）、装备与强化.
+
+纯逻辑，不碰消息收发。
+"""
+
+from __future__ import annotations
+
+import json
+import random
+import time
+from pathlib import Path
+
+from .render import render_text_card
+
+_CORE = Path(__file__).resolve().parent
+
+
+def _load(name: str) -> dict:
+    return json.loads((_CORE / name).read_text(encoding="utf-8"))
+
+
+class Economy:
+    """商店 / 装备 / 药水的静态配置."""
+
+    def __init__(self):
+        shop = _load("shop.json")
+        self.prices: dict[str, int] = shop["material_prices"]
+        self.potions = shop["potions"]
+        self.potion_by_name = {p["name"]: p for p in self.potions}
+        # JSON 的 dict 键会变成字符串，统一转成 int 方便按等级取
+        craft = shop["craft"]
+        self.craft = {
+            "rarity_by_level": {int(k): v for k, v in craft["rarity_by_level"].items()},
+            "minutes_by_level": {int(k): v for k, v in craft["minutes_by_level"].items()},
+            "fee_by_level": {int(k): v for k, v in craft["fee_by_level"].items()},
+            "material_count": craft["material_count"],
+        }
+        self.enhance = shop["enhance"]
+        self.equip = _load("equipment.json")["sets"]
+        # 装备名 -> (件定义, 套装定义)
+        self.item_by_name: dict[str, tuple[dict, dict]] = {}
+        self.sets_by_class: dict[tuple[str, int], list[dict]] = {}
+        for cls, sets in self.equip.items():
+            for s in sets:
+                self.sets_by_class.setdefault((cls, s["level"]), []).append(s)
+                for p in s["parts"]:
+                    self.item_by_name[p["name"]] = (p, s)
+
+    def price_of(self, material_name: str, materials: dict) -> int:
+        r = (materials.get(material_name) or {}).get("rarity", "常见")
+        return self.prices.get(r, 5)
+
+    def set_of(self, char_class: str, level: int) -> list[dict]:
+        return self.sets_by_class.get((char_class, level), [])
+
+
+# ---------------- 装备属性计算 ----------------
+
+def equip_stats(economy: Economy, player: dict) -> dict:
+    """汇总玩家已装备的属性，含强化加成与套装奖励."""
+    worn = player.get("equipped") or {}
+    total = {"armor": 0, "attack": 0, "magic": 0, "mp_reduce": 0.0, "dmg_reduce": 0.0}
+    set_count: dict[str, int] = {}
+    for slot, rec in worn.items():
+        item = economy.item_by_name.get(rec["name"])
+        if not item:
+            continue
+        base, setdef = item
+        # 强化：每级 +12%
+        mult = 1 + economy.enhance["per_level_pct"] * rec.get("plus", 0)
+        total["armor"] += int(base.get("armor", 0) * mult)
+        total["attack"] += int(base.get("attack", 0) * mult)
+        total["magic"] += int(base.get("magic", 0) * mult)
+        total["mp_reduce"] += base.get("mp_reduce", 0)
+        total["dmg_reduce"] += base.get("dmg_reduce", 0)
+        set_count[setdef["set_name"]] = set_count.get(setdef["set_name"], 0) + 1
+
+    # 套装奖励：2 件 / 4 件
+    for set_name, n in set_count.items():
+        if n < 2:
+            continue
+        setdef = next((s for sets in economy.equip.values() for s in sets
+                       if s["set_name"] == set_name), None)
+        if not setdef:
+            continue
+        b2 = setdef["bonus_2"]["pct"]
+        for k in ("armor", "attack", "magic"):
+            total[k] = int(total[k] * (1 + b2))
+        if n >= 4:
+            b4 = setdef["bonus_4"]
+            for k in ("armor", "attack", "magic"):
+                total[k] = int(total[k] * (1 + b4["pct"]))
+            total["mp_reduce"] += b4.get("mp_reduce", 0)
+            total["dmg_reduce"] += b4.get("dmg_reduce", 0)
+
+    total["mp_reduce"] = min(0.5, round(total["mp_reduce"], 3))
+    total["dmg_reduce"] = min(0.5, round(total["dmg_reduce"], 3))
+    total["sets"] = set_count
+    return total
+
+
+# ---------------- 命令处理 ----------------
+
+def sell(plugin, uid: str, player: dict, raw: str):
+    """出售材料换辰。raw 为空时列出可卖材料."""
+    eco, store = plugin.eco, plugin.store
+    inv = player.get("inventory") or {}
+    raw = (raw or "").strip()
+
+    if not raw:
+        if not inv:
+            return None, "背包里没有可出售的材料。"
+        lines = [f"当前辰：{player.get('coins', 0)}", "【可出售材料】"]
+        total = 0
+        for name, cnt in list(inv.items())[:15]:
+            p = eco.price_of(name, plugin.materials)
+            total += p * cnt
+            lines.append(f"· {name} ×{cnt}　单价 {p} 辰")
+        if len(inv) > 15:
+            lines.append(f"……共 {len(inv)} 种，全部价值 {total} 辰")
+        lines.append("发送 出售 <材料名> [数量] 出售")
+        return render_text_card("商店 · 出售", lines), None
+
+    parts = raw.rsplit(" ", 1)
+    name, cnt = raw, 1
+    if len(parts) == 2 and parts[1].isdigit():
+        name, cnt = parts[0].strip(), int(parts[1])
+    if name not in inv:
+        return None, f"背包里没有 {name}。"
+    cnt = min(cnt, inv[name])
+    unit = eco.price_of(name, plugin.materials)
+    gain = unit * cnt
+    inv[name] -= cnt
+    if inv[name] <= 0:
+        del inv[name]
+    store.update_player(uid, inventory=inv, coins=player.get("coins", 0) + gain)
+    return None, f"出售 {name} ×{cnt}，获得 {gain} 辰。当前辰：{player.get('coins', 0) + gain}"
+
+
+def shop_list(plugin, player: dict):
+    """米灵药剂铺：出售药水."""
+    eco = plugin.eco
+    lines = [f"当前辰：{player.get('coins', 0)}", "【米灵 · 药剂铺】"]
+    for p in eco.potions:
+        lines.append(f"· {p['name']}　{p['price']} 辰　{p['desc']}")
+    lines.append("发送 购买 <药水名> 买下")
+    return render_text_card("米灵 · 药剂铺", lines), None
+
+
+def buy_potion(plugin, uid: str, player: dict, name: str):
+    eco, store = plugin.eco, plugin.store
+    p = eco.potion_by_name.get(name.strip())
+    if not p:
+        return None, f"没有叫「{name}」的药水，发 `药剂铺` 看看。"
+    coins = player.get("coins", 0)
+    if coins < p["price"]:
+        return None, f"辰不够，{p['name']} 需要 {p['price']} 辰，你有 {coins}。"
+    inv = dict(player.get("inventory") or {})
+    inv[p["name"]] = inv.get(p["name"], 0) + 1
+    store.update_player(uid, coins=coins - p["price"], inventory=inv)
+    return None, f"购买 {p['name']} 成功，花费 {p['price']} 辰，剩余 {coins - p['price']} 辰。"
+
+
+def use_potion(plugin, uid: str, player: dict, name: str):
+    eco, store, book = plugin.eco, plugin.store, plugin.book
+    inv = dict(player.get("inventory") or {})
+    name = name.strip()
+    if name not in inv:
+        return None, f"背包里没有 {name}。"
+    p = eco.potion_by_name.get(name)
+    if not p:
+        return None, f"没有叫「{name}」的药水。"
+    level = player.get("level", 1)
+    inv[name] -= 1
+    if inv[name] <= 0:
+        del inv[name]
+
+    eff, val = p["effect"], p["value"]
+    if eff == "spirit":
+        new = player.get("spirit", 0) + val
+        store.update_player(uid, inventory=inv, spirit=new)
+        return None, f"服下 {name}，灵力 +{val}，当前 {new}。"
+    if eff == "mp":
+        cap = book.max_mp(level)
+        new = min(cap, player.get("mp", cap) + val)
+        store.update_player(uid, inventory=inv, mp=new)
+        return None, f"服下 {name}，魔力 +{val}，当前 {new}/{cap}。"
+    # 迷宫临时增益
+    buffs = dict(player.get("buffs") or {})
+    buffs[eff] = val
+    store.update_player(uid, inventory=inv, buffs=buffs)
+    return None, f"服下 {name}，{p['desc']}。"
+
+
+def forge_list(plugin, player: dict):
+    """诺瓦德铁匠铺：制造 / 强化 / 查看装备."""
+    eco = plugin.eco
+    level = player.get("level", 1)
+    sets = eco.set_of(player["char_class"], level)
+    lines = [f"当前辰：{player.get('coins', 0)}",
+             f"【诺瓦德 · 铁匠铺】可造 {player['char_class']} {level} 级套装"]
+    for s in sets:
+        fee = eco.craft["fee_by_level"][level]
+        mins = eco.craft["minutes_by_level"][level]
+        rar = eco.craft["rarity_by_level"][level]
+        lines.append(f"· {s['set_name']}　每件 {fee} 辰 + {eco.craft['material_count']} 个{rar}材料")
+    lines.append(f"造一件需 {eco.craft['minutes_by_level'][level]} 分钟")
+    lines.append("发送 制造装备 <装备名> / 强化装备 <部位> / 我的装备")
+    return render_text_card("诺瓦德 · 铁匠铺", lines), None
+
+
+def craft_equip(plugin, uid: str, player: dict, name: str):
+    eco, store = plugin.eco, plugin.store
+    name = name.strip()
+    if name not in eco.item_by_name:
+        return None, f"没有叫「{name}」的装备。发 `铁匠铺` 看看能造什么。"
+    item, setdef = eco.item_by_name[name]
+    if setdef["class"] != player["char_class"]:
+        return None, f"{name} 是{setdef['class']}的装备。"
+    level = player.get("level", 1)
+    if item["learn_level"] > level:
+        return None, f"{name} 需要 {item['learn_level']} 级才能制造。"
+    if (player.get("equipped") or {}).get(item["slot"], {}).get("name") == name:
+        return None, f"你已经装备着 {name} 了。"
+
+    fee = eco.craft["fee_by_level"][item["learn_level"]]
+    if player.get("coins", 0) < fee:
+        return None, f"辰不够，制造 {name} 需要 {fee} 辰。"
+    rar = eco.craft["rarity_by_level"][item["learn_level"]]
+    need = eco.craft["material_count"]
+    pool = [m for m, v in plugin.materials.items() if v.get("rarity") == rar]
+    inv = dict(player.get("inventory") or {})
+    usable = [m for m in pool if inv.get(m, 0) > 0]
+    if len(usable) < 1 or sum(inv.get(m, 0) for m in usable) < need:
+        return None, f"材料不够，需要 {need} 个{rar}材料，你手里凑不齐。"
+
+    # 扣料（从多到少扣）
+    picked = []
+    left = need
+    for m in sorted(usable, key=lambda x: -inv[x]):
+        take = min(left, inv[m])
+        if take:
+            inv[m] -= take
+            left -= take
+            picked.append(f"{m}×{take}")
+            if inv[m] <= 0:
+                del inv[m]
+        if left <= 0:
+            break
+
+    # 进制造队列
+    queue = list(player.get("craft_queue") or [])
+    minutes = eco.craft["minutes_by_level"][item["learn_level"]]
+    queue.append({"name": name, "slot": item["slot"], "level": item["learn_level"],
+                  "ready_at": time.time() + minutes * 60})
+    store.update_player(uid, inventory=inv, coins=player.get("coins", 0) - fee, craft_queue=queue)
+    return None, (f"开始制造 {name}，消耗 {'、'.join(picked)} 和 {fee} 辰。\n"
+                  f"需要 {minutes} 分钟，期间可以继续闯荡，回来发 `锻造进度` 领取。")
+
+
+def craft_progress(plugin, uid: str, player: dict):
+    store = plugin.store
+    queue = list(player.get("craft_queue") or [])
+    if not queue:
+        return None, "没有正在制造的装备。"
+    now = time.time()
+    done, waiting = [], []
+    equipped = dict(player.get("equipped") or {})
+    for it in queue:
+        if it["ready_at"] <= now:
+            equipped[it["slot"]] = {"name": it["name"], "plus": 0}
+            done.append(it["name"])
+        else:
+            waiting.append(it)
+    if done:
+        store.update_player(uid, craft_queue=waiting, equipped=equipped)
+    lines = []
+    if done:
+        lines.append("已打造完成并自动装备：" + "、".join(done))
+    for it in waiting:
+        left = int(it["ready_at"] - now)
+        lines.append(f"{it['name']}：还需 {left // 60} 分 {left % 60} 秒")
+    return render_text_card("锻造进度", lines), None
+
+
+def enhance(plugin, uid: str, player: dict, slot: str):
+    eco, store = plugin.eco, plugin.store
+    slot = slot.strip()
+    if slot not in ("头", "身", "裤", "鞋"):
+        return None, "用法：强化装备 头/身/裤/鞋"
+    equipped = dict(player.get("equipped") or {})
+    rec = equipped.get(slot)
+    if not rec:
+        return None, f"{slot}部还没装备。"
+    plus = rec.get("plus", 0)
+    if plus >= eco.enhance["max_level"]:
+        return None, f"{rec['name']} 已经 +{plus}，到顶了。"
+    target = plus + 1
+    fee = eco.enhance["fee_by_target"][target]
+    if player.get("coins", 0) < fee:
+        return None, f"强化到 +{target} 需要 {fee} 辰，你只有 {player.get('coins', 0)}。"
+
+    store.update_player(uid, coins=player.get("coins", 0) - fee)
+    fail_from = eco.enhance["fail_destroy_from"]
+    if target >= fail_from and random.random() < 0.25:
+        rec["plus"] = max(0, plus - 1)
+        equipped[slot] = rec
+        store.update_player(uid, equipped=equipped)
+        return None, f"强化失败！{rec['name']} 掉到 +{rec['plus']}，{fee} 辰没了。"
+
+    rec["plus"] = target
+    equipped[slot] = rec
+    store.update_player(uid, equipped=equipped)
+    return None, f"强化成功！{rec['name']} 现在是 +{target}。"
+
+
+def my_panel(plugin, player: dict):
+    """个人面板：境界、辰、装备属性、套装效果."""
+    eco = plugin.eco
+    stats = equip_stats(eco, player)
+    equipped = player.get("equipped") or {}
+    lines = [
+        f"{player['nickname']}　{player['char_class']} Lv.{player.get('level', 1)}",
+        f"元素：{player['element']}　辰：{player.get('coins', 0)}",
+        f"灵力：{player.get('spirit', 0)}　魔力：{player.get('mp', 0)}",
+        f"总护甲：{stats['armor']}　减伤：{stats['dmg_reduce'] * 100:.0f}%　减蓝耗：{stats['mp_reduce'] * 100:.0f}%",
+        f"攻击：{stats['attack']}　法强：{stats['magic']}",
+        "【装备】",
+    ]
+    for slot in ("头", "身", "裤", "鞋"):
+        rec = equipped.get(slot)
+        if not rec:
+            lines.append(f"{slot}：空")
+            continue
+        item = eco.item_by_name.get(rec["name"])
+        if not item:
+            lines.append(f"{slot}：{rec['name']}")
+            continue
+        base, setdef = item
+        mult = 1 + eco.enhance["per_level_pct"] * rec.get("plus", 0)
+        parts = [f"护甲 {int(base.get('armor', 0) * mult)}"]
+        if base.get("attack"):
+            parts.append(f"攻击 {int(base['attack'] * mult)}")
+        if base.get("magic"):
+            parts.append(f"法强 {int(base['magic'] * mult)}")
+        if base.get("mp_reduce"):
+            parts.append(f"减蓝 {base['mp_reduce'] * 100:.0f}%")
+        if base.get("dmg_reduce"):
+            parts.append(f"减伤 {base['dmg_reduce'] * 100:.0f}%")
+        lines.append(f"{slot}：{rec['name']} +{rec.get('plus', 0)}　" + "　".join(parts))
+    if stats["sets"]:
+        lines.append("【套装】")
+        for sname, n in stats["sets"].items():
+            if n >= 2:
+                lines.append(f"· {sname}（{n} 件）{'满 4 件加成' if n >= 4 else '2 件加成'}")
+    return render_text_card("个人面板", lines), None

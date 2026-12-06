@@ -13,7 +13,7 @@ from astrbot.api.star import Context, Star, StarTools
 from astrbot.api.message_components import At, Plain
 
 from .core.render import render_text_card
-from .core import handlers, social
+from .core import economy, handlers, social
 from .core.group import group_members
 from .core.sect import SectStore
 from .core.storage import PlayerStore
@@ -47,6 +47,7 @@ class ImmortalPlugin(Star):
         self.materials = self.task_data["materials"]
         self.book = SkillBook()
         self.sects = SectStore(self.data_dir / "sects.json")
+        self.eco = economy.Economy()
         self.maze = Maze()
         logger.info("[immortal] 插件初始化完成，任务 %d 个，技能 %d 个，迷宫 %d 层",
                     sum(len(v) for v in self.tasks.values()),
@@ -260,6 +261,12 @@ class ImmortalPlugin(Star):
             "　突破后已学技能保留，威力继承提升至 1.25 倍",
             "　熟练度越高威力越强，满熟练为 1.5 倍",
             "　法术与剑术消耗魔力，打坐时回满",
+            "【商店 · 货币 辰】",
+            "商店 — 出售材料换辰（出售 <材料> [数量]）",
+            "药剂铺 / 购买 <药水> / 喝药 <药水> — 米灵",
+            "铁匠铺 / 制造装备 <名> / 锻造进度 — 诺瓦德",
+            "强化装备 头|身|裤|鞋 — 每级 +12%，+7 起有掉级风险",
+            "个人面板 — 装备属性、总护甲、减伤、套装效果",
             "【切磋 · 仅限本群】",
             "切磋 @群友 — 比拼技能伤害，胜者夺取 5% 灵力",
             "　冷却 30 分钟 · 切磋榜 看本群战绩",
@@ -639,6 +646,89 @@ class ImmortalPlugin(Star):
     async def cmd_sect_list(self, event: AstrMessageEvent):
         """全服宗门排行."""
         yield self._reply(event, *social.sect_list(self))
+
+    # ---------------- 商店 / NPC / 装备（逻辑在 core/economy.py） ----------------
+
+    @filter.command("商店", alias={"出售材料", "卖材料", "辰"})
+    async def cmd_shop(self, event: AstrMessageEvent, raw: str = ""):
+        """出售 <材料名> [数量] 换辰；不带参数列出可卖材料."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.sell(self, uid, player, raw or ""))
+
+    @filter.command("药剂铺", alias={"米灵", "买药", "药水"})
+    async def cmd_potions(self, event: AstrMessageEvent):
+        """米灵的药剂铺：查看药水."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.shop_list(self, player))
+
+    @filter.command("购买", alias={"买"})
+    async def cmd_buy(self, event: AstrMessageEvent, raw: str = ""):
+        """购买 <药水名>."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.buy_potion(self, uid, player, raw or ""))
+
+    @filter.command("喝药", alias={"使用药水"})
+    async def cmd_drink(self, event: AstrMessageEvent, raw: str = ""):
+        """喝药 <药水名>."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.use_potion(self, uid, player, raw or ""))
+
+    @filter.command("铁匠铺", alias={"诺瓦德", "锻造"})
+    async def cmd_forge(self, event: AstrMessageEvent):
+        """诺瓦德的铁匠铺：可制造的套装."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.forge_list(self, player))
+
+    @filter.command("制造装备", alias={"打造", "锻造装备"})
+    async def cmd_craft(self, event: AstrMessageEvent, raw: str = ""):
+        """制造装备 <装备名>，需要时间."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.craft_equip(self, uid, player, raw or ""))
+
+    @filter.command("锻造进度", alias={"领取装备"})
+    async def cmd_craft_progress(self, event: AstrMessageEvent):
+        """查看制造进度并领取已完成装备."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.craft_progress(self, uid, player))
+
+    @filter.command("强化装备", alias={"强化"})
+    async def cmd_enhance(self, event: AstrMessageEvent, raw: str = ""):
+        """强化装备 头/身/裤/鞋."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.enhance(self, uid, player, raw or ""))
+
+    @filter.command("个人面板", alias={"面板", "属性", "我的装备"})
+    async def cmd_panel(self, event: AstrMessageEvent):
+        """个人面板：装备属性、护甲、减伤、套装效果."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.my_panel(self, player))
 
     @filter.command("修仙排行榜", alias={"修仙榜", "修炼榜"})
     async def cmd_ranking(self, event: AstrMessageEvent):

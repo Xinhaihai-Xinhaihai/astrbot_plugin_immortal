@@ -2,7 +2,7 @@ name: astrbot_plugin_immortal
 display_name: 修仙之旅
 desc: 洛普西斯大陆转世修炼之旅，9 元素 × 2 职业 × 9 等级修炼体系
 help: 开始修仙 / 打坐 / 探索 / 我的修为 / 修仙排行榜
-version: v0.4.0
+version: v0.5.0
 author: Xinhaihai-Xinhaihai
 repo: https://github.com/Xinhaihai-Xinhaihai/astrbot_plugin_immortal
 category: 娱乐

@@ -9,6 +9,7 @@ import random
 import time
 
 from .render import render_text_card
+from .economy import equip_stats
 from .systems import battle_damage, win_rate_by_power
 
 
@@ -130,7 +131,9 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
     cfg = maze.floor(floor_n)
     base_rate = maze.win_rate_pct(level, floor_n)
     mp = player.get("mp", book.max_mp(level))
-    damage, mp, used = battle_damage(book, maze, player, mp)
+    stats = equip_stats(plugin.eco, player)
+    stats["temp_armor"] = (player.get("buffs") or {}).get("temp_armor", 0)
+    damage, mp, used = battle_damage(book, maze, player, mp, stats)
     # 最后一层纯概率通关：固定 30%，不看伤害
     if floor_n >= maze.max_floor:
         rate = base_rate
@@ -159,8 +162,12 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
             spirit=player.get("spirit", 0) + gain,
             inventory=inv, mp=mp, maze=state,
             maze_best=max(player.get("maze_best", 0), floor_n),
+            coins=player.get("coins", 0) + cfg.get("coins", 0),
+            buffs={},
         )
         lines += ["✅ 击败！", f"获得灵力：+{gain}"]
+        if cfg.get("coins"):
+            lines.append(f"获得辰：+{cfg['coins']}")
         if prof_up:
             lines.append(f"{'、'.join(used)} 熟练度 +{prof_up}")
         lines.append("【掉落】")
@@ -171,7 +178,7 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
 
     # 战败：本层奖励没有，之前拿到的保留，进入冷却
     state.update(active=False, cooldown_until=now + maze.cooldown_s)
-    store.update_player(user_id, mp=mp, maze=state)
+    store.update_player(user_id, mp=mp, maze=state, buffs={})
     lines += ["❌ 战败，被迫撤出迷宫", f"本次最深：第 {floor_n - 1} 层",
               f"本次累计灵力：{state.get('gained_spirit', 0)}",
               f"冷却 {maze.cooldown_s // 60} 分钟"]
@@ -199,7 +206,9 @@ def maze_status(plugin, player: dict) -> tuple[str | None, str | None]:
              f"超过后每层 -5%，第 100 层固定 30%"]
     nxt = min(maze.max_floor, (state.get("floor", 0) + 1) if state.get("active") else 1)
     cfg = maze.floor(nxt)
-    dmg, _, _ = battle_damage(plugin.book, maze, player, player.get("mp", plugin.book.max_mp(level)))
+    st_ = equip_stats(plugin.eco, player)
+    st_["temp_armor"] = (player.get("buffs") or {}).get("temp_armor", 0)
+    dmg, _, _ = battle_damage(plugin.book, maze, player, player.get("mp", plugin.book.max_mp(level)), st_)
     base = maze.win_rate_pct(level, nxt)
     rate = base if nxt >= maze.max_floor else win_rate_by_power(base, dmg, cfg["hp"])
     lines.append(f"下一层：第 {nxt} 层 {cfg['monster']}（血量 {cfg['hp']}）")

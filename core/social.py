@@ -11,6 +11,7 @@ import time
 
 from .render import render_text_card
 from .sect import LEAVE_COOLDOWN, NAME_MAX_LEN
+from .economy import equip_stats
 from .systems import battle_damage
 
 PVP_COOLDOWN = 1800        # 发起 PVP 冷却 30 分钟
@@ -41,8 +42,8 @@ def pvp(plugin, uid: str, player: dict, group_id: str, target_id: str, target_in
     target = store.get_player(target_id)
     a_mp = player.get("mp", book.max_mp(player.get("level", 1)))
     b_mp = target.get("mp", book.max_mp(target.get("level", 1)))
-    a_dmg, a_left, a_used = battle_damage(book, maze, player, a_mp)
-    b_dmg, b_left, b_used = battle_damage(book, maze, target, b_mp)
+    a_dmg, a_left, a_used = battle_damage(book, maze, player, a_mp, equip_stats(plugin.eco, player))
+    b_dmg, b_left, b_used = battle_damage(book, maze, target, b_mp, equip_stats(plugin.eco, target))
 
     # 胜率按伤害占比，±10% 随机波动保留一点悬念
     total = max(1, a_dmg + b_dmg)
