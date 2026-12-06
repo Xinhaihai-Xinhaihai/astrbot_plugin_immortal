@@ -1,0 +1,122 @@
+"""主线剧情：10 章 × 5 条支线 = 50 条支线.
+
+推进规则：必须按顺序推进；每章要完成 3 条支线才能解锁下一章。
+每个支线要求达到对应等级，完成给辰和灵力。
+"""
+
+from __future__ import annotations
+
+import json
+import random
+from pathlib import Path
+
+from .render import render_text_card
+
+_CORE = Path(__file__).resolve().parent
+
+
+def _load_story() -> dict:
+    return json.loads((_CORE / "story.json").read_text(encoding="utf-8"))
+
+
+STORY = _load_story()
+CHAPTERS = STORY["chapters"]
+
+NEED_PER_CHAPTER = 3   # 每章完成 3 条支线解锁下一章
+
+
+def story_progress(player: dict) -> dict:
+    """当前剧情进度：{chapter, done: [支线id]}."""
+    prog = player.get("story") or {}
+    return {"chapter": prog.get("chapter", 1), "done": prog.get("done", [])}
+
+
+def story_view(plugin, player: dict):
+    """主线进度：当前章节故事 + 支线列表."""
+    prog = story_progress(player)
+    ch = CHAPTERS[min(prog["chapter"], len(CHAPTERS)) - 1]
+    done = set(prog["done"])
+    lines = [f"第 {ch['chapter']} 章 · {ch['title']}", ch["story"], "",
+             f"支线进度：{sum(1 for q in ch['side_quests'] if q['id'] in done)}/{NEED_PER_CHAPTER}（完成 3 条解锁下一章）",
+             f"本章奖励：{ch['reward']['coins']} 辰 + {ch['reward']['spirit']} 灵力 + "
+             f"{ch['reward']['material_kinds']} 种{ch['reward']['rarity']}材料",
+             f"支线难度：{int(ch['reward']['success_rate'] * 100)}%（等级越高越稳）",
+             "【支线】"]
+    for q in ch["side_quests"]:
+        mark = "✓" if q["id"] in done else "·"
+        lock = "" if q["level_need"] <= player.get("level", 1) else f"（需 {q['level_need']} 级）"
+        lines.append(f"{mark} {q['name']}{lock}")
+    lines.append("发送 做支线 <支线名> 推进剧情")
+    return render_text_card("主线 · 残魂永夜", lines), None
+
+
+def do_side_quest(plugin, uid: str, player: dict, name: str):
+    """完成一条支线."""
+    prog = story_progress(player)
+    ch = CHAPTERS[min(prog["chapter"], len(CHAPTERS)) - 1]
+    name = (name or "").strip()
+    if not name:
+        return None, "用法：做支线 <支线名>，先发 `主线` 看看当前章节。"
+    q = next((x for x in ch["side_quests"] if x["name"] == name), None)
+    if not q:
+        return None, f"当前章节没有叫「{name}」的支线。发 `主线` 查看。"
+    if q["id"] in set(prog["done"]):
+        return None, f"「{name}」已经做完了。"
+    if player.get("level", 1) < q["level_need"]:
+        return None, f"「{name}」需要 {q['level_need']} 级，你现在 {player.get('level', 1)} 级。"
+
+    rw = ch["reward"]
+    rate = rw["success_rate"]
+    level = player.get("level", 1)
+    # 等级超出门槛越多越稳：每高 1 级 +3%，最多算 3 级加成，封顶 99%
+    bonus_steps = min(3, max(0, level - q["level_need"]))
+    rate = min(0.99, rate + bonus_steps * 0.03)
+
+    if random.random() > rate:
+        return render_text_card("支线受阻", [
+            f"支线：{q['name']}",
+            f"难度判定：{int(rate * 100)}%",
+            "这一次没能成事，被打退了。",
+            "歇一口气再来吧，失败不消耗进度。",
+        ]), None
+
+    done = list(prog["done"])
+    done.append(q["id"])
+    chapter_done = sum(1 for x in ch["side_quests"] if x["id"] in done)
+
+    coins = rw["coins"]
+    spirit = rw["spirit"]
+    # 材料：按本章稀有度随机掉
+    pool = [m for m, v in plugin.materials.items() if v.get("rarity") == rw["rarity"]]
+    drops = {}
+    if pool:
+        kinds = random.sample(pool, min(len(pool), rw["material_kinds"]))
+        for m in kinds:
+            drops[m] = random.randint(1, 2 + ch["chapter"] // 2)
+
+    inv = dict(player.get("inventory") or {})
+    for m, n in drops.items():
+        inv[m] = inv.get(m, 0) + n
+
+    plugin.store.update_player(
+        uid, story={"chapter": prog["chapter"], "done": done},
+        coins=player.get("coins", 0) + coins,
+        spirit=player.get("spirit", 0) + spirit,
+        inventory=inv,
+    )
+
+    lines = [f"完成支线：{q['name']}", f"难度判定：{int(rate * 100)}%（成功）",
+             f"获得辰：+{coins}", f"获得灵力：+{spirit}"]
+    if drops:
+        lines.append("【获得材料】")
+        lines += [f"　· {m} ×{n}" for m, n in drops.items()]
+    if chapter_done >= NEED_PER_CHAPTER and prog["chapter"] < len(CHAPTERS):
+        plugin.store.update_player(uid, story={"chapter": prog["chapter"] + 1, "done": done})
+        nxt = CHAPTERS[prog["chapter"]]
+        lines += ["", f"第 {ch['chapter']} 章完成！", f"解锁第 {nxt['chapter']} 章 · {nxt['title']}"]
+    elif chapter_done >= NEED_PER_CHAPTER:
+        lines += ["", "主线已全部走完，洛普西斯的故事还在继续……"]
+    else:
+        lines.append(f"本章还差 {NEED_PER_CHAPTER - chapter_done} 条支线")
+    return render_text_card("主线推进", lines,
+                            accent_lines=[f"完成支线：{q['name']}"]), None

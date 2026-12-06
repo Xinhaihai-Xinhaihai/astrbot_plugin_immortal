@@ -13,7 +13,7 @@ from astrbot.api.star import Context, Star, StarTools
 from astrbot.api.message_components import At, Plain
 
 from .core.render import render_text_card
-from .core import economy, handlers, social
+from .core import economy, handlers, social, story
 from .core.group import group_members
 from .core.sect import SectStore
 from .core.storage import PlayerStore
@@ -261,14 +261,20 @@ class ImmortalPlugin(Star):
             "　突破后已学技能保留，威力继承提升至 1.25 倍",
             "　熟练度越高威力越强，满熟练为 1.5 倍",
             "　法术与剑术消耗魔力，打坐时回满",
+            "【主线 · 残魂永夜】",
+            "主线 — 查看当前章节与 50 条支线",
+            "做支线 <名> — 推进剧情，每章完成 3 条解锁下一章",
             "【商店 · 货币 辰】",
+            "杂货铺 / 购买杂货 <名> — 伍珉贤，常规材料",
             "商店 — 出售材料换辰（出售 <材料> [数量]）",
             "药剂铺 / 购买 <药水> / 喝药 <药水> — 米灵",
             "铁匠铺 / 制造装备 <名> / 锻造进度 — 诺瓦德",
             "强化装备 头|身|裤|鞋 — 每级 +12%，成功率递减，+5 起失败掉级、+9 可能碎",
             "个人面板 — 装备属性、总护甲、减伤、套装效果",
             "【切磋 · 仅限本群】",
-            "切磋 @群友 — 比拼技能伤害，胜者夺取 5% 灵力",
+            "切磋 @群友 — 回合制对战，胜者夺取 5% 灵力",
+            "出招 <技能> / 普攻 / 认输 — 每回合 30 秒内出手，超时跳过",
+            "切磋状态 — 查看进行中的对战",
             "　冷却 30 分钟 · 切磋榜 看本群战绩",
             "【宗门 · 全服通用】",
             "创建宗门 <名> — 宗门名全服唯一",
@@ -584,7 +590,7 @@ class ImmortalPlugin(Star):
 
     @filter.command("切磋", alias={"PVP", "pvp", "斗法", "比武"})
     async def cmd_pvp(self, event: AstrMessageEvent):
-        """和同群的道友切磋：切磋 @群友."""
+        """发起回合制切磋：切磋 @群友."""
         uid, player = self._need_player(event)
         if not player:
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
@@ -599,8 +605,80 @@ class ImmortalPlugin(Star):
         in_group = False
         if group_id and target:
             in_group = target in await group_members(self.context, group_id)
-        img, text = social.pvp(self, uid, player, group_id, target, in_group)
+        img, text = social.duel_begin(self, uid, player, group_id, target, in_group)
         yield self._reply(event, img, text)
+
+    @filter.command("出招", alias={"用技能"})
+    async def cmd_duel_skill(self, event: AstrMessageEvent, raw: str = ""):
+        """切磋中出招：出招 <技能名>."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        img, text = social.duel_action(self, uid, player, str(event.get_group_id() or ""), "skill", raw or "")
+        yield self._reply(event, img, text)
+
+    @filter.command("普攻", alias={"普通攻击"})
+    async def cmd_duel_attack(self, event: AstrMessageEvent):
+        """切磋中普攻."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        img, text = social.duel_action(self, uid, player, str(event.get_group_id() or ""), "attack")
+        yield self._reply(event, img, text)
+
+    @filter.command("认输", alias={"投降"})
+    async def cmd_duel_giveup(self, event: AstrMessageEvent):
+        """切磋中认输."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        img, text = social.duel_action(self, uid, player, str(event.get_group_id() or ""), "giveup")
+        yield self._reply(event, img, text)
+
+    @filter.command("切磋状态", alias={"战斗状态"})
+    async def cmd_duel_status(self, event: AstrMessageEvent):
+        """查看本群进行中的切磋."""
+        img, text = social.duel_status(self, str(event.get_group_id() or ""))
+        yield self._reply(event, img, text)
+
+    @filter.command("杂货铺", alias={"伍珉贤", "杂货"})
+    async def cmd_goods(self, event: AstrMessageEvent):
+        """伍珉贤的杂货铺：常规材料."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.general_store(self, player))
+
+    @filter.command("购买杂货", alias={"买杂货"})
+    async def cmd_buy_goods(self, event: AstrMessageEvent, raw: str = ""):
+        """购买杂货 <名字> [数量]."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.buy_goods(self, uid, player, raw or ""))
+
+    @filter.command("主线", alias={"剧情", "主线剧情"})
+    async def cmd_story(self, event: AstrMessageEvent):
+        """查看当前主线章节与支线."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *story.story_view(self, player))
+
+    @filter.command("做支线", alias={"推进主线"})
+    async def cmd_story_quest(self, event: AstrMessageEvent, raw: str = ""):
+        """做支线 <支线名>."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *story.do_side_quest(self, uid, player, raw or ""))
 
     @filter.command("切磋榜", alias={"PVP榜", "pvp榜", "斗法榜"})
     async def cmd_pvp_rank(self, event: AstrMessageEvent):

@@ -1,0 +1,405 @@
+{
+ "title": "残魂永夜",
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "残魂归来",
+   "story": "你在洛普西斯大陆醒来，前世的记忆只剩碎片。一位自称「引路人」的声音告诉你：想让残魂稳住，先去东边小镇的冒险家协会挂个名。",
+   "side_quests": [
+    {
+     "id": "1-1",
+     "name": "在城里打听引路人的来历",
+     "level_need": 1
+    },
+    {
+     "id": "1-2",
+     "name": "替铁匠诺瓦德找一块陨铁",
+     "level_need": 1
+    },
+    {
+     "id": "1-3",
+     "name": "帮药剂师米灵采五株夜露草",
+     "level_need": 1
+    },
+    {
+     "id": "1-4",
+     "name": "清理镇外的史莱姆巢穴",
+     "level_need": 1
+    },
+    {
+     "id": "1-5",
+     "name": "把残魂的异动告诉协会会长",
+     "level_need": 1
+    }
+   ],
+   "reward": {
+    "coins": 1000,
+    "spirit": 800,
+    "rarity": "常见",
+    "material_kinds": 2,
+    "success_rate": 0.95,
+    "need_slots": 1
+   }
+  },
+  {
+   "chapter": 2,
+   "title": "失踪的商队",
+   "story": "协会接到消息：一支商队在雾语森林失踪，货物里有半枚古旧符文。",
+   "side_quests": [
+    {
+     "id": "2-1",
+     "name": "沿商道追查车辙",
+     "level_need": 2
+    },
+    {
+     "id": "2-2",
+     "name": "在雾语森林与狼群交战",
+     "level_need": 2
+    },
+    {
+     "id": "2-3",
+     "name": "救出躲在树洞里的商队学徒",
+     "level_need": 2
+    },
+    {
+     "id": "2-4",
+     "name": "取回散落的半枚符文",
+     "level_need": 2
+    },
+    {
+     "id": "2-5",
+     "name": "把符文交给协会鉴定",
+     "level_need": 2
+    }
+   ],
+   "reward": {
+    "coins": 3000,
+    "spirit": 2500,
+    "rarity": "少见",
+    "material_kinds": 3,
+    "success_rate": 0.9,
+    "need_slots": 1
+   }
+  },
+  {
+   "chapter": 3,
+   "title": "符文之迷",
+   "story": "符文鉴定结果显示：它是通向「永夜之井」的钥匙碎片，已经散落三片。",
+   "side_quests": [
+    {
+     "id": "3-1",
+     "name": "潜入地下矿脉寻找第二片符文",
+     "level_need": 3
+    },
+    {
+     "id": "3-2",
+     "name": "和守矿的石像鬼谈判",
+     "level_need": 3
+    },
+    {
+     "id": "3-3",
+     "name": "在废弃神殿打败堕落祭司",
+     "level_need": 3
+    },
+    {
+     "id": "3-4",
+     "name": "拿到第二片符文",
+     "level_need": 3
+    },
+    {
+     "id": "3-5",
+     "name": "拼合两面符文，窥见井的方位",
+     "level_need": 3
+    }
+   ],
+   "reward": {
+    "coins": 9000,
+    "spirit": 8000,
+    "rarity": "稀有",
+    "material_kinds": 3,
+    "success_rate": 0.85,
+    "need_slots": 1
+   }
+  },
+  {
+   "chapter": 4,
+   "title": "井底低语",
+   "story": "第三片符文被永夜之井的守卫吞下。你跟着线索下到井里。",
+   "side_quests": [
+    {
+     "id": "4-1",
+     "name": "准备下井的护体灵符",
+     "level_need": 4
+    },
+    {
+     "id": "4-2",
+     "name": "在井道里对抗阴影魔物",
+     "level_need": 4
+    },
+    {
+     "id": "4-3",
+     "name": "和井底的残魂长者对话",
+     "level_need": 4
+    },
+    {
+     "id": "4-4",
+     "name": "从守卫体内取回第三片符文",
+     "level_need": 4
+    },
+    {
+     "id": "4-5",
+     "name": "听见井底传来的那句「你回来过」",
+     "level_need": 4
+    }
+   ],
+   "reward": {
+    "coins": 25000,
+    "spirit": 25000,
+    "rarity": "史诗",
+    "material_kinds": 4,
+    "success_rate": 0.78,
+    "need_slots": 2
+   }
+  },
+  {
+   "chapter": 5,
+   "title": "旧身之影",
+   "story": "井底的声音竟是前世自己的声音。你发现前世死因并不像记忆里那样简单。",
+   "side_quests": [
+    {
+     "id": "5-1",
+     "name": "寻找前世留在井底的遗物",
+     "level_need": 5
+    },
+    {
+     "id": "5-2",
+     "name": "与前世残念交手",
+     "level_need": 5
+    },
+    {
+     "id": "5-3",
+     "name": "从残念口中得知封印真相",
+     "level_need": 5
+    },
+    {
+     "id": "5-4",
+     "name": "把遗物带回协会",
+     "level_need": 5
+    },
+    {
+     "id": "5-5",
+     "name": "决定调查封印当年的参与者",
+     "level_need": 5
+    }
+   ],
+   "reward": {
+    "coins": 70000,
+    "spirit": 80000,
+    "rarity": "传说",
+    "material_kinds": 4,
+    "success_rate": 0.7,
+    "need_slots": 2
+   }
+  },
+  {
+   "chapter": 6,
+   "title": "五宗角力",
+   "story": "封印当年的参与者如今分散在五大宗门。想要真相，就得在他们之间周旋。",
+   "side_quests": [
+    {
+     "id": "6-1",
+     "name": "拜访青云宗宗主",
+     "level_need": 6
+    },
+    {
+     "id": "6-2",
+     "name": "在天剑门求取旧卷",
+     "level_need": 6
+    },
+    {
+     "id": "6-3",
+     "name": "替药王谷解决灵田虫害",
+     "level_need": 6
+    },
+    {
+     "id": "6-4",
+     "name": "与幽冥殿使者暗中交换情报",
+     "level_need": 6
+    },
+    {
+     "id": "6-5",
+     "name": "拼出五宗当年的联手名单",
+     "level_need": 6
+    }
+   ],
+   "reward": {
+    "coins": 200000,
+    "spirit": 250000,
+    "rarity": "神话",
+    "material_kinds": 5,
+    "success_rate": 0.62,
+    "need_slots": 2
+   }
+  },
+  {
+   "chapter": 7,
+   "title": "封印之下",
+   "story": "名单指向一处被遗忘的地下圣殿：封印魔渊的真正位置。",
+   "side_quests": [
+    {
+     "id": "7-1",
+     "name": "破解圣殿外的三重禁制",
+     "level_need": 7
+    },
+    {
+     "id": "7-2",
+     "name": "击退守护圣殿的傀儡军",
+     "level_need": 7
+    },
+    {
+     "id": "7-3",
+     "name": "在圣殿壁画上读出封印仪式",
+     "level_need": 7
+    },
+    {
+     "id": "7-4",
+     "name": "发现封印正在被人从内侧撬动",
+     "level_need": 7
+    },
+    {
+     "id": "7-5",
+     "name": "赶回协会通报",
+     "level_need": 7
+    }
+   ],
+   "reward": {
+    "coins": 600000,
+    "spirit": 800000,
+    "rarity": "神域",
+    "material_kinds": 5,
+    "success_rate": 0.54,
+    "need_slots": 3
+   }
+  },
+  {
+   "chapter": 8,
+   "title": "撬动封印者",
+   "story": "有人想故意打开魔渊。线索指向当年亲手封印你的那位大能。",
+   "side_quests": [
+    {
+     "id": "8-1",
+     "name": "追查叛徒留下的灵力痕迹",
+     "level_need": 8
+    },
+    {
+     "id": "8-2",
+     "name": "与叛徒的妖使交手",
+     "level_need": 8
+    },
+    {
+     "id": "8-3",
+     "name": "夺回被夺走的井钥",
+     "level_need": 8
+    },
+    {
+     "id": "8-4",
+     "name": "在魔渊外围压制裂口",
+     "level_need": 8
+    },
+    {
+     "id": "8-5",
+     "name": "与叛徒当面对质",
+     "level_need": 8
+    }
+   ],
+   "reward": {
+    "coins": 1800000,
+    "spirit": 2500000,
+    "rarity": "圣域",
+    "material_kinds": 6,
+    "success_rate": 0.46,
+    "need_slots": 3
+   }
+  },
+  {
+   "chapter": 9,
+   "title": "残魂之战",
+   "story": "真相大白：前世是被牺牲的封印之锚。你这一世的存在，本身就是封印的一部分。",
+   "side_quests": [
+    {
+     "id": "9-1",
+     "name": "稳住自己的残魂之体",
+     "level_need": 9
+    },
+    {
+     "id": "9-2",
+     "name": "与叛徒的化身连番交战",
+     "level_need": 9
+    },
+    {
+     "id": "9-3",
+     "name": "决定是否继承前世的封印职责",
+     "level_need": 9
+    },
+    {
+     "id": "9-4",
+     "name": "加固魔渊封印",
+     "level_need": 9
+    },
+    {
+     "id": "9-5",
+     "name": "在协会告别旧友",
+     "level_need": 9
+    }
+   ],
+   "reward": {
+    "coins": 5000000,
+    "spirit": 8000000,
+    "rarity": "彼岸",
+    "material_kinds": 6,
+    "success_rate": 0.38,
+    "need_slots": 3
+   }
+  },
+  {
+   "chapter": 10,
+   "title": "剑与魔法的新章",
+   "story": "封印暂时稳住了。你在洛普西斯大陆的故事，才刚刚写下新的一页。",
+   "side_quests": [
+    {
+     "id": "10-1",
+     "name": "在协会登记为正式冒险家",
+     "level_need": 9
+    },
+    {
+     "id": "10-2",
+     "name": "挑选一件作为纪念的装备",
+     "level_need": 9
+    },
+    {
+     "id": "10-3",
+     "name": "把前世的遗物供奉在神殿",
+     "level_need": 9
+    },
+    {
+     "id": "10-4",
+     "name": "收下引路人留下的最后一句话",
+     "level_need": 9
+    },
+    {
+     "id": "10-5",
+     "name": "向大陆走出第一步",
+     "level_need": 9
+    }
+   ],
+   "reward": {
+    "coins": 15000000,
+    "spirit": 25000000,
+    "rarity": "彼岸",
+    "material_kinds": 8,
+    "success_rate": 0.3,
+    "need_slots": 3
+   }
+  }
+ ]
+}

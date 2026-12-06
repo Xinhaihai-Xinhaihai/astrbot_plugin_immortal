@@ -9,6 +9,7 @@ from __future__ import annotations
 import random
 import time
 
+from .duel import Duel, DuelRegistry, MAX_ROUNDS
 from .render import render_text_card
 from .sect import LEAVE_COOLDOWN, NAME_MAX_LEN
 from .economy import equip_stats
@@ -17,14 +18,16 @@ from .systems import battle_damage
 PVP_COOLDOWN = 1800        # 发起 PVP 冷却 30 分钟
 PVP_STAKE_RATE = 0.05      # 胜者夺取败者 5% 灵力
 PVP_STAKE_CAP_LEVEL = 200  # 单次夺取上限 = 败者等级 × 200
+DUELS = DuelRegistry()     # 群内正在进行的切磋
 
 
 # ---------------- PVP ----------------
 
-def pvp(plugin, uid: str, player: dict, group_id: str, target_id: str, target_in_group: bool):
-    store, book, maze = plugin.store, plugin.book, plugin.maze
+def duel_begin(plugin, uid: str, player: dict, group_id: str, target_id: str, target_in_group: bool):
+    """发起回合制切磋."""
+    store, book = plugin.store, plugin.book
     if not group_id:
-        return None, "PVP 只能在群里发起。"
+        return None, "切磋只能在群里发起。"
     if not target_id:
         return None, "用法：切磋 @群友"
     if target_id == uid:
@@ -33,6 +36,10 @@ def pvp(plugin, uid: str, player: dict, group_id: str, target_id: str, target_in
         return None, "只能和本群的人切磋。"
     if not store.has_player(target_id):
         return None, "对方还没开启修仙之旅。"
+    if DUELS.get(group_id):
+        d = DUELS.get(group_id)
+        if not d.finished:
+            return None, f"本群还有一场切磋没打完（{d.a_name} vs {d.b_name}）。"
 
     now = time.time()
     left = player.get("last_pvp", 0) + PVP_COOLDOWN - now
@@ -40,39 +47,109 @@ def pvp(plugin, uid: str, player: dict, group_id: str, target_id: str, target_in
         return None, f"刚切磋过，还需 {int(left // 60)} 分 {int(left % 60)} 秒。"
 
     target = store.get_player(target_id)
-    a_mp = player.get("mp", book.max_mp(player.get("level", 1)))
-    b_mp = target.get("mp", book.max_mp(target.get("level", 1)))
-    a_dmg, a_left, a_used = battle_damage(book, maze, player, a_mp, equip_stats(plugin.eco, player))
-    b_dmg, b_left, b_used = battle_damage(book, maze, target, b_mp, equip_stats(plugin.eco, target))
+    a_stats = equip_stats(plugin.eco, player)
+    b_stats = equip_stats(plugin.eco, target)
+    a_hp = 200 + player.get("level", 1) * 120 + a_stats["armor"] * 2
+    b_hp = 200 + target.get("level", 1) * 120 + b_stats["armor"] * 2
 
-    # 胜率按伤害占比，±10% 随机波动保留一点悬念
-    total = max(1, a_dmg + b_dmg)
-    win_pct = int(round(100 * a_dmg / total))
-    win_pct = max(5, min(95, win_pct))
-    a_win = random.randint(1, 100) <= win_pct
+    duel = Duel(group_id, uid, player["nickname"], a_hp,
+                target_id, target["nickname"], b_hp)
+    store.update_player(uid, last_pvp=now)
+    DUELS.start(duel)
+    img = render_text_card("切磋开始", [
+        f"{player['nickname']}　气血 {a_hp}",
+        f"{target['nickname']}　气血 {b_hp}",
+        "双方轮流出手（技能或普攻），每回合 30 秒内未出手自动跳过",
+        "发送 出招 <技能名> / 普攻 / 认输",
+        duel.tend_fn(uid),
+    ])
+    return img, None
 
-    winner, loser = (uid, target_id) if a_win else (target_id, uid)
-    w, l = (player, target) if a_win else (target, player)
-    stake = min(int(l.get("spirit", 0) * PVP_STAKE_RATE), l.get("level", 1) * PVP_STAKE_CAP_LEVEL)
 
-    # 只扣发起者的冷却；双方都消耗魔力
-    store.update_player(uid, last_pvp=now, mp=a_left)
-    store.update_player(target_id, mp=b_left)
-    store.update_player(loser, spirit=max(0, l.get("spirit", 0) - stake))
-    store.update_player(winner, spirit=w.get("spirit", 0) + stake,
+def _duel_view(d: Duel) -> str:
+    return render_text_card("切磋进行中", d.log[-8:] + ["", d.tend_fn(d.turn_of)])
+
+
+def duel_action(plugin, uid: str, player: dict, group_id: str, kind: str, arg: str = ""):
+    """处理一次出手：kind = skill / attack / giveup."""
+    d = DUELS.get(group_id)
+    if not d or d.finished:
+        return None, "这个群没有进行中的切磋。发 `切磋 @群友` 开一场。"
+    if not d.is_player(uid):
+        return None, "你不是这场切磋的参与者。"
+    if d.turn_of != uid:
+        return None, f"现在轮到 {d.name_of(d.turn_of)} 出手，{d.timeout_left()} 秒内未出手将跳过。"
+
+    d.check_timeout()
+    if d.finished:
+        return _settle(plugin, d), None
+
+    if kind == "giveup":
+        d.finished = True
+        d.winner = d.other(uid)
+        d.log.append(f"{d.name_of(uid)} 认输")
+        return _settle(plugin, d), None
+
+    book = plugin.book
+    stats = equip_stats(plugin.eco, player)
+    atk = stats["attack"] + stats["magic"]
+
+    if kind == "skill":
+        name = arg.strip()
+        owned = player.get("skills") or {}
+        if name not in owned or name not in book.by_name:
+            return None, f"你没学会「{name}」。发 `我的技能` 看看。"
+        sdef = book.by_name[name]
+        cap = book.max_mp(player.get("level", 1))
+        mp = player.get("mp", cap)
+        cost = max(1, int(sdef["mp_cost"] * (1 - stats["mp_reduce"])))
+        if mp < cost:
+            return None, f"魔力不够，「{name}」需要 {cost}，你现在 {mp}。"
+        power = book.effective_power(name, owned[name])
+        dmg = int((power + atk) * (1 + stats["elem_all"]))
+        plugin.store.update_player(uid, mp=mp - cost)
+        d.hit(uid, dmg, name)
+    else:
+        lv = player.get("level", 1)
+        d.hit(uid, int((lv * 5 + atk) * (1 + stats["elem_all"])), "普攻")
+
+    d.check_round_limit()
+    if d.finished:
+        return _settle(plugin, d), None
+    return _duel_view(d), None
+
+
+def duel_status(plugin, group_id: str):
+    d = DUELS.get(group_id)
+    if not d:
+        return None, "这个群没有进行中的切磋。"
+    d.check_timeout()
+    d.check_round_limit()
+    if d.finished:
+        return None, _settle(plugin, d)
+    return _duel_view(d), None
+
+
+def _settle(plugin, d: Duel) -> str:
+    """结算：血多的一方赢，赢家夺灵力，清掉这场."""
+    DUELS.drop(d.group_id)
+    store = plugin.store
+    if d.winner is None:
+        return render_text_card("切磋结束", d.log[-6:] + ["", "双方力竭，平局收场"])
+
+    loser = d.other(d.winner)
+    w = store.get_player(d.winner) or {}
+    l = store.get_player(loser) or {}
+    stake = min(int(l.get("spirit", 0) * PVP_STAKE_RATE),
+                l.get("level", 1) * PVP_STAKE_CAP_LEVEL)
+    store.update_player(loser, spirit=max(0, l.get("spirit", 0) - stake),
+                        pvp_lose=l.get("pvp_lose", 0) + 1)
+    store.update_player(d.winner, spirit=w.get("spirit", 0) + stake,
                         pvp_win=w.get("pvp_win", 0) + 1)
-    store.update_player(loser, pvp_lose=l.get("pvp_lose", 0) + 1)
-
-    lines = [
-        f"{player['nickname']}（Lv.{player.get('level', 1)}）",
-        f"　出招：{'、'.join(a_used) or '普通攻击'} · 伤害 {a_dmg}",
-        f"{target['nickname']}（Lv.{target.get('level', 1)}）",
-        f"　出招：{'、'.join(b_used) or '普通攻击'} · 伤害 {b_dmg}",
-        f"发起方胜率：{win_pct}%",
-        f"胜者：{w['nickname']}",
-        f"夺取灵力：{stake}",
-    ]
-    return render_text_card("切磋", lines, accent_lines=[f"胜者：{w['nickname']}"]), None
+    lines = d.log[-6:] + ["", f"胜者：{d.name_of(d.winner)}"]
+    if stake:
+        lines.append(f"夺取灵力：{stake}")
+    return render_text_card("切磋结束", lines)
 
 
 def pvp_rank(plugin, member_ids: set[str]):

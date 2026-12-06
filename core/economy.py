@@ -29,6 +29,7 @@ class Economy:
         self.potion_by_name = {p["name"]: p for p in self.potions}
         # JSON 的 dict 键会变成字符串，统一转成 int 方便按等级取
         craft = shop["craft"]
+        self.goods = list(shop.get("goods", {}).items())
         self.craft = {
             "rarity_by_level": {int(k): v for k, v in craft["rarity_by_level"].items()},
             "minutes_by_level": {int(k): v for k, v in craft["minutes_by_level"].items()},
@@ -192,6 +193,38 @@ def use_potion(plugin, uid: str, player: dict, name: str):
     buffs[eff] = val
     store.update_player(uid, inventory=inv, buffs=buffs)
     return None, f"服下 {name}，{p['desc']}。"
+
+
+def general_store(plugin, player: dict):
+    """伍珉贤杂货铺：卖常规材料与杂货."""
+    eco = plugin.eco
+    lines = [f"当前辰：{player.get('coins', 0)}", "【伍珉贤 · 杂货铺】"]
+    for name, price in eco.goods:
+        lines.append(f"· {name}　{price} 辰")
+    lines.append("发送 购买杂货 <名字> [数量] 买下")
+    return render_text_card("伍珉贤 · 杂货铺", lines), None
+
+
+def buy_goods(plugin, uid: str, player: dict, raw: str):
+    eco, store = plugin.eco, plugin.store
+    raw = (raw or "").strip()
+    if not raw:
+        return None, "用法：购买杂货 <名字> [数量]"
+    parts = raw.rsplit(" ", 1)
+    name, cnt = raw, 1
+    if len(parts) == 2 and parts[1].isdigit():
+        name, cnt = parts[0].strip(), int(parts[1])
+    price = dict(eco.goods).get(name)
+    if not price:
+        return None, f"杂货铺没有「{name}」，发 `杂货铺` 看看。"
+    total = price * cnt
+    coins = player.get("coins", 0)
+    if coins < total:
+        return None, f"辰不够，{name} ×{cnt} 需要 {total} 辰，你有 {coins}。"
+    inv = dict(player.get("inventory") or {})
+    inv[name] = inv.get(name, 0) + cnt
+    store.update_player(uid, coins=coins - total, inventory=inv)
+    return None, f"购买 {name} ×{cnt}，花费 {total} 辰，剩余 {coins - total} 辰。"
 
 
 def forge_list(plugin, player: dict):
