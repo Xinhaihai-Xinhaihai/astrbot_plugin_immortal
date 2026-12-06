@@ -506,8 +506,9 @@ def body_train(plugin, uid: str, player: dict):
 
     state.update(times=state["times"] + 1, last=now)
 
-    # 属性按体修等级重算
-    gl = cfg["gain_per_level"]
+    # 属性按体修等级重算：剑士偏肉体，收益比法师高
+    per_class = cfg.get("by_class") or {}
+    gl = (per_class.get(player.get("char_class")) or {}).get("gain_per_level") or cfg["gain_per_level"]
     trained = {
         "attack": int(gl["attack"] * state["level"]),
         "hp": int(gl["hp"] * state["level"]),

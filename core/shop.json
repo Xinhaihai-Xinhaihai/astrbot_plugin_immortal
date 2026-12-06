@@ -259,6 +259,22 @@
    "attack": 100,
    "hp": 800,
    "defense": 50
+  },
+  "by_class": {
+   "剑士": {
+    "gain_per_level": {
+     "attack": 1.0,
+     "hp": 9.0,
+     "defense": 0.65
+    }
+   },
+   "魔法师": {
+    "gain_per_level": {
+     "attack": 0.7,
+     "hp": 6.0,
+     "defense": 0.35
+    }
+   }
   }
  }
 }
