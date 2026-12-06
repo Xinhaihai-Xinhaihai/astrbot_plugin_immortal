@@ -517,17 +517,24 @@ def body_train(plugin, uid: str, player: dict):
     store.update_player(uid, coins=coins - fee, trained=trained, body=state)
 
     if state["level"] >= cfg["max_level"]:
-        need_txt = "已达体修巅峰"
+        exp_line = "体修等级：Lv.100（已达巅峰）"
+        bar_line = "经验：MAX"
     else:
-        need_txt = f"{state['exp']}/{_body_exp_need(cfg, state['level'])}"
+        need = _body_exp_need(cfg, state["level"])
+        pct = state["exp"] / max(1, need)
+        filled = int(pct * 10)
+        bar = "█" * filled + "░" * (10 - filled)
+        exp_line = f"体修等级：Lv.{state['level']}"
+        bar_line = f"经验：{bar} {state['exp']}/{need}（{pct * 100:.0f}%）"
     lines = [
         "你打熬筋骨、药浴淬体。",
         f"消耗辰：{fee}",
-        f"淬体经验 +{gain_exp}",
-        f"体修等级：Lv.{state['level']}（{need_txt}）",
+        f"炼体经验 +{gain_exp}",
+        exp_line,
+        bar_line,
     ]
     if leveled:
-        lines.append(f"★ 突破 {len(leveled)} 级 → Lv.{state['level']}")
+        lines.append(f"★ 连升 {len(leveled)} 级 → Lv.{state['level']}")
     lines += [
         "",
         f"当前加成：攻击 +{trained['attack']}　气血 +{trained['hp']}　防御 +{trained['defense']}",
@@ -535,10 +542,10 @@ def body_train(plugin, uid: str, player: dict):
         f"下次锻炼需 {cfg['cooldown_minutes']} 分钟后",
     ]
     if leveled:
-        return render_text_card("体修 · 突破", lines,
-                                accent_lines=[f"★ 突破 {len(leveled)} 级 → Lv.{state['level']}"]), None
-    return render_text_card("体修 · 淬体", lines,
-                            accent_lines=[f"淬体经验 +{gain_exp}"]), None
+        return render_text_card("锻炼 · 淬体突破", lines,
+                                accent_lines=[f"★ 连升 {len(leveled)} 级 → Lv.{state['level']}"]), None
+    return render_text_card("锻炼 · 淬体", lines,
+                            accent_lines=[f"炼体经验 +{gain_exp}"]), None
 
 
 def my_panel(plugin, player: dict):

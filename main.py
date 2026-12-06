@@ -271,7 +271,7 @@ class ImmortalPlugin(Star):
             "商城 — 总览：材料 / 药水 / 强化材料 / 装备",
             "购买强化材料 <名> — 精炼石/幸运符/星尘砂，强化时自动消耗",
             "购买装备 <名> — 成品直购，比自制贵 3 倍但不用等",
-            "体修 — 淬体练到 100 级，永久加攻击/气血/防御（剑士收益更高）",
+            "锻炼 — 淬体练到 100 级，经验满了自动升级，永久加攻击/气血/防御",
             "杂货铺 / 购买杂货 <名> — 伍珉贤，常规材料",
             "商店 — 出售材料换辰（出售 <材料> [数量]）",
             "药剂铺 / 购买 <药水> / 喝药 <药水> — 米灵",
@@ -857,9 +857,9 @@ class ImmortalPlugin(Star):
             return
         yield self._reply(event, *economy.buy_equipment(self, uid, player, raw or ""))
 
-    @filter.command("体修", alias={"锻炼", "淬体"})
+    @filter.command("锻炼", alias={"体修", "淬体", "练体"})
     async def cmd_body_train(self, event: AstrMessageEvent):
-        """锻炼肉体，提升攻击 / 气血 / 防御."""
+        """锻炼肉体，累积经验自动升级，提升攻击 / 气血 / 防御."""
         uid, player = self._need_player(event)
         if not player:
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
