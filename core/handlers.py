@@ -131,7 +131,11 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
     base_rate = maze.win_rate_pct(level, floor_n)
     mp = player.get("mp", book.max_mp(level))
     damage, mp, used = battle_damage(book, maze, player, mp)
-    rate = win_rate_by_power(base_rate, damage, cfg["hp"])
+    # 最后一层纯概率通关：固定 30%，不看伤害
+    if floor_n >= maze.max_floor:
+        rate = base_rate
+    else:
+        rate = win_rate_by_power(base_rate, damage, cfg["hp"])
 
     lines = [
         f"第 {floor_n} 层 · {cfg['monster']}（血量 {cfg['hp']}）",
@@ -196,7 +200,8 @@ def maze_status(plugin, player: dict) -> tuple[str | None, str | None]:
     nxt = min(maze.max_floor, (state.get("floor", 0) + 1) if state.get("active") else 1)
     cfg = maze.floor(nxt)
     dmg, _, _ = battle_damage(plugin.book, maze, player, player.get("mp", plugin.book.max_mp(level)))
-    rate = win_rate_by_power(maze.win_rate_pct(level, nxt), dmg, cfg["hp"])
+    base = maze.win_rate_pct(level, nxt)
+    rate = base if nxt >= maze.max_floor else win_rate_by_power(base, dmg, cfg["hp"])
     lines.append(f"下一层：第 {nxt} 层 {cfg['monster']}（血量 {cfg['hp']}）")
     lines.append(f"你的预计伤害：{dmg} · 预计通关率 {rate}%")
     if state.get("active"):
