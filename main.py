@@ -10,10 +10,12 @@ from pathlib import Path
 from astrbot.api import logger
 from astrbot.api.event import AstrMessageEvent, MessageChain, filter
 from astrbot.api.star import Context, Star, StarTools
-from astrbot.api.message_components import Plain
+from astrbot.api.message_components import At, Plain
 
 from .core.render import render_text_card
-from .core import handlers
+from .core import handlers, social
+from .core.group import group_members
+from .core.sect import SectStore
 from .core.storage import PlayerStore
 from .core.systems import Maze, SkillBook
 
@@ -44,6 +46,7 @@ class ImmortalPlugin(Star):
         self.tasks = self.task_data["tasks"]
         self.materials = self.task_data["materials"]
         self.book = SkillBook()
+        self.sects = SectStore(self.data_dir / "sects.json")
         self.maze = Maze()
         logger.info("[immortal] 插件初始化完成，任务 %d 个，技能 %d 个，迷宫 %d 层",
                     sum(len(v) for v in self.tasks.values()),
@@ -256,6 +259,13 @@ class ImmortalPlugin(Star):
             "　突破后已学技能保留，威力继承提升至 1.25 倍",
             "　熟练度越高威力越强，满熟练为 1.5 倍",
             "　法术与剑术消耗魔力，打坐时回满",
+            "【切磋 · 仅限本群】",
+            "切磋 @群友 — 比拼技能伤害，胜者夺取 5% 灵力",
+            "　冷却 30 分钟 · 切磋榜 看本群战绩",
+            "【宗门 · 全服通用】",
+            "创建宗门 <名> — 宗门名全服唯一",
+            "加入宗门 <名> / 退出宗门 / 我的宗门 / 宗门列表",
+            "　一人只能入一个宗门，退出后 1 天内不能加入其他宗门",
             "【职业体系】",
             "剑士系（9 级）：",
             "　剑士 → 剑客 → 大剑客 → 剑宗",
@@ -549,6 +559,85 @@ class ImmortalPlugin(Star):
         lines = [f"{i + 1}. {p['nickname']} · 最深第 {p['maze_best']} 层"
                  for i, p in enumerate(players[:10])]
         yield event.image_result(render_text_card("迷宫排行榜", lines))
+
+    # ---------------- PVP / 宗门（逻辑在 core/social.py） ----------------
+
+    def _reply(self, event, img, text):
+        if img:
+            res = event.image_result(img)
+            return res.message(text) if text else res
+        return event.plain_result(text)
+
+    def _need_player(self, event):
+        uid = str(event.get_sender_id())
+        if not self.store.has_player(uid):
+            return uid, None
+        return uid, self.store.get_player(uid)
+
+    @filter.command("切磋", alias={"PVP", "pvp", "斗法", "比武"})
+    async def cmd_pvp(self, event: AstrMessageEvent):
+        """和同群的道友切磋：切磋 @群友."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        group_id = str(event.get_group_id() or "")
+        target = ""
+        for seg in event.message_obj.message or []:
+            if isinstance(seg, At) and str(getattr(seg, "qq", "")) not in ("", "all"):
+                if str(seg.qq) != str(event.get_self_id()):
+                    target = str(seg.qq)
+                    break
+        in_group = False
+        if group_id and target:
+            in_group = target in await group_members(self.context, group_id)
+        img, text = social.pvp(self, uid, player, group_id, target, in_group)
+        yield self._reply(event, img, text)
+
+    @filter.command("切磋榜", alias={"PVP榜", "pvp榜", "斗法榜"})
+    async def cmd_pvp_rank(self, event: AstrMessageEvent):
+        """本群切磋胜场排行."""
+        group_id = str(event.get_group_id() or "")
+        if not group_id:
+            yield event.plain_result("切磋榜只能在群里看。")
+            return
+        img, text = social.pvp_rank(self, await group_members(self.context, group_id))
+        yield self._reply(event, img, text)
+
+    @filter.command("创建宗门", alias={"开宗立派"})
+    async def cmd_sect_create(self, event: AstrMessageEvent, raw: str = ""):
+        """创建宗门（全服唯一名）."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *social.sect_create(self, uid, raw or ""))
+
+    @filter.command("加入宗门", alias={"入宗"})
+    async def cmd_sect_join(self, event: AstrMessageEvent, raw: str = ""):
+        """加入宗门（所有群通用，一人只能入一个）."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *social.sect_join(self, uid, raw or ""))
+
+    @filter.command("退出宗门", alias={"退宗", "叛出宗门"})
+    async def cmd_sect_leave(self, event: AstrMessageEvent):
+        """退出宗门，1 天内不能加入其他宗门."""
+        uid = str(event.get_sender_id())
+        yield self._reply(event, *social.sect_leave(self, uid))
+
+    @filter.command("我的宗门", alias={"宗门信息", "宗门"})
+    async def cmd_sect_info(self, event: AstrMessageEvent, raw: str = ""):
+        """查看自己（或指定）宗门的信息."""
+        uid = str(event.get_sender_id())
+        yield self._reply(event, *social.sect_info(self, uid, raw or ""))
+
+    @filter.command("宗门列表", alias={"宗门榜", "宗门排行"})
+    async def cmd_sect_list(self, event: AstrMessageEvent):
+        """全服宗门排行."""
+        yield self._reply(event, *social.sect_list(self))
 
     @filter.command("修仙排行榜", alias={"修仙榜", "修炼榜"})
     async def cmd_ranking(self, event: AstrMessageEvent):

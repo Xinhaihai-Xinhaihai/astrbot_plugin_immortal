@@ -63,6 +63,9 @@ class Maze:
         self.prof_gain = data["proficiency_gain"]
         self.floors = data["floors"]
         self.max_floor = len(self.floors)
+        battle = data.get("battle", {})
+        self.rounds = battle.get("rounds", 5)
+        self.normal_attack = battle.get("normal_attack_per_level", 5)
 
     def floor(self, n: int) -> dict:
         return self.floors[n - 1]
@@ -88,3 +91,39 @@ class Maze:
         # 越深掉得越多
         top = 2 + floor // 25
         return {k: random.randint(1, top) for k in kinds}
+
+
+def battle_damage(book: SkillBook, maze: Maze, player: dict, mp: int) -> tuple[int, int, list[str]]:
+    """模拟一层战斗：最多打 maze.rounds 回合，每回合用蓝够的最强技能，蓝不够就普攻.
+
+    返回 (总伤害, 剩余魔力, 用过的技能名)。
+    """
+    level = player.get("level", 1)
+    owned = player.get("skills") or {}
+    # 按实际威力从高到低排
+    ranked = sorted(
+        ((name, book.effective_power(name, o), book.by_name[name]["mp_cost"])
+         for name, o in owned.items() if name in book.by_name),
+        key=lambda x: x[1], reverse=True,
+    )
+    total, used = 0, []
+    for _ in range(maze.rounds):
+        pick = next((r for r in ranked if r[2] <= mp), None)
+        if pick:
+            total += pick[1]
+            mp -= pick[2]
+            if pick[0] not in used:
+                used.append(pick[0])
+        else:
+            total += level * maze.normal_attack
+    return total, mp, used
+
+
+def win_rate_by_power(base_pct: int, damage: int, hp: int) -> int:
+    """在原通关率基础上按实力修正：伤害够怪物血量才是满额通关率，不够按比例打折."""
+    if hp <= 0:
+        return base_pct
+    ratio = damage / hp
+    if ratio >= 1:
+        return base_pct
+    return max(1, int(base_pct * ratio))

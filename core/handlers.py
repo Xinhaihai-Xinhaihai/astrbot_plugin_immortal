@@ -9,6 +9,7 @@ import random
 import time
 
 from .render import render_text_card
+from .systems import battle_damage, win_rate_by_power
 
 
 # ---------------- 技能 ----------------
@@ -102,20 +103,6 @@ def my_skills(plugin, player: dict) -> tuple[str | None, str | None]:
 
 # ---------------- 迷宫 ----------------
 
-def _best_skill(plugin, player: dict, mp: int):
-    """挑一个蓝够、实际威力最高的技能；都不够就普攻."""
-    book = plugin.book
-    best = None
-    for name, owned in (player.get("skills") or {}).items():
-        s = book.by_name.get(name)
-        if not s or s["mp_cost"] > mp:
-            continue
-        p = book.effective_power(name, owned)
-        if best is None or p > best[1]:
-            best = (name, p, s["mp_cost"])
-    return best
-
-
 def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str | None, str | None]:
     """进入迷宫（start_new）或继续往下打一层."""
     maze, book, store = plugin.maze, plugin.book, plugin.store
@@ -141,16 +128,17 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
         return None, "你已经打穿了全部 100 层！迷宫进入冷却。"
 
     cfg = maze.floor(floor_n)
-    rate = maze.win_rate_pct(level, floor_n)
+    base_rate = maze.win_rate_pct(level, floor_n)
     mp = player.get("mp", book.max_mp(level))
-    skill = _best_skill(plugin, player, mp)
+    damage, mp, used = battle_damage(book, maze, player, mp)
+    rate = win_rate_by_power(base_rate, damage, cfg["hp"])
 
-    lines = [f"第 {floor_n} 层 · {cfg['monster']}（血量 {cfg['hp']}）", f"通关率：{rate}%"]
-    if skill:
-        lines.append(f"出招：{skill[0]}（威力 {skill[1]}，耗蓝 {skill[2]}）")
-        mp -= skill[2]
-    else:
-        lines.append("魔力不足或没有技能，只能普通攻击。")
+    lines = [
+        f"第 {floor_n} 层 · {cfg['monster']}（血量 {cfg['hp']}）",
+        f"{maze.rounds} 回合总伤害：{damage}",
+        f"通关率：{rate}%" + (f"（伤害不足，由 {base_rate}% 下调）" if rate < base_rate else ""),
+    ]
+    lines.append(f"出招：{'、'.join(used)}" if used else "魔力不足或没有技能，只能普通攻击。")
 
     if random.randint(1, 100) <= rate:
         gain = cfg["spirit"]
@@ -158,10 +146,9 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
         inv = dict(player.get("inventory") or {})
         for k, v in drops.items():
             inv[k] = inv.get(k, 0) + v
-        prof_up = 0
-        if skill:
-            prof_up = random.randint(*maze.prof_gain)
-            store.add_proficiency(user_id, skill[0], prof_up, book.prof_max)
+        prof_up = random.randint(*maze.prof_gain) if used else 0
+        for name in used:
+            store.add_proficiency(user_id, name, prof_up, book.prof_max)
         state.update(floor=floor_n, gained_spirit=state.get("gained_spirit", 0) + gain)
         store.update_player(
             user_id,
@@ -171,7 +158,7 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
         )
         lines += ["✅ 击败！", f"获得灵力：+{gain}"]
         if prof_up:
-            lines.append(f"{skill[0]} 熟练度 +{prof_up}")
+            lines.append(f"{'、'.join(used)} 熟练度 +{prof_up}")
         lines.append("【掉落】")
         lines += [f"　· {k} ×{v}" for k, v in drops.items()] or ["　无"]
         lines.append(f"剩余魔力：{mp}")
@@ -206,8 +193,14 @@ def maze_status(plugin, player: dict) -> tuple[str | None, str | None]:
     safe = maze.safe_floor.get(level, 1)
     lines = [f"你的等级：Lv.{level}", f"稳过层数：1~{safe} 层（100%）",
              f"超过后每层 -5%，第 100 层固定 30%"]
+    nxt = min(maze.max_floor, (state.get("floor", 0) + 1) if state.get("active") else 1)
+    cfg = maze.floor(nxt)
+    dmg, _, _ = battle_damage(plugin.book, maze, player, player.get("mp", plugin.book.max_mp(level)))
+    rate = win_rate_by_power(maze.win_rate_pct(level, nxt), dmg, cfg["hp"])
+    lines.append(f"下一层：第 {nxt} 层 {cfg['monster']}（血量 {cfg['hp']}）")
+    lines.append(f"你的预计伤害：{dmg} · 预计通关率 {rate}%")
     if state.get("active"):
-        lines.append(f"当前位置：第 {state['floor']} 层（下一层通关率 {maze.win_rate_pct(level, state['floor'] + 1)}%）")
+        lines.append(f"当前位置：第 {state['floor']} 层")
     else:
         left = state.get("cooldown_until", 0) - time.time()
         lines.append(f"冷却剩余：{int(left // 60)} 分钟" if left > 0 else "可以进入迷宫")

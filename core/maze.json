@@ -22,7 +22,7 @@
   {
    "floor": 1,
    "monster": "史莱姆",
-   "hp": 50,
+   "hp": 45,
    "spirit": 8,
    "material_kinds": [
     2,
@@ -36,7 +36,7 @@
   {
    "floor": 2,
    "monster": "洞穴蝙蝠",
-   "hp": 55,
+   "hp": 59,
    "spirit": 8,
    "material_kinds": [
     2,
@@ -50,7 +50,7 @@
   {
    "floor": 3,
    "monster": "骷髅兵",
-   "hp": 61,
+   "hp": 77,
    "spirit": 9,
    "material_kinds": [
     2,
@@ -64,7 +64,7 @@
   {
    "floor": 4,
    "monster": "哥布林",
-   "hp": 68,
+   "hp": 102,
    "spirit": 10,
    "material_kinds": [
     2,
@@ -78,7 +78,7 @@
   {
    "floor": 5,
    "monster": "毒蜘蛛",
-   "hp": 75,
+   "hp": 135,
    "spirit": 11,
    "material_kinds": [
     2,
@@ -92,7 +92,7 @@
   {
    "floor": 6,
    "monster": "史莱姆",
-   "hp": 84,
+   "hp": 148,
    "spirit": 12,
    "material_kinds": [
     2,
@@ -106,7 +106,7 @@
   {
    "floor": 7,
    "monster": "洞穴蝙蝠",
-   "hp": 93,
+   "hp": 164,
    "spirit": 13,
    "material_kinds": [
     2,
@@ -120,7 +120,7 @@
   {
    "floor": 8,
    "monster": "骷髅兵",
-   "hp": 103,
+   "hp": 181,
    "spirit": 14,
    "material_kinds": [
     2,
@@ -134,7 +134,7 @@
   {
    "floor": 9,
    "monster": "哥布林",
-   "hp": 115,
+   "hp": 199,
    "spirit": 15,
    "material_kinds": [
     2,
@@ -148,7 +148,7 @@
   {
    "floor": 10,
    "monster": "毒蜘蛛",
-   "hp": 127,
+   "hp": 220,
    "spirit": 17,
    "material_kinds": [
     2,
@@ -162,7 +162,7 @@
   {
    "floor": 11,
    "monster": "石像鬼",
-   "hp": 141,
+   "hp": 243,
    "spirit": 18,
    "material_kinds": [
     2,
@@ -176,7 +176,7 @@
   {
    "floor": 12,
    "monster": "狼人",
-   "hp": 157,
+   "hp": 268,
    "spirit": 20,
    "material_kinds": [
     2,
@@ -190,7 +190,7 @@
   {
    "floor": 13,
    "monster": "食尸鬼",
-   "hp": 174,
+   "hp": 295,
    "spirit": 22,
    "material_kinds": [
     2,
@@ -204,7 +204,7 @@
   {
    "floor": 14,
    "monster": "暗影刺客",
-   "hp": 194,
+   "hp": 326,
    "spirit": 24,
    "material_kinds": [
     2,
@@ -218,7 +218,7 @@
   {
    "floor": 15,
    "monster": "岩甲蜥",
-   "hp": 215,
+   "hp": 360,
    "spirit": 26,
    "material_kinds": [
     2,
@@ -232,7 +232,7 @@
   {
    "floor": 16,
    "monster": "石像鬼",
-   "hp": 239,
+   "hp": 394,
    "spirit": 29,
    "material_kinds": [
     2,
@@ -246,7 +246,7 @@
   {
    "floor": 17,
    "monster": "狼人",
-   "hp": 265,
+   "hp": 432,
    "spirit": 31,
    "material_kinds": [
     2,
@@ -260,7 +260,7 @@
   {
    "floor": 18,
    "monster": "食尸鬼",
-   "hp": 294,
+   "hp": 473,
    "spirit": 34,
    "material_kinds": [
     2,
@@ -274,7 +274,7 @@
   {
    "floor": 19,
    "monster": "暗影刺客",
-   "hp": 327,
+   "hp": 519,
    "spirit": 37,
    "material_kinds": [
     2,
@@ -288,7 +288,7 @@
   {
    "floor": 20,
    "monster": "岩甲蜥",
-   "hp": 363,
+   "hp": 569,
    "spirit": 41,
    "material_kinds": [
     2,
@@ -302,7 +302,7 @@
   {
    "floor": 21,
    "monster": "石像鬼",
-   "hp": 403,
+   "hp": 623,
    "spirit": 44,
    "material_kinds": [
     2,
@@ -316,7 +316,7 @@
   {
    "floor": 22,
    "monster": "狼人",
-   "hp": 447,
+   "hp": 683,
    "spirit": 48,
    "material_kinds": [
     2,
@@ -330,7 +330,7 @@
   {
    "floor": 23,
    "monster": "食尸鬼",
-   "hp": 496,
+   "hp": 749,
    "spirit": 53,
    "material_kinds": [
     2,
@@ -344,7 +344,7 @@
   {
    "floor": 24,
    "monster": "暗影刺客",
-   "hp": 551,
+   "hp": 821,
    "spirit": 58,
    "material_kinds": [
     2,
@@ -358,7 +358,7 @@
   {
    "floor": 25,
    "monster": "岩甲蜥",
-   "hp": 611,
+   "hp": 900,
    "spirit": 63,
    "material_kinds": [
     2,
@@ -372,7 +372,7 @@
   {
    "floor": 26,
    "monster": "牛头人",
-   "hp": 679,
+   "hp": 986,
    "spirit": 68,
    "material_kinds": [
     2,
@@ -386,7 +386,7 @@
   {
    "floor": 27,
    "monster": "美杜莎",
-   "hp": 753,
+   "hp": 1081,
    "spirit": 75,
    "material_kinds": [
     2,
@@ -400,7 +400,7 @@
   {
    "floor": 28,
    "monster": "亡灵骑士",
-   "hp": 836,
+   "hp": 1184,
    "spirit": 81,
    "material_kinds": [
     2,
@@ -414,7 +414,7 @@
   {
    "floor": 29,
    "monster": "火焰元素",
-   "hp": 928,
+   "hp": 1298,
    "spirit": 89,
    "material_kinds": [
     2,
@@ -428,7 +428,7 @@
   {
    "floor": 30,
    "monster": "冰霜巨人",
-   "hp": 1031,
+   "hp": 1423,
    "spirit": 97,
    "material_kinds": [
     2,
@@ -442,7 +442,7 @@
   {
    "floor": 31,
    "monster": "牛头人",
-   "hp": 1144,
+   "hp": 1559,
    "spirit": 106,
    "material_kinds": [
     2,
@@ -456,7 +456,7 @@
   {
    "floor": 32,
    "monster": "美杜莎",
-   "hp": 1270,
+   "hp": 1709,
    "spirit": 115,
    "material_kinds": [
     2,
@@ -470,7 +470,7 @@
   {
    "floor": 33,
    "monster": "亡灵骑士",
-   "hp": 1410,
+   "hp": 1873,
    "spirit": 126,
    "material_kinds": [
     2,
@@ -484,7 +484,7 @@
   {
    "floor": 34,
    "monster": "火焰元素",
-   "hp": 1565,
+   "hp": 2052,
    "spirit": 137,
    "material_kinds": [
     2,
@@ -498,7 +498,7 @@
   {
    "floor": 35,
    "monster": "冰霜巨人",
-   "hp": 1737,
+   "hp": 2250,
    "spirit": 149,
    "material_kinds": [
     2,
@@ -512,7 +512,7 @@
   {
    "floor": 36,
    "monster": "牛头人",
-   "hp": 1928,
+   "hp": 2385,
    "spirit": 163,
    "material_kinds": [
     2,
@@ -526,7 +526,7 @@
   {
    "floor": 37,
    "monster": "美杜莎",
-   "hp": 2140,
+   "hp": 2528,
    "spirit": 178,
    "material_kinds": [
     2,
@@ -540,7 +540,7 @@
   {
    "floor": 38,
    "monster": "亡灵骑士",
-   "hp": 2376,
+   "hp": 2680,
    "spirit": 194,
    "material_kinds": [
     2,
@@ -554,7 +554,7 @@
   {
    "floor": 39,
    "monster": "火焰元素",
-   "hp": 2637,
+   "hp": 2841,
    "spirit": 211,
    "material_kinds": [
     2,
@@ -568,7 +568,7 @@
   {
    "floor": 40,
    "monster": "冰霜巨人",
-   "hp": 2927,
+   "hp": 3012,
    "spirit": 230,
    "material_kinds": [
     2,
@@ -582,7 +582,7 @@
   {
    "floor": 41,
    "monster": "深渊魔犬",
-   "hp": 3250,
+   "hp": 3193,
    "spirit": 251,
    "material_kinds": [
     2,
@@ -596,7 +596,7 @@
   {
    "floor": 42,
    "monster": "血族伯爵",
-   "hp": 3607,
+   "hp": 3385,
    "spirit": 273,
    "material_kinds": [
     2,
@@ -610,7 +610,7 @@
   {
    "floor": 43,
    "monster": "奇美拉",
-   "hp": 4004,
+   "hp": 3588,
    "spirit": 298,
    "material_kinds": [
     2,
@@ -624,7 +624,7 @@
   {
    "floor": 44,
    "monster": "雷鸟",
-   "hp": 4444,
+   "hp": 3804,
    "spirit": 325,
    "material_kinds": [
     2,
@@ -638,7 +638,7 @@
   {
    "floor": 45,
    "monster": "死灵法师",
-   "hp": 4933,
+   "hp": 4033,
    "spirit": 354,
    "material_kinds": [
     2,
@@ -652,7 +652,7 @@
   {
    "floor": 46,
    "monster": "深渊魔犬",
-   "hp": 5476,
+   "hp": 4275,
    "spirit": 386,
    "material_kinds": [
     2,
@@ -666,7 +666,7 @@
   {
    "floor": 47,
    "monster": "血族伯爵",
-   "hp": 6078,
+   "hp": 4532,
    "spirit": 421,
    "material_kinds": [
     2,
@@ -680,7 +680,7 @@
   {
    "floor": 48,
    "monster": "奇美拉",
-   "hp": 6747,
+   "hp": 4805,
    "spirit": 459,
    "material_kinds": [
     2,
@@ -694,7 +694,7 @@
   {
    "floor": 49,
    "monster": "雷鸟",
-   "hp": 7489,
+   "hp": 5093,
    "spirit": 500,
    "material_kinds": [
     2,
@@ -708,7 +708,7 @@
   {
    "floor": 50,
    "monster": "死灵法师",
-   "hp": 8313,
+   "hp": 5400,
    "spirit": 545,
    "material_kinds": [
     2,
@@ -722,7 +722,7 @@
   {
    "floor": 51,
    "monster": "深渊魔犬",
-   "hp": 9228,
+   "hp": 5918,
    "spirit": 594,
    "material_kinds": [
     2,
@@ -736,7 +736,7 @@
   {
    "floor": 52,
    "monster": "血族伯爵",
-   "hp": 10243,
+   "hp": 6486,
    "spirit": 648,
    "material_kinds": [
     2,
@@ -750,7 +750,7 @@
   {
    "floor": 53,
    "monster": "奇美拉",
-   "hp": 11370,
+   "hp": 7108,
    "spirit": 706,
    "material_kinds": [
     2,
@@ -764,7 +764,7 @@
   {
    "floor": 54,
    "monster": "雷鸟",
-   "hp": 12620,
+   "hp": 7790,
    "spirit": 770,
    "material_kinds": [
     2,
@@ -778,7 +778,7 @@
   {
    "floor": 55,
    "monster": "死灵法师",
-   "hp": 14009,
+   "hp": 8538,
    "spirit": 839,
    "material_kinds": [
     2,
@@ -792,7 +792,7 @@
   {
    "floor": 56,
    "monster": "地狱领主",
-   "hp": 15550,
+   "hp": 9357,
    "spirit": 915,
    "material_kinds": [
     2,
@@ -806,7 +806,7 @@
   {
    "floor": 57,
    "monster": "九头蛇",
-   "hp": 17260,
+   "hp": 10255,
    "spirit": 997,
    "material_kinds": [
     2,
@@ -820,7 +820,7 @@
   {
    "floor": 58,
    "monster": "堕落天使",
-   "hp": 19159,
+   "hp": 11239,
    "spirit": 1087,
    "material_kinds": [
     2,
@@ -834,7 +834,7 @@
   {
    "floor": 59,
    "monster": "混沌魔像",
-   "hp": 21266,
+   "hp": 12317,
    "spirit": 1185,
    "material_kinds": [
     2,
@@ -848,7 +848,7 @@
   {
    "floor": 60,
    "monster": "虚空行者",
-   "hp": 23606,
+   "hp": 13500,
    "spirit": 1291,
    "material_kinds": [
     2,
@@ -862,7 +862,7 @@
   {
    "floor": 61,
    "monster": "地狱领主",
-   "hp": 26202,
+   "hp": 14284,
    "spirit": 1408,
    "material_kinds": [
     2,
@@ -876,7 +876,7 @@
   {
    "floor": 62,
    "monster": "九头蛇",
-   "hp": 29085,
+   "hp": 15114,
    "spirit": 1534,
    "material_kinds": [
     2,
@@ -890,7 +890,7 @@
   {
    "floor": 63,
    "monster": "堕落天使",
-   "hp": 32284,
+   "hp": 15992,
    "spirit": 1673,
    "material_kinds": [
     2,
@@ -904,7 +904,7 @@
   {
    "floor": 64,
    "monster": "混沌魔像",
-   "hp": 35835,
+   "hp": 16922,
    "spirit": 1823,
    "material_kinds": [
     2,
@@ -918,7 +918,7 @@
   {
    "floor": 65,
    "monster": "虚空行者",
-   "hp": 39777,
+   "hp": 17905,
    "spirit": 1987,
    "material_kinds": [
     2,
@@ -932,7 +932,7 @@
   {
    "floor": 66,
    "monster": "地狱领主",
-   "hp": 44153,
+   "hp": 18946,
    "spirit": 2166,
    "material_kinds": [
     2,
@@ -946,7 +946,7 @@
   {
    "floor": 67,
    "monster": "九头蛇",
-   "hp": 49010,
+   "hp": 20047,
    "spirit": 2361,
    "material_kinds": [
     2,
@@ -960,7 +960,7 @@
   {
    "floor": 68,
    "monster": "堕落天使",
-   "hp": 54401,
+   "hp": 21212,
    "spirit": 2574,
    "material_kinds": [
     2,
@@ -974,7 +974,7 @@
   {
    "floor": 69,
    "monster": "混沌魔像",
-   "hp": 60385,
+   "hp": 22445,
    "spirit": 2806,
    "material_kinds": [
     2,
@@ -988,7 +988,7 @@
   {
    "floor": 70,
    "monster": "虚空行者",
-   "hp": 67027,
+   "hp": 23749,
    "spirit": 3058,
    "material_kinds": [
     2,
@@ -1002,7 +1002,7 @@
   {
    "floor": 71,
    "monster": "远古巨龙",
-   "hp": 74400,
+   "hp": 25129,
    "spirit": 3333,
    "material_kinds": [
     2,
@@ -1016,7 +1016,7 @@
   {
    "floor": 72,
    "monster": "魔神分身",
-   "hp": 82585,
+   "hp": 26589,
    "spirit": 3633,
    "material_kinds": [
     2,
@@ -1030,7 +1030,7 @@
   {
    "floor": 73,
    "monster": "天灾之兽",
-   "hp": 91669,
+   "hp": 28135,
    "spirit": 3960,
    "material_kinds": [
     2,
@@ -1044,7 +1044,7 @@
   {
    "floor": 74,
    "monster": "噬星者",
-   "hp": 101753,
+   "hp": 29769,
    "spirit": 4317,
    "material_kinds": [
     2,
@@ -1058,7 +1058,7 @@
   {
    "floor": 75,
    "monster": "深渊大公",
-   "hp": 112945,
+   "hp": 31500,
    "spirit": 4705,
    "material_kinds": [
     2,
@@ -1072,7 +1072,7 @@
   {
    "floor": 76,
    "monster": "远古巨龙",
-   "hp": 125369,
+   "hp": 33994,
    "spirit": 5129,
    "material_kinds": [
     2,
@@ -1086,7 +1086,7 @@
   {
    "floor": 77,
    "monster": "魔神分身",
-   "hp": 139160,
+   "hp": 36686,
    "spirit": 5591,
    "material_kinds": [
     2,
@@ -1100,7 +1100,7 @@
   {
    "floor": 78,
    "monster": "天灾之兽",
-   "hp": 154468,
+   "hp": 39592,
    "spirit": 6094,
    "material_kinds": [
     2,
@@ -1114,7 +1114,7 @@
   {
    "floor": 79,
    "monster": "噬星者",
-   "hp": 171459,
+   "hp": 42727,
    "spirit": 6642,
    "material_kinds": [
     2,
@@ -1128,7 +1128,7 @@
   {
    "floor": 80,
    "monster": "深渊大公",
-   "hp": 190320,
+   "hp": 46111,
    "spirit": 7240,
    "material_kinds": [
     2,
@@ -1142,7 +1142,7 @@
   {
    "floor": 81,
    "monster": "远古巨龙",
-   "hp": 211255,
+   "hp": 49762,
    "spirit": 7892,
    "material_kinds": [
     2,
@@ -1156,7 +1156,7 @@
   {
    "floor": 82,
    "monster": "魔神分身",
-   "hp": 234493,
+   "hp": 53703,
    "spirit": 8602,
    "material_kinds": [
     2,
@@ -1170,7 +1170,7 @@
   {
    "floor": 83,
    "monster": "天灾之兽",
-   "hp": 260288,
+   "hp": 57956,
    "spirit": 9376,
    "material_kinds": [
     2,
@@ -1184,7 +1184,7 @@
   {
    "floor": 84,
    "monster": "噬星者",
-   "hp": 288919,
+   "hp": 62546,
    "spirit": 10220,
    "material_kinds": [
     2,
@@ -1198,7 +1198,7 @@
   {
    "floor": 85,
    "monster": "深渊大公",
-   "hp": 320700,
+   "hp": 67500,
    "spirit": 11140,
    "material_kinds": [
     2,
@@ -1212,7 +1212,7 @@
   {
    "floor": 86,
    "monster": "神话巨兽",
-   "hp": 355978,
+   "hp": 70875,
    "spirit": 12143,
    "material_kinds": [
     2,
@@ -1226,7 +1226,7 @@
   {
    "floor": 87,
    "monster": "堕落神祇",
-   "hp": 395135,
+   "hp": 74418,
    "spirit": 13236,
    "material_kinds": [
     2,
@@ -1240,7 +1240,7 @@
   {
    "floor": 88,
    "monster": "终焉使徒",
-   "hp": 438600,
+   "hp": 78139,
    "spirit": 14427,
    "material_kinds": [
     2,
@@ -1254,7 +1254,7 @@
   {
    "floor": 89,
    "monster": "时空吞噬者",
-   "hp": 486846,
+   "hp": 82046,
    "spirit": 15726,
    "material_kinds": [
     2,
@@ -1268,7 +1268,7 @@
   {
    "floor": 90,
    "monster": "万古魔神",
-   "hp": 540399,
+   "hp": 86149,
    "spirit": 17141,
    "material_kinds": [
     2,
@@ -1282,7 +1282,7 @@
   {
    "floor": 91,
    "monster": "神话巨兽",
-   "hp": 599843,
+   "hp": 90456,
    "spirit": 18684,
    "material_kinds": [
     2,
@@ -1296,7 +1296,7 @@
   {
    "floor": 92,
    "monster": "堕落神祇",
-   "hp": 665826,
+   "hp": 94979,
    "spirit": 20365,
    "material_kinds": [
     2,
@@ -1310,7 +1310,7 @@
   {
    "floor": 93,
    "monster": "终焉使徒",
-   "hp": 739067,
+   "hp": 99728,
    "spirit": 22198,
    "material_kinds": [
     2,
@@ -1324,7 +1324,7 @@
   {
    "floor": 94,
    "monster": "时空吞噬者",
-   "hp": 820364,
+   "hp": 104714,
    "spirit": 24196,
    "material_kinds": [
     2,
@@ -1338,7 +1338,7 @@
   {
    "floor": 95,
    "monster": "万古魔神",
-   "hp": 910604,
+   "hp": 109950,
    "spirit": 26374,
    "material_kinds": [
     2,
@@ -1352,7 +1352,7 @@
   {
    "floor": 96,
    "monster": "神话巨兽",
-   "hp": 1010771,
+   "hp": 115447,
    "spirit": 28747,
    "material_kinds": [
     2,
@@ -1366,7 +1366,7 @@
   {
    "floor": 97,
    "monster": "堕落神祇",
-   "hp": 1121956,
+   "hp": 121220,
    "spirit": 31335,
    "material_kinds": [
     2,
@@ -1380,7 +1380,7 @@
   {
    "floor": 98,
    "monster": "终焉使徒",
-   "hp": 1245371,
+   "hp": 127281,
    "spirit": 34155,
    "material_kinds": [
     2,
@@ -1394,7 +1394,7 @@
   {
    "floor": 99,
    "monster": "时空吞噬者",
-   "hp": 1382362,
+   "hp": 133645,
    "spirit": 37229,
    "material_kinds": [
     2,
@@ -1408,7 +1408,7 @@
   {
    "floor": 100,
    "monster": "迷宫之主 · 永夜龙皇",
-   "hp": 1534422,
+   "hp": 150000,
    "spirit": 40580,
    "material_kinds": [
     4,
@@ -1419,5 +1419,9 @@
     "彼岸"
    ]
   }
- ]
+ ],
+ "battle": {
+  "rounds": 5,
+  "normal_attack_per_level": 5
+ }
 }
