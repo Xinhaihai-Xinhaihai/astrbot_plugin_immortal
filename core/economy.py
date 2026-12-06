@@ -39,10 +39,12 @@ class Economy:
         self.equip = _load("equipment.json")["sets"]
         # 装备名 -> (件定义, 套装定义)
         self.item_by_name: dict[str, tuple[dict, dict]] = {}
-        self.sets_by_class: dict[tuple[str, int], list[dict]] = {}
+        self.set_by_name: dict[str, dict] = {}
+        self.sets_index: dict[tuple[str, int], list[dict]] = {}
         for cls, sets in self.equip.items():
             for s in sets:
-                self.sets_by_class.setdefault((cls, s["level"]), []).append(s)
+                self.set_by_name[s["set_name"]] = s
+                self.sets_index.setdefault((cls, s["level"]), []).append(s)
                 for p in s["parts"]:
                     self.item_by_name[p["name"]] = (p, s)
 
@@ -51,7 +53,7 @@ class Economy:
         return self.prices.get(r, 5)
 
     def set_of(self, char_class: str, level: int) -> list[dict]:
-        return self.sets_by_class.get((char_class, level), [])
+        return self.sets_index.get((char_class, level), [])
 
 
 # ---------------- 装备属性计算 ----------------
@@ -59,7 +61,7 @@ class Economy:
 def equip_stats(economy: Economy, player: dict) -> dict:
     """汇总玩家已装备的属性，含强化加成与套装奖励."""
     worn = player.get("equipped") or {}
-    total = {"armor": 0, "attack": 0, "magic": 0, "mp_reduce": 0.0, "dmg_reduce": 0.0}
+    total = {"armor": 0, "attack": 0, "magic": 0, "mp_reduce": 0.0, "dmg_reduce": 0.0, "elem_all": 0.0}
     set_count: dict[str, int] = {}
     for slot, rec in worn.items():
         item = economy.item_by_name.get(rec["name"])
@@ -79,8 +81,7 @@ def equip_stats(economy: Economy, player: dict) -> dict:
     for set_name, n in set_count.items():
         if n < 2:
             continue
-        setdef = next((s for sets in economy.equip.values() for s in sets
-                       if s["set_name"] == set_name), None)
+        setdef = economy.set_by_name.get(set_name)
         if not setdef:
             continue
         b2 = setdef["bonus_2"]["pct"]
@@ -92,6 +93,7 @@ def equip_stats(economy: Economy, player: dict) -> dict:
                 total[k] = int(total[k] * (1 + b4["pct"]))
             total["mp_reduce"] += b4.get("mp_reduce", 0)
             total["dmg_reduce"] += b4.get("dmg_reduce", 0)
+            total["elem_all"] += b4.get("elem_all", 0)
 
     total["mp_reduce"] = min(0.5, round(total["mp_reduce"], 3))
     total["dmg_reduce"] = min(0.5, round(total["dmg_reduce"], 3))
@@ -197,13 +199,13 @@ def forge_list(plugin, player: dict):
     eco = plugin.eco
     level = player.get("level", 1)
     sets = eco.set_of(player["char_class"], level)
+    fee = eco.craft["fee_by_level"][level]
+    rar = eco.craft["rarity_by_level"][level]
     lines = [f"当前辰：{player.get('coins', 0)}",
-             f"【诺瓦德 · 铁匠铺】可造 {player['char_class']} {level} 级套装"]
+             f"【诺瓦德 · 铁匠铺】{player['char_class']} {level} 级套装（全元素通用）",
+             f"每件 {fee} 辰 + {eco.craft['material_count']} 个{rar}材料"]
     for s in sets:
-        fee = eco.craft["fee_by_level"][level]
-        mins = eco.craft["minutes_by_level"][level]
-        rar = eco.craft["rarity_by_level"][level]
-        lines.append(f"· {s['set_name']}　每件 {fee} 辰 + {eco.craft['material_count']} 个{rar}材料")
+        lines.append(f"· {s['set_name']}：" + " / ".join(p["name"] for p in s["parts"]))
     lines.append(f"造一件需 {eco.craft['minutes_by_level'][level]} 分钟")
     lines.append("发送 制造装备 <装备名> / 强化装备 <部位> / 我的装备")
     return render_text_card("诺瓦德 · 铁匠铺", lines), None
@@ -335,7 +337,7 @@ def my_panel(plugin, player: dict):
         f"元素：{player['element']}　辰：{player.get('coins', 0)}",
         f"灵力：{player.get('spirit', 0)}　魔力：{player.get('mp', 0)}",
         f"总护甲：{stats['armor']}　减伤：{stats['dmg_reduce'] * 100:.0f}%　减蓝耗：{stats['mp_reduce'] * 100:.0f}%",
-        f"攻击：{stats['attack']}　法强：{stats['magic']}",
+        f"攻击：{stats['attack']}　法强：{stats['magic']}　全元素伤害：+{stats['elem_all'] * 100:.0f}%",
         "【装备】",
     ]
     for slot in ("头", "身", "裤", "鞋"):
@@ -363,5 +365,7 @@ def my_panel(plugin, player: dict):
         lines.append("【套装】")
         for sname, n in stats["sets"].items():
             if n >= 2:
-                lines.append(f"· {sname}（{n} 件）{'满 4 件加成' if n >= 4 else '2 件加成'}")
+                sd = eco.set_by_name.get(sname) or {}
+                desc = (sd.get("bonus_4") if n >= 4 else sd.get("bonus_2") or {}).get("desc", "")
+                lines.append(f"· {sname}（{n} 件）{desc}")
     return render_text_card("个人面板", lines), None

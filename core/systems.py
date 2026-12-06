@@ -106,7 +106,7 @@ def battle_damage(book: SkillBook, maze: Maze, player: dict, mp: int,
     atk = stats.get("attack", 0) + stats.get("magic", 0)
     mp_reduce = stats.get("mp_reduce", 0)
     buffs = player.get("buffs") or {}
-    atk_mult = 1 + (buffs.get("temp_atk") or 0)
+    atk_mult = (1 + (buffs.get("temp_atk") or 0)) * (1 + stats.get("elem_all", 0))
 
     ranked = sorted(
         ((name, book.effective_power(name, o), max(1, int(book.by_name[name]["mp_cost"] * (1 - mp_reduce))))
