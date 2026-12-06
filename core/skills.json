@@ -1,0 +1,11363 @@
+{
+ "skills": {
+  "剑士": [
+   {
+    "name": "炎斩",
+    "element": "火",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "炎刺剑",
+    "element": "火",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "炎挑",
+    "element": "火",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "炎撩",
+    "element": "火",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "炎劈",
+    "element": "火",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "炎削",
+    "element": "火",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "炎格",
+    "element": "火",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "炎扫",
+    "element": "火",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "炎点",
+    "element": "火",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "炎旋",
+    "element": "火",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "炎连斩",
+    "element": "火",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "炎破甲",
+    "element": "火",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "炎疾斩",
+    "element": "火",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "炎剑舞",
+    "element": "火",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "炎十字斩",
+    "element": "火",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "炎追影",
+    "element": "火",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "炎逆斩",
+    "element": "火",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "炎碎骨",
+    "element": "火",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "炎断流",
+    "element": "火",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "炎瞬斩",
+    "element": "火",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "炎剑气",
+    "element": "火",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "炎千军",
+    "element": "火",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "炎穿心",
+    "element": "火",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "炎狂澜",
+    "element": "火",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "炎裂地",
+    "element": "火",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "炎千锋",
+    "element": "火",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "炎流云",
+    "element": "火",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "炎破军",
+    "element": "火",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "炎无相",
+    "element": "火",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "炎回天",
+    "element": "火",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "烈焰剑诀",
+    "element": "火",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "烈焰剑心",
+    "element": "火",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "烈焰剑意",
+    "element": "火",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "烈焰斩龙",
+    "element": "火",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "烈焰破虚",
+    "element": "火",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "烈焰剑域",
+    "element": "火",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "烈焰绝命",
+    "element": "火",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "烈焰归一",
+    "element": "火",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "烈焰剑罡",
+    "element": "火",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "烈焰剑魄",
+    "element": "火",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "烈焰魔剑",
+    "element": "火",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "烈焰血斩",
+    "element": "火",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "烈焰剑魔舞",
+    "element": "火",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "烈焰噬心剑",
+    "element": "火",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "烈焰裂渊",
+    "element": "火",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "烈焰修罗斩",
+    "element": "火",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "烈焰邪龙斩",
+    "element": "火",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "烈焰蚀骨",
+    "element": "火",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "烈焰血月斩",
+    "element": "火",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "烈焰狂魔斩",
+    "element": "火",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "烈焰鬼剑",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "烈焰冥斩",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "烈焰断魂",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "烈焰鬼哭",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "烈焰夜叉斩",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "烈焰无影",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "烈焰噬魂",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "烈焰剑雨",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "烈焰煞剑",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "烈焰鬼王斩",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "烈焰破苍穹",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "烈焰天剑",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "烈焰星辰剑",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "烈焰日月斩",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "烈焰剑阵",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "烈焰九天剑",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "烈焰斩神",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "烈焰无极剑",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "烈焰归虚",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "烈焰尊剑",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "烈焰仙剑",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "烈焰御剑",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "烈焰太初剑",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "烈焰天人剑",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "烈焰映月剑",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "烈焰长生剑",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "烈焰缥缈剑",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "烈焰渡星河",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "烈焰剑成道",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "烈焰仙斩",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "烈焰神剑",
+    "element": "火",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "烈焰开天",
+    "element": "火",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "烈焰斩道",
+    "element": "火",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "烈焰创世剑",
+    "element": "火",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "烈焰破万法",
+    "element": "火",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "烈焰临世剑",
+    "element": "火",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "烈焰终焉剑",
+    "element": "火",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "烈焰无上剑",
+    "element": "火",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "烈焰大道剑",
+    "element": "火",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "烈焰剑极",
+    "element": "火",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   },
+   {
+    "name": "澜斩",
+    "element": "水",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "澜刺剑",
+    "element": "水",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "澜挑",
+    "element": "水",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "澜撩",
+    "element": "水",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "澜劈",
+    "element": "水",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "澜削",
+    "element": "水",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "澜格",
+    "element": "水",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "澜扫",
+    "element": "水",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "澜点",
+    "element": "水",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "澜旋",
+    "element": "水",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "澜连斩",
+    "element": "水",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "澜破甲",
+    "element": "水",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "澜疾斩",
+    "element": "水",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "澜剑舞",
+    "element": "水",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "澜十字斩",
+    "element": "水",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "澜追影",
+    "element": "水",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "澜逆斩",
+    "element": "水",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "澜碎骨",
+    "element": "水",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "澜断流",
+    "element": "水",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "澜瞬斩",
+    "element": "水",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "澜剑气",
+    "element": "水",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "澜千军",
+    "element": "水",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "澜穿心",
+    "element": "水",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "澜狂澜",
+    "element": "水",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "澜裂地",
+    "element": "水",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "澜千锋",
+    "element": "水",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "澜流云",
+    "element": "水",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "澜破军",
+    "element": "水",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "澜无相",
+    "element": "水",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "澜回天",
+    "element": "水",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "沧水剑诀",
+    "element": "水",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "沧水剑心",
+    "element": "水",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "沧水剑意",
+    "element": "水",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "沧水斩龙",
+    "element": "水",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "沧水破虚",
+    "element": "水",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "沧水剑域",
+    "element": "水",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "沧水绝命",
+    "element": "水",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "沧水归一",
+    "element": "水",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "沧水剑罡",
+    "element": "水",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "沧水剑魄",
+    "element": "水",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "沧水魔剑",
+    "element": "水",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "沧水血斩",
+    "element": "水",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "沧水剑魔舞",
+    "element": "水",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "沧水噬心剑",
+    "element": "水",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "沧水裂渊",
+    "element": "水",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "沧水修罗斩",
+    "element": "水",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "沧水邪龙斩",
+    "element": "水",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "沧水蚀骨",
+    "element": "水",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "沧水血月斩",
+    "element": "水",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "沧水狂魔斩",
+    "element": "水",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "沧水鬼剑",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "沧水冥斩",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "沧水断魂",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "沧水鬼哭",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "沧水夜叉斩",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "沧水无影",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "沧水噬魂",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "沧水剑雨",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "沧水煞剑",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "沧水鬼王斩",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "沧水破苍穹",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "沧水天剑",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "沧水星辰剑",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "沧水日月斩",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "沧水剑阵",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "沧水九天剑",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "沧水斩神",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "沧水无极剑",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "沧水归虚",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "沧水尊剑",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "沧水仙剑",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "沧水御剑",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "沧水太初剑",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "沧水天人剑",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "沧水映月剑",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "沧水长生剑",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "沧水缥缈剑",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "沧水渡星河",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "沧水剑成道",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "沧水仙斩",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "沧水神剑",
+    "element": "水",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "沧水开天",
+    "element": "水",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "沧水斩道",
+    "element": "水",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "沧水创世剑",
+    "element": "水",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "沧水破万法",
+    "element": "水",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "沧水临世剑",
+    "element": "水",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "沧水终焉剑",
+    "element": "水",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "沧水无上剑",
+    "element": "水",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "沧水大道剑",
+    "element": "水",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "沧水剑极",
+    "element": "水",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   },
+   {
+    "name": "藤斩",
+    "element": "木",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "藤刺剑",
+    "element": "木",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "藤挑",
+    "element": "木",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "藤撩",
+    "element": "木",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "藤劈",
+    "element": "木",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "藤削",
+    "element": "木",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "藤格",
+    "element": "木",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "藤扫",
+    "element": "木",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "藤点",
+    "element": "木",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "藤旋",
+    "element": "木",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "藤连斩",
+    "element": "木",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "藤破甲",
+    "element": "木",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "藤疾斩",
+    "element": "木",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "藤剑舞",
+    "element": "木",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "藤十字斩",
+    "element": "木",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "藤追影",
+    "element": "木",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "藤逆斩",
+    "element": "木",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "藤碎骨",
+    "element": "木",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "藤断流",
+    "element": "木",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "藤瞬斩",
+    "element": "木",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "藤剑气",
+    "element": "木",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "藤千军",
+    "element": "木",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "藤穿心",
+    "element": "木",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "藤狂澜",
+    "element": "木",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "藤裂地",
+    "element": "木",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "藤千锋",
+    "element": "木",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "藤流云",
+    "element": "木",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "藤破军",
+    "element": "木",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "藤无相",
+    "element": "木",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "藤回天",
+    "element": "木",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "青木剑诀",
+    "element": "木",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "青木剑心",
+    "element": "木",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "青木剑意",
+    "element": "木",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "青木斩龙",
+    "element": "木",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "青木破虚",
+    "element": "木",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "青木剑域",
+    "element": "木",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "青木绝命",
+    "element": "木",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "青木归一",
+    "element": "木",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "青木剑罡",
+    "element": "木",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "青木剑魄",
+    "element": "木",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "青木魔剑",
+    "element": "木",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "青木血斩",
+    "element": "木",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "青木剑魔舞",
+    "element": "木",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "青木噬心剑",
+    "element": "木",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "青木裂渊",
+    "element": "木",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "青木修罗斩",
+    "element": "木",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "青木邪龙斩",
+    "element": "木",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "青木蚀骨",
+    "element": "木",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "青木血月斩",
+    "element": "木",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "青木狂魔斩",
+    "element": "木",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "青木鬼剑",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "青木冥斩",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "青木断魂",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "青木鬼哭",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "青木夜叉斩",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "青木无影",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "青木噬魂",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "青木剑雨",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "青木煞剑",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "青木鬼王斩",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "青木破苍穹",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "青木天剑",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "青木星辰剑",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "青木日月斩",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "青木剑阵",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "青木九天剑",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "青木斩神",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "青木无极剑",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "青木归虚",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "青木尊剑",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "青木仙剑",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "青木御剑",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "青木太初剑",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "青木天人剑",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "青木映月剑",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "青木长生剑",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "青木缥缈剑",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "青木渡星河",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "青木剑成道",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "青木仙斩",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "青木神剑",
+    "element": "木",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "青木开天",
+    "element": "木",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "青木斩道",
+    "element": "木",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "青木创世剑",
+    "element": "木",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "青木破万法",
+    "element": "木",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "青木临世剑",
+    "element": "木",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "青木终焉剑",
+    "element": "木",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "青木无上剑",
+    "element": "木",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "青木大道剑",
+    "element": "木",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "青木剑极",
+    "element": "木",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   },
+   {
+    "name": "岩斩",
+    "element": "土",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "岩刺剑",
+    "element": "土",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "岩挑",
+    "element": "土",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "岩撩",
+    "element": "土",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "岩劈",
+    "element": "土",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "岩削",
+    "element": "土",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "岩格",
+    "element": "土",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "岩扫",
+    "element": "土",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "岩点",
+    "element": "土",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "岩旋",
+    "element": "土",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "岩连斩",
+    "element": "土",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "岩破甲",
+    "element": "土",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "岩疾斩",
+    "element": "土",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "岩剑舞",
+    "element": "土",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "岩十字斩",
+    "element": "土",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "岩追影",
+    "element": "土",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "岩逆斩",
+    "element": "土",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "岩碎骨",
+    "element": "土",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "岩断流",
+    "element": "土",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "岩瞬斩",
+    "element": "土",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "岩剑气",
+    "element": "土",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "岩千军",
+    "element": "土",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "岩穿心",
+    "element": "土",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "岩狂澜",
+    "element": "土",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "岩裂地",
+    "element": "土",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "岩千锋",
+    "element": "土",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "岩流云",
+    "element": "土",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "岩破军",
+    "element": "土",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "岩无相",
+    "element": "土",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "岩回天",
+    "element": "土",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "厚土剑诀",
+    "element": "土",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "厚土剑心",
+    "element": "土",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "厚土剑意",
+    "element": "土",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "厚土斩龙",
+    "element": "土",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "厚土破虚",
+    "element": "土",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "厚土剑域",
+    "element": "土",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "厚土绝命",
+    "element": "土",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "厚土归一",
+    "element": "土",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "厚土剑罡",
+    "element": "土",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "厚土剑魄",
+    "element": "土",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "厚土魔剑",
+    "element": "土",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "厚土血斩",
+    "element": "土",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "厚土剑魔舞",
+    "element": "土",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "厚土噬心剑",
+    "element": "土",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "厚土裂渊",
+    "element": "土",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "厚土修罗斩",
+    "element": "土",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "厚土邪龙斩",
+    "element": "土",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "厚土蚀骨",
+    "element": "土",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "厚土血月斩",
+    "element": "土",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "厚土狂魔斩",
+    "element": "土",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "厚土鬼剑",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "厚土冥斩",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "厚土断魂",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "厚土鬼哭",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "厚土夜叉斩",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "厚土无影",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "厚土噬魂",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "厚土剑雨",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "厚土煞剑",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "厚土鬼王斩",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "厚土破苍穹",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "厚土天剑",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "厚土星辰剑",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "厚土日月斩",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "厚土剑阵",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "厚土九天剑",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "厚土斩神",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "厚土无极剑",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "厚土归虚",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "厚土尊剑",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "厚土仙剑",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "厚土御剑",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "厚土太初剑",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "厚土天人剑",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "厚土映月剑",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "厚土长生剑",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "厚土缥缈剑",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "厚土渡星河",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "厚土剑成道",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "厚土仙斩",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "厚土神剑",
+    "element": "土",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "厚土开天",
+    "element": "土",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "厚土斩道",
+    "element": "土",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "厚土创世剑",
+    "element": "土",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "厚土破万法",
+    "element": "土",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "厚土临世剑",
+    "element": "土",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "厚土终焉剑",
+    "element": "土",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "厚土无上剑",
+    "element": "土",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "厚土大道剑",
+    "element": "土",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "厚土剑极",
+    "element": "土",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   },
+   {
+    "name": "岚斩",
+    "element": "风",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "岚刺剑",
+    "element": "风",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "岚挑",
+    "element": "风",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "岚撩",
+    "element": "风",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "岚劈",
+    "element": "风",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "岚削",
+    "element": "风",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "岚格",
+    "element": "风",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "岚扫",
+    "element": "风",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "岚点",
+    "element": "风",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "岚旋",
+    "element": "风",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "岚连斩",
+    "element": "风",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "岚破甲",
+    "element": "风",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "岚疾斩",
+    "element": "风",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "岚剑舞",
+    "element": "风",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "岚十字斩",
+    "element": "风",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "岚追影",
+    "element": "风",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "岚逆斩",
+    "element": "风",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "岚碎骨",
+    "element": "风",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "岚断流",
+    "element": "风",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "岚瞬斩",
+    "element": "风",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "岚剑气",
+    "element": "风",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "岚千军",
+    "element": "风",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "岚穿心",
+    "element": "风",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "岚狂澜",
+    "element": "风",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "岚裂地",
+    "element": "风",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "岚千锋",
+    "element": "风",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "岚流云",
+    "element": "风",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "岚破军",
+    "element": "风",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "岚无相",
+    "element": "风",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "岚回天",
+    "element": "风",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "疾风剑诀",
+    "element": "风",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "疾风剑心",
+    "element": "风",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "疾风剑意",
+    "element": "风",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "疾风斩龙",
+    "element": "风",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "疾风破虚",
+    "element": "风",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "疾风剑域",
+    "element": "风",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "疾风绝命",
+    "element": "风",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "疾风归一",
+    "element": "风",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "疾风剑罡",
+    "element": "风",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "疾风剑魄",
+    "element": "风",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "疾风魔剑",
+    "element": "风",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "疾风血斩",
+    "element": "风",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "疾风剑魔舞",
+    "element": "风",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "疾风噬心剑",
+    "element": "风",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "疾风裂渊",
+    "element": "风",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "疾风修罗斩",
+    "element": "风",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "疾风邪龙斩",
+    "element": "风",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "疾风蚀骨",
+    "element": "风",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "疾风血月斩",
+    "element": "风",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "疾风狂魔斩",
+    "element": "风",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "疾风鬼剑",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "疾风冥斩",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "疾风断魂",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "疾风鬼哭",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "疾风夜叉斩",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "疾风无影",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "疾风噬魂",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "疾风剑雨",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "疾风煞剑",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "疾风鬼王斩",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "疾风破苍穹",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "疾风天剑",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "疾风星辰剑",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "疾风日月斩",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "疾风剑阵",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "疾风九天剑",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "疾风斩神",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "疾风无极剑",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "疾风归虚",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "疾风尊剑",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "疾风仙剑",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "疾风御剑",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "疾风太初剑",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "疾风天人剑",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "疾风映月剑",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "疾风长生剑",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "疾风缥缈剑",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "疾风渡星河",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "疾风剑成道",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "疾风仙斩",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "疾风神剑",
+    "element": "风",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "疾风开天",
+    "element": "风",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "疾风斩道",
+    "element": "风",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "疾风创世剑",
+    "element": "风",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "疾风破万法",
+    "element": "风",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "疾风临世剑",
+    "element": "风",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "疾风终焉剑",
+    "element": "风",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "疾风无上剑",
+    "element": "风",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "疾风大道剑",
+    "element": "风",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "疾风剑极",
+    "element": "风",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   },
+   {
+    "name": "曜斩",
+    "element": "光",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "曜刺剑",
+    "element": "光",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "曜挑",
+    "element": "光",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "曜撩",
+    "element": "光",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "曜劈",
+    "element": "光",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "曜削",
+    "element": "光",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "曜格",
+    "element": "光",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "曜扫",
+    "element": "光",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "曜点",
+    "element": "光",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "曜旋",
+    "element": "光",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "曜连斩",
+    "element": "光",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "曜破甲",
+    "element": "光",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "曜疾斩",
+    "element": "光",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "曜剑舞",
+    "element": "光",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "曜十字斩",
+    "element": "光",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "曜追影",
+    "element": "光",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "曜逆斩",
+    "element": "光",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "曜碎骨",
+    "element": "光",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "曜断流",
+    "element": "光",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "曜瞬斩",
+    "element": "光",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "曜剑气",
+    "element": "光",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "曜千军",
+    "element": "光",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "曜穿心",
+    "element": "光",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "曜狂澜",
+    "element": "光",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "曜裂地",
+    "element": "光",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "曜千锋",
+    "element": "光",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "曜流云",
+    "element": "光",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "曜破军",
+    "element": "光",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "曜无相",
+    "element": "光",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "曜回天",
+    "element": "光",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "圣光剑诀",
+    "element": "光",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "圣光剑心",
+    "element": "光",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "圣光剑意",
+    "element": "光",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "圣光斩龙",
+    "element": "光",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "圣光破虚",
+    "element": "光",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "圣光剑域",
+    "element": "光",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "圣光绝命",
+    "element": "光",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "圣光归一",
+    "element": "光",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "圣光剑罡",
+    "element": "光",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "圣光剑魄",
+    "element": "光",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "圣光魔剑",
+    "element": "光",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "圣光血斩",
+    "element": "光",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "圣光剑魔舞",
+    "element": "光",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "圣光噬心剑",
+    "element": "光",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "圣光裂渊",
+    "element": "光",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "圣光修罗斩",
+    "element": "光",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "圣光邪龙斩",
+    "element": "光",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "圣光蚀骨",
+    "element": "光",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "圣光血月斩",
+    "element": "光",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "圣光狂魔斩",
+    "element": "光",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "圣光鬼剑",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "圣光冥斩",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "圣光断魂",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "圣光鬼哭",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "圣光夜叉斩",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "圣光无影",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "圣光噬魂",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "圣光剑雨",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "圣光煞剑",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "圣光鬼王斩",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "圣光破苍穹",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "圣光天剑",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "圣光星辰剑",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "圣光日月斩",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "圣光剑阵",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "圣光九天剑",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "圣光斩神",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "圣光无极剑",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "圣光归虚",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "圣光尊剑",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "圣光仙剑",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "圣光御剑",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "圣光太初剑",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "圣光天人剑",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "圣光映月剑",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "圣光长生剑",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "圣光缥缈剑",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "圣光渡星河",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "圣光剑成道",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "圣光仙斩",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "圣光神剑",
+    "element": "光",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "圣光开天",
+    "element": "光",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "圣光斩道",
+    "element": "光",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "圣光创世剑",
+    "element": "光",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "圣光破万法",
+    "element": "光",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "圣光临世剑",
+    "element": "光",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "圣光终焉剑",
+    "element": "光",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "圣光无上剑",
+    "element": "光",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "圣光大道剑",
+    "element": "光",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "圣光剑极",
+    "element": "光",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   },
+   {
+    "name": "冥斩",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "冥刺剑",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "冥挑",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "冥撩",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "冥劈",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "冥削",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "冥格",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "冥扫",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "冥点",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "冥旋",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "冥连斩",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "冥破甲",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "冥疾斩",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "冥剑舞",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "冥十字斩",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "冥追影",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "冥逆斩",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "冥碎骨",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "冥断流",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "冥瞬斩",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "冥剑气",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "冥千军",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "冥穿心",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "冥狂澜",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "冥裂地",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "冥千锋",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "冥流云",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "冥破军",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "冥无相",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "冥回天",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "幽影剑诀",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "幽影剑心",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "幽影剑意",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "幽影斩龙",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "幽影破虚",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "幽影剑域",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "幽影绝命",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "幽影归一",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "幽影剑罡",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "幽影剑魄",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "幽影魔剑",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "幽影血斩",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "幽影剑魔舞",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "幽影噬心剑",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "幽影裂渊",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "幽影修罗斩",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "幽影邪龙斩",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "幽影蚀骨",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "幽影血月斩",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "幽影狂魔斩",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "幽影鬼剑",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "幽影冥斩",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "幽影断魂",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "幽影鬼哭",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "幽影夜叉斩",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "幽影无影",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "幽影噬魂",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "幽影剑雨",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "幽影煞剑",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "幽影鬼王斩",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "幽影破苍穹",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "幽影天剑",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "幽影星辰剑",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "幽影日月斩",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "幽影剑阵",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "幽影九天剑",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "幽影斩神",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "幽影无极剑",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "幽影归虚",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "幽影尊剑",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "幽影仙剑",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "幽影御剑",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "幽影太初剑",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "幽影天人剑",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "幽影映月剑",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "幽影长生剑",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "幽影缥缈剑",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "幽影渡星河",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "幽影剑成道",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "幽影仙斩",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "幽影神剑",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "幽影开天",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "幽影斩道",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "幽影创世剑",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "幽影破万法",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "幽影临世剑",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "幽影终焉剑",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "幽影无上剑",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "幽影大道剑",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "幽影剑极",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   },
+   {
+    "name": "霜斩",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "霜刺剑",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "霜挑",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "霜撩",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "霜劈",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "霜削",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "霜格",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "霜扫",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "霜点",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "霜旋",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "霜连斩",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "霜破甲",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "霜疾斩",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "霜剑舞",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "霜十字斩",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "霜追影",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "霜逆斩",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "霜碎骨",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "霜断流",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "霜瞬斩",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "霜剑气",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "霜千军",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "霜穿心",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "霜狂澜",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "霜裂地",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "霜千锋",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "霜流云",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "霜破军",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "霜无相",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "霜回天",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "寒冰剑诀",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "寒冰剑心",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "寒冰剑意",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "寒冰斩龙",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "寒冰破虚",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "寒冰剑域",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "寒冰绝命",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "寒冰归一",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "寒冰剑罡",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "寒冰剑魄",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "寒冰魔剑",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "寒冰血斩",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "寒冰剑魔舞",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "寒冰噬心剑",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "寒冰裂渊",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "寒冰修罗斩",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "寒冰邪龙斩",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "寒冰蚀骨",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "寒冰血月斩",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "寒冰狂魔斩",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "寒冰鬼剑",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "寒冰冥斩",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "寒冰断魂",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "寒冰鬼哭",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "寒冰夜叉斩",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "寒冰无影",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "寒冰噬魂",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "寒冰剑雨",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "寒冰煞剑",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "寒冰鬼王斩",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "寒冰破苍穹",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "寒冰天剑",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "寒冰星辰剑",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "寒冰日月斩",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "寒冰剑阵",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "寒冰九天剑",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "寒冰斩神",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "寒冰无极剑",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "寒冰归虚",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "寒冰尊剑",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "寒冰仙剑",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "寒冰御剑",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "寒冰太初剑",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "寒冰天人剑",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "寒冰映月剑",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "寒冰长生剑",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "寒冰缥缈剑",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "寒冰渡星河",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "寒冰剑成道",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "寒冰仙斩",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "寒冰神剑",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "寒冰开天",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "寒冰斩道",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "寒冰创世剑",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "寒冰破万法",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "寒冰临世剑",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "寒冰终焉剑",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "寒冰无上剑",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "寒冰大道剑",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "寒冰剑极",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   },
+   {
+    "name": "霆斩",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "霆刺剑",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "霆挑",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "霆撩",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 8
+   },
+   {
+    "name": "霆劈",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "霆削",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "霆格",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 9
+   },
+   {
+    "name": "霆扫",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "霆点",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "霆旋",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 10
+   },
+   {
+    "name": "霆连斩",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "霆破甲",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 16
+   },
+   {
+    "name": "霆疾斩",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 17
+   },
+   {
+    "name": "霆剑舞",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 17
+   },
+   {
+    "name": "霆十字斩",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 18
+   },
+   {
+    "name": "霆追影",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 19
+   },
+   {
+    "name": "霆逆斩",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 19
+   },
+   {
+    "name": "霆碎骨",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 20
+   },
+   {
+    "name": "霆断流",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 21
+   },
+   {
+    "name": "霆瞬斩",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 21
+   },
+   {
+    "name": "霆剑气",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 28
+   },
+   {
+    "name": "霆千军",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 29
+   },
+   {
+    "name": "霆穿心",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 30
+   },
+   {
+    "name": "霆狂澜",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 31
+   },
+   {
+    "name": "霆裂地",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 32
+   },
+   {
+    "name": "霆千锋",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 33
+   },
+   {
+    "name": "霆流云",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 34
+   },
+   {
+    "name": "霆破军",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 35
+   },
+   {
+    "name": "霆无相",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 36
+   },
+   {
+    "name": "霆回天",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 38
+   },
+   {
+    "name": "惊雷剑诀",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 44
+   },
+   {
+    "name": "惊雷剑心",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 45
+   },
+   {
+    "name": "惊雷剑意",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 47
+   },
+   {
+    "name": "惊雷斩龙",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 49
+   },
+   {
+    "name": "惊雷破虚",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 51
+   },
+   {
+    "name": "惊雷剑域",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 52
+   },
+   {
+    "name": "惊雷绝命",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 54
+   },
+   {
+    "name": "惊雷归一",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 56
+   },
+   {
+    "name": "惊雷剑罡",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 58
+   },
+   {
+    "name": "惊雷剑魄",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 59
+   },
+   {
+    "name": "惊雷魔剑",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 64
+   },
+   {
+    "name": "惊雷血斩",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 66
+   },
+   {
+    "name": "惊雷剑魔舞",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 69
+   },
+   {
+    "name": "惊雷噬心剑",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 71
+   },
+   {
+    "name": "惊雷裂渊",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 74
+   },
+   {
+    "name": "惊雷修罗斩",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 76
+   },
+   {
+    "name": "惊雷邪龙斩",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 79
+   },
+   {
+    "name": "惊雷蚀骨",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 81
+   },
+   {
+    "name": "惊雷血月斩",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 84
+   },
+   {
+    "name": "惊雷狂魔斩",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 87
+   },
+   {
+    "name": "惊雷鬼剑",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 88
+   },
+   {
+    "name": "惊雷冥斩",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 91
+   },
+   {
+    "name": "惊雷断魂",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 95
+   },
+   {
+    "name": "惊雷鬼哭",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 98
+   },
+   {
+    "name": "惊雷夜叉斩",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 102
+   },
+   {
+    "name": "惊雷无影",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 105
+   },
+   {
+    "name": "惊雷噬魂",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 109
+   },
+   {
+    "name": "惊雷剑雨",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 112
+   },
+   {
+    "name": "惊雷煞剑",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 116
+   },
+   {
+    "name": "惊雷鬼王斩",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 119
+   },
+   {
+    "name": "惊雷破苍穹",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 120
+   },
+   {
+    "name": "惊雷天剑",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 124
+   },
+   {
+    "name": "惊雷星辰剑",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 129
+   },
+   {
+    "name": "惊雷日月斩",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 134
+   },
+   {
+    "name": "惊雷剑阵",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 139
+   },
+   {
+    "name": "惊雷九天剑",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 144
+   },
+   {
+    "name": "惊雷斩神",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 148
+   },
+   {
+    "name": "惊雷无极剑",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 153
+   },
+   {
+    "name": "惊雷归虚",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 158
+   },
+   {
+    "name": "惊雷尊剑",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 163
+   },
+   {
+    "name": "惊雷仙剑",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 160
+   },
+   {
+    "name": "惊雷御剑",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 166
+   },
+   {
+    "name": "惊雷太初剑",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 172
+   },
+   {
+    "name": "惊雷天人剑",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 179
+   },
+   {
+    "name": "惊雷映月剑",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 185
+   },
+   {
+    "name": "惊雷长生剑",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 192
+   },
+   {
+    "name": "惊雷缥缈剑",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 198
+   },
+   {
+    "name": "惊雷渡星河",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 204
+   },
+   {
+    "name": "惊雷剑成道",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 211
+   },
+   {
+    "name": "惊雷仙斩",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 217
+   },
+   {
+    "name": "惊雷神剑",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 208
+   },
+   {
+    "name": "惊雷开天",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 216
+   },
+   {
+    "name": "惊雷斩道",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 224
+   },
+   {
+    "name": "惊雷创世剑",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 232
+   },
+   {
+    "name": "惊雷破万法",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 241
+   },
+   {
+    "name": "惊雷临世剑",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 249
+   },
+   {
+    "name": "惊雷终焉剑",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 257
+   },
+   {
+    "name": "惊雷无上剑",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 266
+   },
+   {
+    "name": "惊雷大道剑",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 274
+   },
+   {
+    "name": "惊雷剑极",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 282
+   }
+  ],
+  "魔法师": [
+   {
+    "name": "炎弹",
+    "element": "火",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "炎箭",
+    "element": "火",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "炎球",
+    "element": "火",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "炎刺法",
+    "element": "火",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "炎环",
+    "element": "火",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "炎击",
+    "element": "火",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "炎盾",
+    "element": "火",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "炎链",
+    "element": "火",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "炎触",
+    "element": "火",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "炎息",
+    "element": "火",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "炎新星",
+    "element": "火",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "炎冲击",
+    "element": "火",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "炎束缚",
+    "element": "火",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "炎漩涡",
+    "element": "火",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "炎侵蚀",
+    "element": "火",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "炎爆裂",
+    "element": "火",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "炎光辉",
+    "element": "火",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "炎震荡",
+    "element": "火",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "炎风暴",
+    "element": "火",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "炎护盾",
+    "element": "火",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "炎爆",
+    "element": "火",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "炎封印",
+    "element": "火",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "炎吞噬",
+    "element": "火",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "炎怒涛",
+    "element": "火",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "炎净化",
+    "element": "火",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "炎射线",
+    "element": "火",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "炎牢笼",
+    "element": "火",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "炎洪流",
+    "element": "火",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "炎阵",
+    "element": "火",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "炎咆哮",
+    "element": "火",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "烈焰风暴",
+    "element": "火",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "烈焰领域",
+    "element": "火",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "烈焰审判",
+    "element": "火",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "烈焰之门",
+    "element": "火",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "烈焰之怒",
+    "element": "火",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "烈焰天降",
+    "element": "火",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "烈焰结界",
+    "element": "火",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "烈焰洪荒",
+    "element": "火",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "烈焰法阵",
+    "element": "火",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "烈焰陨灭",
+    "element": "火",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "烈焰地狱",
+    "element": "火",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "烈焰哀伤",
+    "element": "火",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "烈焰虚空",
+    "element": "火",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "烈焰灭世",
+    "element": "火",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "烈焰堕落",
+    "element": "火",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "烈焰噬心法",
+    "element": "火",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "烈焰魔能",
+    "element": "火",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "烈焰血祭",
+    "element": "火",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "烈焰深渊",
+    "element": "火",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "烈焰狂潮",
+    "element": "火",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "烈焰幽冥咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "烈焰鬼咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "烈焰阴咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "烈焰冥咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "烈焰魂咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "烈焰煞咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "烈焰怨咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "烈焰鬼域",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "烈焰尸咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "烈焰魇咒",
+    "element": "火",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "烈焰降世",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "烈焰千里",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "烈焰苍穹",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "烈焰陨落",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "烈焰倒灌",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "烈焰九天",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "烈焰普照",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "烈焰降临",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "烈焰生长",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "烈焰法则",
+    "element": "火",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "烈焰仙术",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "烈焰仙咒",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "烈焰仙域",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "烈焰仙阵",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "烈焰仙诀",
+    "element": "火",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "烈焰仙典",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "烈焰仙辉",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "烈焰仙潮",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "烈焰仙劫",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "烈焰仙印",
+    "element": "火",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "烈焰创世",
+    "element": "火",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "烈焰永恒",
+    "element": "火",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "烈焰时空",
+    "element": "火",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "烈焰本源",
+    "element": "火",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "烈焰真理",
+    "element": "火",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "烈焰天罚",
+    "element": "火",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "烈焰神临",
+    "element": "火",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "烈焰虚无",
+    "element": "火",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "烈焰世界",
+    "element": "火",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "烈焰魔典",
+    "element": "火",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   },
+   {
+    "name": "澜弹",
+    "element": "水",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "澜箭",
+    "element": "水",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "澜球",
+    "element": "水",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "澜刺法",
+    "element": "水",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "澜环",
+    "element": "水",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "澜击",
+    "element": "水",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "澜盾",
+    "element": "水",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "澜链",
+    "element": "水",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "澜触",
+    "element": "水",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "澜息",
+    "element": "水",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "澜新星",
+    "element": "水",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "澜冲击",
+    "element": "水",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "澜束缚",
+    "element": "水",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "澜漩涡",
+    "element": "水",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "澜侵蚀",
+    "element": "水",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "澜爆裂",
+    "element": "水",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "澜光辉",
+    "element": "水",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "澜震荡",
+    "element": "水",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "澜风暴",
+    "element": "水",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "澜护盾",
+    "element": "水",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "澜爆",
+    "element": "水",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "澜封印",
+    "element": "水",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "澜吞噬",
+    "element": "水",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "澜怒涛",
+    "element": "水",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "澜净化",
+    "element": "水",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "澜射线",
+    "element": "水",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "澜牢笼",
+    "element": "水",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "澜洪流",
+    "element": "水",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "澜阵",
+    "element": "水",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "澜咆哮",
+    "element": "水",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "沧水风暴",
+    "element": "水",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "沧水领域",
+    "element": "水",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "沧水审判",
+    "element": "水",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "沧水之门",
+    "element": "水",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "沧水之怒",
+    "element": "水",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "沧水天降",
+    "element": "水",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "沧水结界",
+    "element": "水",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "沧水洪荒",
+    "element": "水",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "沧水法阵",
+    "element": "水",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "沧水陨灭",
+    "element": "水",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "沧水地狱",
+    "element": "水",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "沧水哀伤",
+    "element": "水",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "沧水虚空",
+    "element": "水",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "沧水灭世",
+    "element": "水",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "沧水堕落",
+    "element": "水",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "沧水噬心法",
+    "element": "水",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "沧水魔能",
+    "element": "水",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "沧水血祭",
+    "element": "水",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "沧水深渊",
+    "element": "水",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "沧水狂潮",
+    "element": "水",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "沧水幽冥咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "沧水鬼咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "沧水阴咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "沧水冥咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "沧水魂咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "沧水煞咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "沧水怨咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "沧水鬼域",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "沧水尸咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "沧水魇咒",
+    "element": "水",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "沧水降世",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "沧水千里",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "沧水苍穹",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "沧水陨落",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "沧水倒灌",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "沧水九天",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "沧水普照",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "沧水降临",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "沧水生长",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "沧水法则",
+    "element": "水",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "沧水仙术",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "沧水仙咒",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "沧水仙域",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "沧水仙阵",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "沧水仙诀",
+    "element": "水",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "沧水仙典",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "沧水仙辉",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "沧水仙潮",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "沧水仙劫",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "沧水仙印",
+    "element": "水",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "沧水创世",
+    "element": "水",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "沧水永恒",
+    "element": "水",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "沧水时空",
+    "element": "水",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "沧水本源",
+    "element": "水",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "沧水真理",
+    "element": "水",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "沧水天罚",
+    "element": "水",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "沧水神临",
+    "element": "水",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "沧水虚无",
+    "element": "水",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "沧水世界",
+    "element": "水",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "沧水魔典",
+    "element": "水",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   },
+   {
+    "name": "藤弹",
+    "element": "木",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "藤箭",
+    "element": "木",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "藤球",
+    "element": "木",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "藤刺法",
+    "element": "木",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "藤环",
+    "element": "木",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "藤击",
+    "element": "木",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "藤盾",
+    "element": "木",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "藤链",
+    "element": "木",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "藤触",
+    "element": "木",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "藤息",
+    "element": "木",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "藤新星",
+    "element": "木",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "藤冲击",
+    "element": "木",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "藤束缚",
+    "element": "木",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "藤漩涡",
+    "element": "木",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "藤侵蚀",
+    "element": "木",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "藤爆裂",
+    "element": "木",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "藤光辉",
+    "element": "木",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "藤震荡",
+    "element": "木",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "藤风暴",
+    "element": "木",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "藤护盾",
+    "element": "木",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "藤爆",
+    "element": "木",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "藤封印",
+    "element": "木",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "藤吞噬",
+    "element": "木",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "藤怒涛",
+    "element": "木",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "藤净化",
+    "element": "木",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "藤射线",
+    "element": "木",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "藤牢笼",
+    "element": "木",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "藤洪流",
+    "element": "木",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "藤阵",
+    "element": "木",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "藤咆哮",
+    "element": "木",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "青木风暴",
+    "element": "木",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "青木领域",
+    "element": "木",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "青木审判",
+    "element": "木",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "青木之门",
+    "element": "木",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "青木之怒",
+    "element": "木",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "青木天降",
+    "element": "木",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "青木结界",
+    "element": "木",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "青木洪荒",
+    "element": "木",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "青木法阵",
+    "element": "木",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "青木陨灭",
+    "element": "木",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "青木地狱",
+    "element": "木",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "青木哀伤",
+    "element": "木",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "青木虚空",
+    "element": "木",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "青木灭世",
+    "element": "木",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "青木堕落",
+    "element": "木",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "青木噬心法",
+    "element": "木",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "青木魔能",
+    "element": "木",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "青木血祭",
+    "element": "木",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "青木深渊",
+    "element": "木",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "青木狂潮",
+    "element": "木",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "青木幽冥咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "青木鬼咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "青木阴咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "青木冥咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "青木魂咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "青木煞咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "青木怨咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "青木鬼域",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "青木尸咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "青木魇咒",
+    "element": "木",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "青木降世",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "青木千里",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "青木苍穹",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "青木陨落",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "青木倒灌",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "青木九天",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "青木普照",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "青木降临",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "青木生长",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "青木法则",
+    "element": "木",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "青木仙术",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "青木仙咒",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "青木仙域",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "青木仙阵",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "青木仙诀",
+    "element": "木",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "青木仙典",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "青木仙辉",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "青木仙潮",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "青木仙劫",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "青木仙印",
+    "element": "木",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "青木创世",
+    "element": "木",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "青木永恒",
+    "element": "木",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "青木时空",
+    "element": "木",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "青木本源",
+    "element": "木",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "青木真理",
+    "element": "木",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "青木天罚",
+    "element": "木",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "青木神临",
+    "element": "木",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "青木虚无",
+    "element": "木",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "青木世界",
+    "element": "木",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "青木魔典",
+    "element": "木",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   },
+   {
+    "name": "岩弹",
+    "element": "土",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "岩箭",
+    "element": "土",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "岩球",
+    "element": "土",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "岩刺法",
+    "element": "土",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "岩环",
+    "element": "土",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "岩击",
+    "element": "土",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "岩盾",
+    "element": "土",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "岩链",
+    "element": "土",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "岩触",
+    "element": "土",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "岩息",
+    "element": "土",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "岩新星",
+    "element": "土",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "岩冲击",
+    "element": "土",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "岩束缚",
+    "element": "土",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "岩漩涡",
+    "element": "土",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "岩侵蚀",
+    "element": "土",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "岩爆裂",
+    "element": "土",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "岩光辉",
+    "element": "土",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "岩震荡",
+    "element": "土",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "岩风暴",
+    "element": "土",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "岩护盾",
+    "element": "土",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "岩爆",
+    "element": "土",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "岩封印",
+    "element": "土",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "岩吞噬",
+    "element": "土",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "岩怒涛",
+    "element": "土",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "岩净化",
+    "element": "土",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "岩射线",
+    "element": "土",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "岩牢笼",
+    "element": "土",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "岩洪流",
+    "element": "土",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "岩阵",
+    "element": "土",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "岩咆哮",
+    "element": "土",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "厚土风暴",
+    "element": "土",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "厚土领域",
+    "element": "土",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "厚土审判",
+    "element": "土",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "厚土之门",
+    "element": "土",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "厚土之怒",
+    "element": "土",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "厚土天降",
+    "element": "土",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "厚土结界",
+    "element": "土",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "厚土洪荒",
+    "element": "土",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "厚土法阵",
+    "element": "土",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "厚土陨灭",
+    "element": "土",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "厚土地狱",
+    "element": "土",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "厚土哀伤",
+    "element": "土",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "厚土虚空",
+    "element": "土",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "厚土灭世",
+    "element": "土",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "厚土堕落",
+    "element": "土",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "厚土噬心法",
+    "element": "土",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "厚土魔能",
+    "element": "土",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "厚土血祭",
+    "element": "土",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "厚土深渊",
+    "element": "土",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "厚土狂潮",
+    "element": "土",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "厚土幽冥咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "厚土鬼咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "厚土阴咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "厚土冥咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "厚土魂咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "厚土煞咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "厚土怨咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "厚土鬼域",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "厚土尸咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "厚土魇咒",
+    "element": "土",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "厚土降世",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "厚土千里",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "厚土苍穹",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "厚土陨落",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "厚土倒灌",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "厚土九天",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "厚土普照",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "厚土降临",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "厚土生长",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "厚土法则",
+    "element": "土",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "厚土仙术",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "厚土仙咒",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "厚土仙域",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "厚土仙阵",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "厚土仙诀",
+    "element": "土",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "厚土仙典",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "厚土仙辉",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "厚土仙潮",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "厚土仙劫",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "厚土仙印",
+    "element": "土",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "厚土创世",
+    "element": "土",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "厚土永恒",
+    "element": "土",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "厚土时空",
+    "element": "土",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "厚土本源",
+    "element": "土",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "厚土真理",
+    "element": "土",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "厚土天罚",
+    "element": "土",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "厚土神临",
+    "element": "土",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "厚土虚无",
+    "element": "土",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "厚土世界",
+    "element": "土",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "厚土魔典",
+    "element": "土",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   },
+   {
+    "name": "岚弹",
+    "element": "风",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "岚箭",
+    "element": "风",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "岚球",
+    "element": "风",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "岚刺法",
+    "element": "风",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "岚环",
+    "element": "风",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "岚击",
+    "element": "风",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "岚盾",
+    "element": "风",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "岚链",
+    "element": "风",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "岚触",
+    "element": "风",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "岚息",
+    "element": "风",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "岚新星",
+    "element": "风",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "岚冲击",
+    "element": "风",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "岚束缚",
+    "element": "风",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "岚漩涡",
+    "element": "风",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "岚侵蚀",
+    "element": "风",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "岚爆裂",
+    "element": "风",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "岚光辉",
+    "element": "风",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "岚震荡",
+    "element": "风",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "岚风暴",
+    "element": "风",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "岚护盾",
+    "element": "风",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "岚爆",
+    "element": "风",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "岚封印",
+    "element": "风",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "岚吞噬",
+    "element": "风",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "岚怒涛",
+    "element": "风",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "岚净化",
+    "element": "风",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "岚射线",
+    "element": "风",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "岚牢笼",
+    "element": "风",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "岚洪流",
+    "element": "风",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "岚阵",
+    "element": "风",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "岚咆哮",
+    "element": "风",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "疾风风暴",
+    "element": "风",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "疾风领域",
+    "element": "风",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "疾风审判",
+    "element": "风",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "疾风之门",
+    "element": "风",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "疾风之怒",
+    "element": "风",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "疾风天降",
+    "element": "风",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "疾风结界",
+    "element": "风",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "疾风洪荒",
+    "element": "风",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "疾风法阵",
+    "element": "风",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "疾风陨灭",
+    "element": "风",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "疾风地狱",
+    "element": "风",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "疾风哀伤",
+    "element": "风",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "疾风虚空",
+    "element": "风",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "疾风灭世",
+    "element": "风",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "疾风堕落",
+    "element": "风",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "疾风噬心法",
+    "element": "风",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "疾风魔能",
+    "element": "风",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "疾风血祭",
+    "element": "风",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "疾风深渊",
+    "element": "风",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "疾风狂潮",
+    "element": "风",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "疾风幽冥咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "疾风鬼咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "疾风阴咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "疾风冥咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "疾风魂咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "疾风煞咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "疾风怨咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "疾风鬼域",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "疾风尸咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "疾风魇咒",
+    "element": "风",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "疾风降世",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "疾风千里",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "疾风苍穹",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "疾风陨落",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "疾风倒灌",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "疾风九天",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "疾风普照",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "疾风降临",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "疾风生长",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "疾风法则",
+    "element": "风",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "疾风仙术",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "疾风仙咒",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "疾风仙域",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "疾风仙阵",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "疾风仙诀",
+    "element": "风",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "疾风仙典",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "疾风仙辉",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "疾风仙潮",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "疾风仙劫",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "疾风仙印",
+    "element": "风",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "疾风创世",
+    "element": "风",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "疾风永恒",
+    "element": "风",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "疾风时空",
+    "element": "风",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "疾风本源",
+    "element": "风",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "疾风真理",
+    "element": "风",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "疾风天罚",
+    "element": "风",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "疾风神临",
+    "element": "风",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "疾风虚无",
+    "element": "风",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "疾风世界",
+    "element": "风",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "疾风魔典",
+    "element": "风",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   },
+   {
+    "name": "曜弹",
+    "element": "光",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "曜箭",
+    "element": "光",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "曜球",
+    "element": "光",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "曜刺法",
+    "element": "光",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "曜环",
+    "element": "光",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "曜击",
+    "element": "光",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "曜盾",
+    "element": "光",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "曜链",
+    "element": "光",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "曜触",
+    "element": "光",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "曜息",
+    "element": "光",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "曜新星",
+    "element": "光",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "曜冲击",
+    "element": "光",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "曜束缚",
+    "element": "光",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "曜漩涡",
+    "element": "光",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "曜侵蚀",
+    "element": "光",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "曜爆裂",
+    "element": "光",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "曜光辉",
+    "element": "光",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "曜震荡",
+    "element": "光",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "曜风暴",
+    "element": "光",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "曜护盾",
+    "element": "光",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "曜爆",
+    "element": "光",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "曜封印",
+    "element": "光",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "曜吞噬",
+    "element": "光",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "曜怒涛",
+    "element": "光",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "曜净化",
+    "element": "光",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "曜射线",
+    "element": "光",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "曜牢笼",
+    "element": "光",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "曜洪流",
+    "element": "光",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "曜阵",
+    "element": "光",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "曜咆哮",
+    "element": "光",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "圣光风暴",
+    "element": "光",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "圣光领域",
+    "element": "光",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "圣光审判",
+    "element": "光",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "圣光之门",
+    "element": "光",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "圣光之怒",
+    "element": "光",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "圣光天降",
+    "element": "光",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "圣光结界",
+    "element": "光",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "圣光洪荒",
+    "element": "光",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "圣光法阵",
+    "element": "光",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "圣光陨灭",
+    "element": "光",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "圣光地狱",
+    "element": "光",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "圣光哀伤",
+    "element": "光",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "圣光虚空",
+    "element": "光",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "圣光灭世",
+    "element": "光",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "圣光堕落",
+    "element": "光",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "圣光噬心法",
+    "element": "光",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "圣光魔能",
+    "element": "光",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "圣光血祭",
+    "element": "光",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "圣光深渊",
+    "element": "光",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "圣光狂潮",
+    "element": "光",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "圣光幽冥咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "圣光鬼咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "圣光阴咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "圣光冥咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "圣光魂咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "圣光煞咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "圣光怨咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "圣光鬼域",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "圣光尸咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "圣光魇咒",
+    "element": "光",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "圣光降世",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "圣光千里",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "圣光苍穹",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "圣光陨落",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "圣光倒灌",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "圣光九天",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "圣光普照",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "圣光降临",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "圣光生长",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "圣光法则",
+    "element": "光",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "圣光仙术",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "圣光仙咒",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "圣光仙域",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "圣光仙阵",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "圣光仙诀",
+    "element": "光",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "圣光仙典",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "圣光仙辉",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "圣光仙潮",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "圣光仙劫",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "圣光仙印",
+    "element": "光",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "圣光创世",
+    "element": "光",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "圣光永恒",
+    "element": "光",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "圣光时空",
+    "element": "光",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "圣光本源",
+    "element": "光",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "圣光真理",
+    "element": "光",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "圣光天罚",
+    "element": "光",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "圣光神临",
+    "element": "光",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "圣光虚无",
+    "element": "光",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "圣光世界",
+    "element": "光",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "圣光魔典",
+    "element": "光",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   },
+   {
+    "name": "冥弹",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "冥箭",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "冥球",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "冥刺法",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "冥环",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "冥击",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "冥盾",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "冥链",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "冥触",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "冥息",
+    "element": "暗",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "冥新星",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "冥冲击",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "冥束缚",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "冥漩涡",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "冥侵蚀",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "冥爆裂",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "冥光辉",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "冥震荡",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "冥风暴",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "冥护盾",
+    "element": "暗",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "冥爆",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "冥封印",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "冥吞噬",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "冥怒涛",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "冥净化",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "冥射线",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "冥牢笼",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "冥洪流",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "冥阵",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "冥咆哮",
+    "element": "暗",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "幽影风暴",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "幽影领域",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "幽影审判",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "幽影之门",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "幽影之怒",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "幽影天降",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "幽影结界",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "幽影洪荒",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "幽影法阵",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "幽影陨灭",
+    "element": "暗",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "幽影地狱",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "幽影哀伤",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "幽影虚空",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "幽影灭世",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "幽影堕落",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "幽影噬心法",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "幽影魔能",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "幽影血祭",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "幽影深渊",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "幽影狂潮",
+    "element": "暗",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "幽影幽冥咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "幽影鬼咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "幽影阴咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "幽影冥咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "幽影魂咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "幽影煞咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "幽影怨咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "幽影鬼域",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "幽影尸咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "幽影魇咒",
+    "element": "暗",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "幽影降世",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "幽影千里",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "幽影苍穹",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "幽影陨落",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "幽影倒灌",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "幽影九天",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "幽影普照",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "幽影降临",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "幽影生长",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "幽影法则",
+    "element": "暗",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "幽影仙术",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "幽影仙咒",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "幽影仙域",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "幽影仙阵",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "幽影仙诀",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "幽影仙典",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "幽影仙辉",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "幽影仙潮",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "幽影仙劫",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "幽影仙印",
+    "element": "暗",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "幽影创世",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "幽影永恒",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "幽影时空",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "幽影本源",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "幽影真理",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "幽影天罚",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "幽影神临",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "幽影虚无",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "幽影世界",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "幽影魔典",
+    "element": "暗",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   },
+   {
+    "name": "霜弹",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "霜箭",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "霜球",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "霜刺法",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "霜环",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "霜击",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "霜盾",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "霜链",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "霜触",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "霜息",
+    "element": "冰",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "霜新星",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "霜冲击",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "霜束缚",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "霜漩涡",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "霜侵蚀",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "霜爆裂",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "霜光辉",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "霜震荡",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "霜风暴",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "霜护盾",
+    "element": "冰",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "霜爆",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "霜封印",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "霜吞噬",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "霜怒涛",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "霜净化",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "霜射线",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "霜牢笼",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "霜洪流",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "霜阵",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "霜咆哮",
+    "element": "冰",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "寒冰风暴",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "寒冰领域",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "寒冰审判",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "寒冰之门",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "寒冰之怒",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "寒冰天降",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "寒冰结界",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "寒冰洪荒",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "寒冰法阵",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "寒冰陨灭",
+    "element": "冰",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "寒冰地狱",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "寒冰哀伤",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "寒冰虚空",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "寒冰灭世",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "寒冰堕落",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "寒冰噬心法",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "寒冰魔能",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "寒冰血祭",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "寒冰深渊",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "寒冰狂潮",
+    "element": "冰",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "寒冰幽冥咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "寒冰鬼咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "寒冰阴咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "寒冰冥咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "寒冰魂咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "寒冰煞咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "寒冰怨咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "寒冰鬼域",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "寒冰尸咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "寒冰魇咒",
+    "element": "冰",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "寒冰降世",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "寒冰千里",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "寒冰苍穹",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "寒冰陨落",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "寒冰倒灌",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "寒冰九天",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "寒冰普照",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "寒冰降临",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "寒冰生长",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "寒冰法则",
+    "element": "冰",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "寒冰仙术",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "寒冰仙咒",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "寒冰仙域",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "寒冰仙阵",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "寒冰仙诀",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "寒冰仙典",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "寒冰仙辉",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "寒冰仙潮",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "寒冰仙劫",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "寒冰仙印",
+    "element": "冰",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "寒冰创世",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "寒冰永恒",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "寒冰时空",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "寒冰本源",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "寒冰真理",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "寒冰天罚",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "寒冰神临",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "寒冰虚无",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "寒冰世界",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "寒冰魔典",
+    "element": "冰",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   },
+   {
+    "name": "霆弹",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "霆箭",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "霆球",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 10
+   },
+   {
+    "name": "霆刺法",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 10,
+    "mp_cost": 11
+   },
+   {
+    "name": "霆环",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 11
+   },
+   {
+    "name": "霆击",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "霆盾",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 11,
+    "mp_cost": 12
+   },
+   {
+    "name": "霆链",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 12
+   },
+   {
+    "name": "霆触",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "霆息",
+    "element": "雷",
+    "learn_level": 1,
+    "power": 12,
+    "mp_cost": 13
+   },
+   {
+    "name": "霆新星",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "霆冲击",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 30,
+    "mp_cost": 20
+   },
+   {
+    "name": "霆束缚",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 31,
+    "mp_cost": 21
+   },
+   {
+    "name": "霆漩涡",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 32,
+    "mp_cost": 22
+   },
+   {
+    "name": "霆侵蚀",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 33,
+    "mp_cost": 23
+   },
+   {
+    "name": "霆爆裂",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 34,
+    "mp_cost": 24
+   },
+   {
+    "name": "霆光辉",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 35,
+    "mp_cost": 24
+   },
+   {
+    "name": "霆震荡",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 36,
+    "mp_cost": 25
+   },
+   {
+    "name": "霆风暴",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 37,
+    "mp_cost": 26
+   },
+   {
+    "name": "霆护盾",
+    "element": "雷",
+    "learn_level": 2,
+    "power": 38,
+    "mp_cost": 27
+   },
+   {
+    "name": "霆爆",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 80,
+    "mp_cost": 35
+   },
+   {
+    "name": "霆封印",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 82,
+    "mp_cost": 36
+   },
+   {
+    "name": "霆吞噬",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 84,
+    "mp_cost": 37
+   },
+   {
+    "name": "霆怒涛",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 87,
+    "mp_cost": 39
+   },
+   {
+    "name": "霆净化",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 89,
+    "mp_cost": 40
+   },
+   {
+    "name": "霆射线",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 92,
+    "mp_cost": 42
+   },
+   {
+    "name": "霆牢笼",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 94,
+    "mp_cost": 43
+   },
+   {
+    "name": "霆洪流",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 96,
+    "mp_cost": 44
+   },
+   {
+    "name": "霆阵",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 99,
+    "mp_cost": 46
+   },
+   {
+    "name": "霆咆哮",
+    "element": "雷",
+    "learn_level": 3,
+    "power": 101,
+    "mp_cost": 47
+   },
+   {
+    "name": "惊雷风暴",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 200,
+    "mp_cost": 55
+   },
+   {
+    "name": "惊雷领域",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 206,
+    "mp_cost": 57
+   },
+   {
+    "name": "惊雷审判",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 212,
+    "mp_cost": 59
+   },
+   {
+    "name": "惊雷之门",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 218,
+    "mp_cost": 61
+   },
+   {
+    "name": "惊雷之怒",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 224,
+    "mp_cost": 63
+   },
+   {
+    "name": "惊雷天降",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 229,
+    "mp_cost": 66
+   },
+   {
+    "name": "惊雷结界",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 236,
+    "mp_cost": 68
+   },
+   {
+    "name": "惊雷洪荒",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 242,
+    "mp_cost": 70
+   },
+   {
+    "name": "惊雷法阵",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 248,
+    "mp_cost": 72
+   },
+   {
+    "name": "惊雷陨灭",
+    "element": "雷",
+    "learn_level": 4,
+    "power": 254,
+    "mp_cost": 74
+   },
+   {
+    "name": "惊雷地狱",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 500,
+    "mp_cost": 80
+   },
+   {
+    "name": "惊雷哀伤",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 515,
+    "mp_cost": 83
+   },
+   {
+    "name": "惊雷虚空",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 530,
+    "mp_cost": 86
+   },
+   {
+    "name": "惊雷灭世",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 545,
+    "mp_cost": 89
+   },
+   {
+    "name": "惊雷堕落",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 560,
+    "mp_cost": 92
+   },
+   {
+    "name": "惊雷噬心法",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 575,
+    "mp_cost": 96
+   },
+   {
+    "name": "惊雷魔能",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 590,
+    "mp_cost": 99
+   },
+   {
+    "name": "惊雷血祭",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 605,
+    "mp_cost": 102
+   },
+   {
+    "name": "惊雷深渊",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 620,
+    "mp_cost": 105
+   },
+   {
+    "name": "惊雷狂潮",
+    "element": "雷",
+    "learn_level": 5,
+    "power": 635,
+    "mp_cost": 108
+   },
+   {
+    "name": "惊雷幽冥咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1200,
+    "mp_cost": 110
+   },
+   {
+    "name": "惊雷鬼咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1236,
+    "mp_cost": 114
+   },
+   {
+    "name": "惊雷阴咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1272,
+    "mp_cost": 118
+   },
+   {
+    "name": "惊雷冥咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1308,
+    "mp_cost": 123
+   },
+   {
+    "name": "惊雷魂咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1344,
+    "mp_cost": 127
+   },
+   {
+    "name": "惊雷煞咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1380,
+    "mp_cost": 132
+   },
+   {
+    "name": "惊雷怨咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1416,
+    "mp_cost": 136
+   },
+   {
+    "name": "惊雷鬼域",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1452,
+    "mp_cost": 140
+   },
+   {
+    "name": "惊雷尸咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1488,
+    "mp_cost": 145
+   },
+   {
+    "name": "惊雷魇咒",
+    "element": "雷",
+    "learn_level": 6,
+    "power": 1524,
+    "mp_cost": 149
+   },
+   {
+    "name": "惊雷降世",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3000,
+    "mp_cost": 150
+   },
+   {
+    "name": "惊雷千里",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3090,
+    "mp_cost": 156
+   },
+   {
+    "name": "惊雷苍穹",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3180,
+    "mp_cost": 162
+   },
+   {
+    "name": "惊雷陨落",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3270,
+    "mp_cost": 168
+   },
+   {
+    "name": "惊雷倒灌",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3360,
+    "mp_cost": 174
+   },
+   {
+    "name": "惊雷九天",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3449,
+    "mp_cost": 180
+   },
+   {
+    "name": "惊雷普照",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3540,
+    "mp_cost": 186
+   },
+   {
+    "name": "惊雷降临",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3630,
+    "mp_cost": 192
+   },
+   {
+    "name": "惊雷生长",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3720,
+    "mp_cost": 198
+   },
+   {
+    "name": "惊雷法则",
+    "element": "雷",
+    "learn_level": 7,
+    "power": 3810,
+    "mp_cost": 203
+   },
+   {
+    "name": "惊雷仙术",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7000,
+    "mp_cost": 200
+   },
+   {
+    "name": "惊雷仙咒",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7210,
+    "mp_cost": 208
+   },
+   {
+    "name": "惊雷仙域",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7420,
+    "mp_cost": 216
+   },
+   {
+    "name": "惊雷仙阵",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7630,
+    "mp_cost": 224
+   },
+   {
+    "name": "惊雷仙诀",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 7840,
+    "mp_cost": 231
+   },
+   {
+    "name": "惊雷仙典",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8049,
+    "mp_cost": 240
+   },
+   {
+    "name": "惊雷仙辉",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8260,
+    "mp_cost": 248
+   },
+   {
+    "name": "惊雷仙潮",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8470,
+    "mp_cost": 256
+   },
+   {
+    "name": "惊雷仙劫",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8680,
+    "mp_cost": 264
+   },
+   {
+    "name": "惊雷仙印",
+    "element": "雷",
+    "learn_level": 8,
+    "power": 8890,
+    "mp_cost": 272
+   },
+   {
+    "name": "惊雷创世",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 15000,
+    "mp_cost": 260
+   },
+   {
+    "name": "惊雷永恒",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 15450,
+    "mp_cost": 270
+   },
+   {
+    "name": "惊雷时空",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 15900,
+    "mp_cost": 280
+   },
+   {
+    "name": "惊雷本源",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 16350,
+    "mp_cost": 291
+   },
+   {
+    "name": "惊雷真理",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 16800,
+    "mp_cost": 301
+   },
+   {
+    "name": "惊雷天罚",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 17250,
+    "mp_cost": 312
+   },
+   {
+    "name": "惊雷神临",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 17700,
+    "mp_cost": 322
+   },
+   {
+    "name": "惊雷虚无",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 18150,
+    "mp_cost": 332
+   },
+   {
+    "name": "惊雷世界",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 18600,
+    "mp_cost": 343
+   },
+   {
+    "name": "惊雷魔典",
+    "element": "雷",
+    "learn_level": 9,
+    "power": 19050,
+    "mp_cost": 353
+   }
+  ]
+ },
+ "slots_per_level": 3,
+ "upgrade_multiplier": 1.25,
+ "proficiency_max": 100,
+ "proficiency_bonus": 0.5,
+ "max_mp": [
+  100,
+  220,
+  400,
+  650,
+  950,
+  1300,
+  1750,
+  2300,
+  3000
+ ]
+}

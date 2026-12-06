@@ -13,7 +13,9 @@ from astrbot.api.star import Context, Star, StarTools
 from astrbot.api.message_components import Plain
 
 from .core.render import render_text_card
+from .core import handlers
 from .core.storage import PlayerStore
+from .core.systems import Maze, SkillBook
 
 # 冷却时间（秒）
 MEDIATE_COOLDOWN = 600      # 打坐 10 分钟
@@ -41,7 +43,11 @@ class ImmortalPlugin(Star):
         self.break_config = self.data["break_config"]
         self.tasks = self.task_data["tasks"]
         self.materials = self.task_data["materials"]
-        logger.info("[immortal] 插件初始化完成，任务 %d 个", sum(len(v) for v in self.tasks.values()))
+        self.book = SkillBook()
+        self.maze = Maze()
+        logger.info("[immortal] 插件初始化完成，任务 %d 个，技能 %d 个，迷宫 %d 层",
+                    sum(len(v) for v in self.tasks.values()),
+                    len(self.book.by_name), self.maze.max_floor)
 
     # ---------------- 内部工具 ----------------
 
@@ -101,6 +107,12 @@ class ImmortalPlugin(Star):
             f"元素：{player['element']}",
         ]
 
+        max_mp = self.book.max_mp(level)
+        lines.append(f"魔力：{player.get('mp', max_mp)} / {max_mp}")
+        lines.append(f"技能：{len(player.get('skills') or {})} / {self.book.slots(level)}")
+        maze_state = player.get("maze") or {}
+        lines.append(f"迷宫：最深第 {player.get('maze_best', 0)} 层"
+                     + (f"，当前在第 {maze_state.get('floor', 0)} 层" if maze_state.get("active") else ""))
         if next_info:
             lines.append(f"灵力：{spirit} / {next_info['spirit']}")
             lines.append(f"下一级：{next_info['name']}（需 {next_info['spirit']} 灵力）")
@@ -229,6 +241,21 @@ class ImmortalPlugin(Star):
             "冒险家协会 — 查看可接任务等级与示例",
             "做任务 — 赚灵力与材料（冷却 30 分钟）",
             "使用材料 <名> — 服用材料（每样有冷却与次数）",
+            "【迷宫 · 共 100 层】",
+            "挑战迷宫 — 从第 1 层开始闯",
+            "继续 — 通关后挑战下一层",
+            "退出迷宫 — 收手离开（触发 2 小时冷却）",
+            "迷宫状态 / 迷宫排行 — 进度与最深层排名",
+            "　材料比协会多、中量灵力、提升出战技能熟练度",
+            "　等级内稳过层 100%，往后每层 -5%，100 层 30%",
+            "　战败也会触发冷却",
+            "【技能 · 按元素区分】",
+            "技能列表 — 本职业本元素可学的剑术/法术",
+            "学习技能 <名> / 遗忘技能 <名> / 我的技能",
+            "　1 级可学 3 个，每升一级 +3 个；每级 10 种可选",
+            "　突破后已学技能保留，威力继承提升至 1.25 倍",
+            "　熟练度越高威力越强，满熟练为 1.5 倍",
+            "　法术与剑术消耗魔力，打坐时回满",
             "【职业体系】",
             "剑士系（9 级）：",
             "　剑士 → 剑客 → 大剑客 → 剑宗",
@@ -271,7 +298,9 @@ class ImmortalPlugin(Star):
 
         spirit_gain = random.randint(5, 15)
         new_spirit = player.get("spirit", 0) + spirit_gain
-        self.store.update_player(user_id, spirit=new_spirit, last_mediate=now)
+        # 打坐同时回满魔力
+        self.store.update_player(user_id, spirit=new_spirit, last_mediate=now,
+                                 mp=self.book.max_mp(player.get("level", 1)))
 
         yield event.image_result(
             render_text_card(
@@ -313,7 +342,10 @@ class ImmortalPlugin(Star):
         rate = rates[min(level - 1, len(rates) - 1)]
 
         if random.random() < rate:
-            self.store.update_player(user_id, spirit=cur - need, level=level + 1)
+            self.store.update_player(user_id, spirit=cur - need, level=level + 1,
+                                     mp=self.book.max_mp(level + 1))
+            # 已学技能不会消失，威力继承并提升至 1.25 倍
+            boosted = self.store.boost_all_skills(user_id, self.book.upgrade_multiplier)
             yield event.image_result(
                 render_text_card(
                     "🌟 突破成功",
@@ -321,7 +353,8 @@ class ImmortalPlugin(Star):
                         f"你成功突破到 {next_info['name']}（Lv.{level + 1}）",
                         f"消耗灵力：{need}",
                         f"剩余灵力：{cur - need}",
-                        "继续修炼，向着更高的境界迈进！",
+                        f"已学技能 {boosted} 个，威力继承提升至 1.25 倍",
+                        f"技能栏扩充至 {self.book.slots(level + 1)} 格",
                     ],
                 )
             )
@@ -434,7 +467,88 @@ class ImmortalPlugin(Star):
             render_text_card("📜 做任务", body, accent_lines=[f"获得灵力：+{spirit_gain}"])
         )
 
-    # ---------------- 排行榜 ----------------
+
+    # ---------------- 技能 / 迷宫（逻辑在 core/handlers.py） ----------------
+
+    async def _dispatch(self, event: AstrMessageEvent, fn, *args, need_uid=False):
+        """统一：校验建号 -> 调 handlers -> 发图/文字."""
+        user_id = str(event.get_sender_id())
+        if not self.store.has_player(user_id):
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        player = self.store.get_player(user_id)
+        call_args = (self, user_id, player, *args) if need_uid else (self, player, *args)
+        img, text = fn(*call_args)
+        if img:
+            res = event.image_result(img)
+            yield res.message(text) if text else res
+        elif text:
+            yield event.plain_result(text)
+
+    @filter.command("技能列表", alias={"法术列表", "剑术列表"})
+    async def cmd_skill_list(self, event: AstrMessageEvent):
+        """查看本职业·本元素可学的技能."""
+        async for r in self._dispatch(event, handlers.skill_list):
+            yield r
+
+    @filter.command("学习技能", alias={"学法术", "学剑术", "学习法术", "学习剑术"})
+    async def cmd_skill_learn(self, event: AstrMessageEvent, raw: str = ""):
+        """学习技能：学习技能 <名字>."""
+        async for r in self._dispatch(event, handlers.skill_learn, raw or "", need_uid=True):
+            yield r
+
+    @filter.command("遗忘技能", alias={"忘记技能"})
+    async def cmd_skill_forget(self, event: AstrMessageEvent, raw: str = ""):
+        """遗忘技能，腾出技能栏."""
+        user_id = str(event.get_sender_id())
+        if not self.store.has_player(user_id):
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        _, text = handlers.skill_forget(self, user_id, raw or "")
+        yield event.plain_result(text)
+
+    @filter.command("我的技能", alias={"我的法术", "我的剑术"})
+    async def cmd_my_skills(self, event: AstrMessageEvent):
+        """查看已学技能的威力、耗蓝、熟练度."""
+        async for r in self._dispatch(event, handlers.my_skills):
+            yield r
+
+    @filter.command("挑战迷宫", alias={"迷宫", "闯迷宫"})
+    async def cmd_maze(self, event: AstrMessageEvent):
+        """进入迷宫，从第 1 层开始."""
+        async for r in self._dispatch(event, handlers.maze_fight, True, need_uid=True):
+            yield r
+
+    @filter.command("继续", alias={"下一层", "继续迷宫"})
+    async def cmd_maze_next(self, event: AstrMessageEvent):
+        """在迷宫中继续挑战下一层."""
+        async for r in self._dispatch(event, handlers.maze_fight, False, need_uid=True):
+            yield r
+
+    @filter.command("退出迷宫", alias={"离开迷宫"})
+    async def cmd_maze_exit(self, event: AstrMessageEvent):
+        """退出迷宫（进入冷却）."""
+        async for r in self._dispatch(event, handlers.maze_exit, need_uid=True):
+            yield r
+
+    @filter.command("迷宫状态", alias={"迷宫信息"})
+    async def cmd_maze_status(self, event: AstrMessageEvent):
+        """查看迷宫进度、通关率、冷却."""
+        async for r in self._dispatch(event, handlers.maze_status):
+            yield r
+
+    @filter.command("迷宫排行", alias={"迷宫榜", "迷宫排行榜"})
+    async def cmd_maze_rank(self, event: AstrMessageEvent):
+        """按历史最深层数排行."""
+        players = [p for p in self.store.get_all_players()
+                   if not p.get("_pending") and p.get("maze_best", 0) > 0]
+        if not players:
+            yield event.plain_result("还没有人闯过迷宫。")
+            return
+        players.sort(key=lambda p: (p.get("maze_best", 0), p.get("level", 1)), reverse=True)
+        lines = [f"{i + 1}. {p['nickname']} · 最深第 {p['maze_best']} 层"
+                 for i, p in enumerate(players[:10])]
+        yield event.image_result(render_text_card("迷宫排行榜", lines))
 
     @filter.command("修仙排行榜", alias={"修仙榜", "修炼榜"})
     async def cmd_ranking(self, event: AstrMessageEvent):

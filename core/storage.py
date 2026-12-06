@@ -49,6 +49,11 @@ class PlayerStore:
             "char_class": char_class,
             "level": 1,
             "spirit": 0,
+            "mana": 100,
+            "mana_max": 100,
+            "mana_last_regen": time.time(),
+            "spells": {},
+            "maze_last_run": 0,
             "created_at": time.time(),
             "last_mediate": 0,
             "last_explore": 0,
@@ -130,3 +135,38 @@ class PlayerStore:
     def get_all_players(self) -> list[dict]:
         """获取所有玩家，按经验降序."""
         return sorted(self._data.values(), key=lambda p: p.get("exp", 0), reverse=True)
+
+    # ---------------- 技能 ----------------
+
+    def learn_skill(self, user_id: str, skill_name: str) -> None:
+        """学习技能：倍率 1.0（之后每次突破 ×1.25），熟练度 0."""
+        p = self._data[user_id]
+        skills = p.setdefault("skills", {})
+        skills[skill_name] = {"mult": 1.0, "prof": 0}
+        self._save()
+
+    def forget_skill(self, user_id: str, skill_name: str) -> bool:
+        p = self._data.get(user_id) or {}
+        skills = p.get("skills") or {}
+        if skill_name not in skills:
+            return False
+        del skills[skill_name]
+        self._save()
+        return True
+
+    def boost_all_skills(self, user_id: str, factor: float) -> int:
+        """突破后已学技能威力继承并乘以 factor，返回影响的技能数."""
+        skills = (self._data.get(user_id) or {}).get("skills") or {}
+        for s in skills.values():
+            s["mult"] = round(s.get("mult", 1.0) * factor, 6)
+        self._save()
+        return len(skills)
+
+    def add_proficiency(self, user_id: str, skill_name: str, amount: int, cap: int) -> int:
+        skills = (self._data.get(user_id) or {}).get("skills") or {}
+        if skill_name not in skills:
+            return 0
+        s = skills[skill_name]
+        s["prof"] = min(cap, s.get("prof", 0) + amount)
+        self._save()
+        return s["prof"]

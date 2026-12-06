@@ -1,0 +1,90 @@
+"""技能与迷宫的纯逻辑：不碰消息收发，方便单独测试."""
+
+from __future__ import annotations
+
+import json
+import random
+from pathlib import Path
+
+_CORE = Path(__file__).resolve().parent
+
+
+class SkillBook:
+    """技能表：按职业、元素、等级索引."""
+
+    def __init__(self):
+        data = json.loads((_CORE / "skills.json").read_text(encoding="utf-8"))
+        self.slots_per_level = data["slots_per_level"]
+        self.upgrade_multiplier = data["upgrade_multiplier"]
+        self.prof_max = data["proficiency_max"]
+        self.prof_bonus = data["proficiency_bonus"]
+        self.max_mp_table = data["max_mp"]
+        # 名字 -> 技能定义（含所属职业）
+        self.by_name: dict[str, dict] = {}
+        self.by_class: dict[str, list[dict]] = {}
+        for cls, arr in data["skills"].items():
+            self.by_class[cls] = arr
+            for s in arr:
+                self.by_name[s["name"]] = {**s, "class": cls}
+
+    def slots(self, level: int) -> int:
+        """可学技能上限：等级 × 3."""
+        return level * self.slots_per_level
+
+    def max_mp(self, level: int) -> int:
+        return self.max_mp_table[min(max(level, 1), 9) - 1]
+
+    def list_for(self, char_class: str, element: str, level: int) -> list[dict]:
+        """某职业 + 元素、学习等级 <= level 的技能."""
+        return [
+            s for s in self.by_class.get(char_class, [])
+            if s["element"] == element and s["learn_level"] <= level
+        ]
+
+    def effective_power(self, skill_name: str, owned: dict) -> int:
+        """实际威力 = 基础威力 × 突破继承倍率 × (1 + 熟练度加成)."""
+        base = self.by_name[skill_name]["power"]
+        mult = owned.get("mult", 1.0)
+        prof = owned.get("prof", 0)
+        bonus = 1 + self.prof_bonus * (prof / self.prof_max)
+        return int(base * mult * bonus)
+
+
+class Maze:
+    """迷宫配置与通关判定."""
+
+    def __init__(self):
+        data = json.loads((_CORE / "maze.json").read_text(encoding="utf-8"))
+        self.safe_floor = {int(k): v for k, v in data["safe_floor"].items()}
+        self.decay = data["decay_per_floor"]
+        self.min_rate = data["min_rate"]
+        self.last_rate = data["last_floor_rate"]
+        self.cooldown_s = data["cooldown_minutes"] * 60
+        self.prof_gain = data["proficiency_gain"]
+        self.floors = data["floors"]
+        self.max_floor = len(self.floors)
+
+    def floor(self, n: int) -> dict:
+        return self.floors[n - 1]
+
+    def win_rate_pct(self, level: int, floor: int) -> int:
+        """通关率（整数百分比），避免浮点误差."""
+        if floor >= self.max_floor:
+            return int(round(self.last_rate * 100))
+        safe = self.safe_floor.get(level, 1)
+        if floor <= safe:
+            return 100
+        pct = 100 - int(round(self.decay * 100)) * (floor - safe)
+        return max(int(round(self.min_rate * 100)), pct)
+
+    def roll_materials(self, floor: int, materials: dict) -> dict[str, int]:
+        """按该层稀有度池随机掉落材料."""
+        cfg = self.floor(floor)
+        pool = [n for n, m in materials.items() if m.get("rarity") in cfg["rarity"]]
+        if not pool:
+            return {}
+        lo, hi = cfg["material_kinds"]
+        kinds = random.sample(pool, min(len(pool), random.randint(lo, hi)))
+        # 越深掉得越多
+        top = 2 + floor // 25
+        return {k: random.randint(1, top) for k in kinds}

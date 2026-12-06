@@ -1,0 +1,1423 @@
+{
+ "safe_floor": {
+  "1": 1,
+  "2": 5,
+  "3": 15,
+  "4": 25,
+  "5": 35,
+  "6": 50,
+  "7": 60,
+  "8": 75,
+  "9": 85
+ },
+ "decay_per_floor": 0.05,
+ "min_rate": 0.05,
+ "last_floor_rate": 0.3,
+ "cooldown_minutes": 120,
+ "proficiency_gain": [
+  2,
+  5
+ ],
+ "floors": [
+  {
+   "floor": 1,
+   "monster": "史莱姆",
+   "hp": 50,
+   "spirit": 8,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 2,
+   "monster": "洞穴蝙蝠",
+   "hp": 55,
+   "spirit": 8,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 3,
+   "monster": "骷髅兵",
+   "hp": 61,
+   "spirit": 9,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 4,
+   "monster": "哥布林",
+   "hp": 68,
+   "spirit": 10,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 5,
+   "monster": "毒蜘蛛",
+   "hp": 75,
+   "spirit": 11,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 6,
+   "monster": "史莱姆",
+   "hp": 84,
+   "spirit": 12,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 7,
+   "monster": "洞穴蝙蝠",
+   "hp": 93,
+   "spirit": 13,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 8,
+   "monster": "骷髅兵",
+   "hp": 103,
+   "spirit": 14,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 9,
+   "monster": "哥布林",
+   "hp": 115,
+   "spirit": 15,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 10,
+   "monster": "毒蜘蛛",
+   "hp": 127,
+   "spirit": 17,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "常见",
+    "少见"
+   ]
+  },
+  {
+   "floor": 11,
+   "monster": "石像鬼",
+   "hp": 141,
+   "spirit": 18,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 12,
+   "monster": "狼人",
+   "hp": 157,
+   "spirit": 20,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 13,
+   "monster": "食尸鬼",
+   "hp": 174,
+   "spirit": 22,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 14,
+   "monster": "暗影刺客",
+   "hp": 194,
+   "spirit": 24,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 15,
+   "monster": "岩甲蜥",
+   "hp": 215,
+   "spirit": 26,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 16,
+   "monster": "石像鬼",
+   "hp": 239,
+   "spirit": 29,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 17,
+   "monster": "狼人",
+   "hp": 265,
+   "spirit": 31,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 18,
+   "monster": "食尸鬼",
+   "hp": 294,
+   "spirit": 34,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 19,
+   "monster": "暗影刺客",
+   "hp": 327,
+   "spirit": 37,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 20,
+   "monster": "岩甲蜥",
+   "hp": 363,
+   "spirit": 41,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 21,
+   "monster": "石像鬼",
+   "hp": 403,
+   "spirit": 44,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 22,
+   "monster": "狼人",
+   "hp": 447,
+   "spirit": 48,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 23,
+   "monster": "食尸鬼",
+   "hp": 496,
+   "spirit": 53,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 24,
+   "monster": "暗影刺客",
+   "hp": 551,
+   "spirit": 58,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 25,
+   "monster": "岩甲蜥",
+   "hp": 611,
+   "spirit": 63,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "少见",
+    "稀有"
+   ]
+  },
+  {
+   "floor": 26,
+   "monster": "牛头人",
+   "hp": 679,
+   "spirit": 68,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 27,
+   "monster": "美杜莎",
+   "hp": 753,
+   "spirit": 75,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 28,
+   "monster": "亡灵骑士",
+   "hp": 836,
+   "spirit": 81,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 29,
+   "monster": "火焰元素",
+   "hp": 928,
+   "spirit": 89,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 30,
+   "monster": "冰霜巨人",
+   "hp": 1031,
+   "spirit": 97,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 31,
+   "monster": "牛头人",
+   "hp": 1144,
+   "spirit": 106,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 32,
+   "monster": "美杜莎",
+   "hp": 1270,
+   "spirit": 115,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 33,
+   "monster": "亡灵骑士",
+   "hp": 1410,
+   "spirit": 126,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 34,
+   "monster": "火焰元素",
+   "hp": 1565,
+   "spirit": 137,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 35,
+   "monster": "冰霜巨人",
+   "hp": 1737,
+   "spirit": 149,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 36,
+   "monster": "牛头人",
+   "hp": 1928,
+   "spirit": 163,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 37,
+   "monster": "美杜莎",
+   "hp": 2140,
+   "spirit": 178,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 38,
+   "monster": "亡灵骑士",
+   "hp": 2376,
+   "spirit": 194,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 39,
+   "monster": "火焰元素",
+   "hp": 2637,
+   "spirit": 211,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 40,
+   "monster": "冰霜巨人",
+   "hp": 2927,
+   "spirit": 230,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "稀有",
+    "史诗"
+   ]
+  },
+  {
+   "floor": 41,
+   "monster": "深渊魔犬",
+   "hp": 3250,
+   "spirit": 251,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 42,
+   "monster": "血族伯爵",
+   "hp": 3607,
+   "spirit": 273,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 43,
+   "monster": "奇美拉",
+   "hp": 4004,
+   "spirit": 298,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 44,
+   "monster": "雷鸟",
+   "hp": 4444,
+   "spirit": 325,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 45,
+   "monster": "死灵法师",
+   "hp": 4933,
+   "spirit": 354,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 46,
+   "monster": "深渊魔犬",
+   "hp": 5476,
+   "spirit": 386,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 47,
+   "monster": "血族伯爵",
+   "hp": 6078,
+   "spirit": 421,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 48,
+   "monster": "奇美拉",
+   "hp": 6747,
+   "spirit": 459,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 49,
+   "monster": "雷鸟",
+   "hp": 7489,
+   "spirit": 500,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 50,
+   "monster": "死灵法师",
+   "hp": 8313,
+   "spirit": 545,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 51,
+   "monster": "深渊魔犬",
+   "hp": 9228,
+   "spirit": 594,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 52,
+   "monster": "血族伯爵",
+   "hp": 10243,
+   "spirit": 648,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 53,
+   "monster": "奇美拉",
+   "hp": 11370,
+   "spirit": 706,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 54,
+   "monster": "雷鸟",
+   "hp": 12620,
+   "spirit": 770,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 55,
+   "monster": "死灵法师",
+   "hp": 14009,
+   "spirit": 839,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "史诗",
+    "传说"
+   ]
+  },
+  {
+   "floor": 56,
+   "monster": "地狱领主",
+   "hp": 15550,
+   "spirit": 915,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 57,
+   "monster": "九头蛇",
+   "hp": 17260,
+   "spirit": 997,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 58,
+   "monster": "堕落天使",
+   "hp": 19159,
+   "spirit": 1087,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 59,
+   "monster": "混沌魔像",
+   "hp": 21266,
+   "spirit": 1185,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 60,
+   "monster": "虚空行者",
+   "hp": 23606,
+   "spirit": 1291,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 61,
+   "monster": "地狱领主",
+   "hp": 26202,
+   "spirit": 1408,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 62,
+   "monster": "九头蛇",
+   "hp": 29085,
+   "spirit": 1534,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 63,
+   "monster": "堕落天使",
+   "hp": 32284,
+   "spirit": 1673,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 64,
+   "monster": "混沌魔像",
+   "hp": 35835,
+   "spirit": 1823,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 65,
+   "monster": "虚空行者",
+   "hp": 39777,
+   "spirit": 1987,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 66,
+   "monster": "地狱领主",
+   "hp": 44153,
+   "spirit": 2166,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 67,
+   "monster": "九头蛇",
+   "hp": 49010,
+   "spirit": 2361,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 68,
+   "monster": "堕落天使",
+   "hp": 54401,
+   "spirit": 2574,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 69,
+   "monster": "混沌魔像",
+   "hp": 60385,
+   "spirit": 2806,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 70,
+   "monster": "虚空行者",
+   "hp": 67027,
+   "spirit": 3058,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "传说",
+    "神话"
+   ]
+  },
+  {
+   "floor": 71,
+   "monster": "远古巨龙",
+   "hp": 74400,
+   "spirit": 3333,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 72,
+   "monster": "魔神分身",
+   "hp": 82585,
+   "spirit": 3633,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 73,
+   "monster": "天灾之兽",
+   "hp": 91669,
+   "spirit": 3960,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 74,
+   "monster": "噬星者",
+   "hp": 101753,
+   "spirit": 4317,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 75,
+   "monster": "深渊大公",
+   "hp": 112945,
+   "spirit": 4705,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 76,
+   "monster": "远古巨龙",
+   "hp": 125369,
+   "spirit": 5129,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 77,
+   "monster": "魔神分身",
+   "hp": 139160,
+   "spirit": 5591,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 78,
+   "monster": "天灾之兽",
+   "hp": 154468,
+   "spirit": 6094,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 79,
+   "monster": "噬星者",
+   "hp": 171459,
+   "spirit": 6642,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 80,
+   "monster": "深渊大公",
+   "hp": 190320,
+   "spirit": 7240,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 81,
+   "monster": "远古巨龙",
+   "hp": 211255,
+   "spirit": 7892,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 82,
+   "monster": "魔神分身",
+   "hp": 234493,
+   "spirit": 8602,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 83,
+   "monster": "天灾之兽",
+   "hp": 260288,
+   "spirit": 9376,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 84,
+   "monster": "噬星者",
+   "hp": 288919,
+   "spirit": 10220,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 85,
+   "monster": "深渊大公",
+   "hp": 320700,
+   "spirit": 11140,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神话",
+    "神域"
+   ]
+  },
+  {
+   "floor": 86,
+   "monster": "神话巨兽",
+   "hp": 355978,
+   "spirit": 12143,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 87,
+   "monster": "堕落神祇",
+   "hp": 395135,
+   "spirit": 13236,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 88,
+   "monster": "终焉使徒",
+   "hp": 438600,
+   "spirit": 14427,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 89,
+   "monster": "时空吞噬者",
+   "hp": 486846,
+   "spirit": 15726,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 90,
+   "monster": "万古魔神",
+   "hp": 540399,
+   "spirit": 17141,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 91,
+   "monster": "神话巨兽",
+   "hp": 599843,
+   "spirit": 18684,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 92,
+   "monster": "堕落神祇",
+   "hp": 665826,
+   "spirit": 20365,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 93,
+   "monster": "终焉使徒",
+   "hp": 739067,
+   "spirit": 22198,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 94,
+   "monster": "时空吞噬者",
+   "hp": 820364,
+   "spirit": 24196,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 95,
+   "monster": "万古魔神",
+   "hp": 910604,
+   "spirit": 26374,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 96,
+   "monster": "神话巨兽",
+   "hp": 1010771,
+   "spirit": 28747,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 97,
+   "monster": "堕落神祇",
+   "hp": 1121956,
+   "spirit": 31335,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 98,
+   "monster": "终焉使徒",
+   "hp": 1245371,
+   "spirit": 34155,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 99,
+   "monster": "时空吞噬者",
+   "hp": 1382362,
+   "spirit": 37229,
+   "material_kinds": [
+    2,
+    4
+   ],
+   "rarity": [
+    "神域",
+    "圣域"
+   ]
+  },
+  {
+   "floor": 100,
+   "monster": "迷宫之主 · 永夜龙皇",
+   "hp": 1534422,
+   "spirit": 40580,
+   "material_kinds": [
+    4,
+    6
+   ],
+   "rarity": [
+    "圣域",
+    "彼岸"
+   ]
+  }
+ ]
+}

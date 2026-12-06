@@ -4238,281 +4238,281 @@
   "长老龙鳞": {
    "rarity": "神域",
    "category": "防具材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "龙之精血": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "神域印记": {
    "rarity": "神域",
    "category": "任务物品",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "天界鹰羽": {
    "rarity": "神域",
    "category": "制符材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "恶魔王冠": {
    "rarity": "神域",
    "category": "任务物品",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "真神遗骨": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "深渊锁链": {
    "rarity": "神域",
    "category": "封印材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "星兽晶核": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "梦境碎片": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "永恒鳞": {
    "rarity": "神域",
    "category": "防具材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "虚空令": {
    "rarity": "神域",
    "category": "任务物品",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "世界之心": {
    "rarity": "神域",
    "category": "创世材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "天道碑文": {
    "rarity": "神域",
    "category": "研究材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "堕落神性": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "混沌源": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "神话兽核": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "天界令": {
    "rarity": "神域",
    "category": "任务物品",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "审判之剑": {
    "rarity": "神域",
    "category": "武器",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "创世神器碎片": {
    "rarity": "神域",
    "category": "神器材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "亘古印记": {
    "rarity": "神域",
    "category": "任务物品",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "教皇权冠": {
    "rarity": "神域",
    "category": "任务物品",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "星辰之砂": {
    "rarity": "神域",
    "category": "魔法材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "复活古卷": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "领主之冠": {
    "rarity": "神域",
    "category": "任务物品",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "议会令牌": {
    "rarity": "神域",
    "category": "任务物品",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "噬星魔晶": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "虚无之尘": {
    "rarity": "神域",
    "category": "魔法材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "时间密钥": {
    "rarity": "神域",
    "category": "时空材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "生命之泉": {
    "rarity": "神域",
    "category": "炼药材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "命运碎片": {
    "rarity": "神域",
    "category": "命运材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "终焉之核": {
    "rarity": "神域",
    "category": "炼金材料",
-   "effect_value": 20,
-   "cooldown_minutes": 30,
-   "max_daily_uses": 5,
-   "overdose_side_effect": "灵力紊乱，损失 10 点灵力",
-   "overdose_penalty": 10
+   "effect_value": 3500,
+   "cooldown_minutes": 420,
+   "max_daily_uses": 1,
+   "overdose_side_effect": "神识受创，损失 1700 点灵力",
+   "overdose_penalty": 1700
   },
   "神王印记": {
    "rarity": "圣域",
