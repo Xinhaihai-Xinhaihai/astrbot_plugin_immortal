@@ -240,14 +240,25 @@
  },
  "buy_equip_multiplier": 3.0,
  "body_training": {
-  "cooldown_minutes": 20,
-  "base_gain": {
-   "attack": 2,
-   "hp": 15,
-   "defense": 1
-  },
-  "per_level_scale": 1.35,
+  "max_level": 100,
   "max_per_day": 6,
-  "fee": 120
+  "exp_base": 60,
+  "exp_growth": 1.032,
+  "exp_per_train": [
+   80,
+   180
+  ],
+  "gain_per_level": {
+   "attack": 1.0,
+   "hp": 8.0,
+   "defense": 0.5
+  },
+  "fee_per_train": 120,
+  "cooldown_minutes": 20,
+  "max_bonus": {
+   "attack": 100,
+   "hp": 800,
+   "defense": 50
+  }
  }
 }

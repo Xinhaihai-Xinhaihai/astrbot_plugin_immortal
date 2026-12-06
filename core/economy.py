@@ -459,97 +459,85 @@ def enhance(plugin, uid: str, player: dict, slot: str):
     return None, f"强化失败！{rec['name']} 保持 +{plus}（成功率 {rate*100:.0f}%），{fee} 辰没了。"
 
 
+def _body_exp_need(cfg: dict, level: int) -> int:
+    """从 level 升到 level+1 需要的淬体经验."""
+    return int(cfg["exp_base"] * cfg["exp_growth"] ** (level - 1))
+
+
 def body_train(plugin, uid: str, player: dict):
-    """体修：锻炼肉体，提升攻击/气血/防御."""
+    """体修：锻炼肉体，累积淬体经验，等级提升带来永久属性."""
     eco, store = plugin.eco, plugin.store
     cfg = eco.body_training
     now = time.time()
-    state = player.get("body") or {}
     today = time.strftime("%Y-%m-%d")
 
-    # 每日次数重置
+    state = dict(player.get("body") or {})
     if state.get("date") != today:
-        state = {"date": today, "times": 0, "last": 0}
+        state = {"date": today, "times": 0, "last": 0,
+                 "level": state.get("level", 1), "exp": state.get("exp", 0)}
+    state.setdefault("level", 1)
+    state.setdefault("exp", 0)
+
     left_cd = state.get("last", 0) + cfg["cooldown_minutes"] * 60 - now
     if left_cd > 0:
         return None, f"肉体还没缓过来，还需 {int(left_cd // 60)} 分 {int(left_cd % 60)} 秒。"
     if state["times"] >= cfg["max_per_day"]:
         return None, f"今日已锻炼 {cfg['max_per_day']} 次，过量伤身，明天再来。"
 
-    fee = cfg["fee"]
+    fee = cfg["fee_per_train"]
     coins = player.get("coins", 0)
     if coins < fee:
         return None, f"锻炼需要 {fee} 辰（药浴），你只有 {coins}。"
 
-    level = player.get("level", 1)
-    scale = cfg["per_level_scale"] ** (level - 1)
-    gain_atk = max(1, int(cfg["base_gain"]["attack"] * scale))
-    gain_hp = max(1, int(cfg["base_gain"]["hp"] * scale))
-    gain_def = max(1, int(cfg["base_gain"]["defense"] * scale))
+    lo, hi = cfg["exp_per_train"]
+    gain_exp = random.randint(lo, hi)
+    old_level = state["level"]
+    state["exp"] += gain_exp
 
-    trained = dict(player.get("trained") or {})
-    trained["attack"] = trained.get("attack", 0) + gain_atk
-    trained["hp"] = trained.get("hp", 0) + gain_hp
-    trained["defense"] = trained.get("defense", 0) + gain_def
+    # 连续升级
+    leveled = []
+    while state["level"] < cfg["max_level"]:
+        need = _body_exp_need(cfg, state["level"])
+        if state["exp"] < need:
+            break
+        state["exp"] -= need
+        state["level"] += 1
+        leveled.append(state["level"])
 
     state.update(times=state["times"] + 1, last=now)
+
+    # 属性按体修等级重算
+    gl = cfg["gain_per_level"]
+    trained = {
+        "attack": int(gl["attack"] * state["level"]),
+        "hp": int(gl["hp"] * state["level"]),
+        "defense": int(gl["defense"] * state["level"]),
+    }
     store.update_player(uid, coins=coins - fee, trained=trained, body=state)
 
-    total = (trained["attack"], trained["hp"], trained["defense"])
+    if state["level"] >= cfg["max_level"]:
+        need_txt = "已达体修巅峰"
+    else:
+        need_txt = f"{state['exp']}/{_body_exp_need(cfg, state['level'])}"
     lines = [
-        f"你打熬筋骨、药浴淬体。",
+        "你打熬筋骨、药浴淬体。",
         f"消耗辰：{fee}",
-        f"攻击 +{gain_atk}　气血 +{gain_hp}　防御 +{gain_def}",
+        f"淬体经验 +{gain_exp}",
+        f"体修等级：Lv.{state['level']}（{need_txt}）",
+    ]
+    if leveled:
+        lines.append(f"★ 突破 {len(leveled)} 级 → Lv.{state['level']}")
+    lines += [
         "",
+        f"当前加成：攻击 +{trained['attack']}　气血 +{trained['hp']}　防御 +{trained['defense']}",
         f"今日已锻炼 {state['times']}/{cfg['max_per_day']} 次",
-        f"体修累计：攻击 {total[0]}　气血 {total[1]}　防御 {total[2]}",
         f"下次锻炼需 {cfg['cooldown_minutes']} 分钟后",
     ]
+    if leveled:
+        return render_text_card("体修 · 突破", lines,
+                                accent_lines=[f"★ 突破 {len(leveled)} 级 → Lv.{state['level']}"]), None
     return render_text_card("体修 · 淬体", lines,
-                            accent_lines=[f"攻击 +{gain_atk}　气血 +{gain_hp}　防御 +{gain_def}"]), None
-
-
-GROUP_DESC = {
- "灵材": "可直接服用，吃了回灵力",
- "丹材": "炼药/炼金的辅材，需与灵材合成药水",
- "器材": "锻造成装备的原料",
- "奇物": "特殊用途与凭证类，多用于任务与合成",
-}
-
-
-def material_bag(plugin, player: dict, group: str = ""):
-    """材料背包：按类别分组列出，标明是否可直接使用."""
-    eco, mats = plugin.eco, plugin.materials
-    inv = player.get("inventory") or {}
-    if not inv:
-        return None, "背包里还没有材料，去做任务或闯迷宫吧。"
-
-    groups: dict[str, list] = {}
-    for name, cnt in inv.items():
-        info = mats.get(name) or {}
-        g = info.get("group", "奇物")
-        groups.setdefault(g, []).append((name, cnt, info))
-
-    want = (group or "").strip()
-    show = {want: groups[want]} if want in groups else groups
-
-    lines = [f"当前辰：{player.get('coins', 0)}",
-             f"材料共 {len(inv)} 种 / {sum(inv.values())} 件", ""]
-    for g in ("灵材", "丹材", "器材", "奇物"):
-        if g not in show:
-            continue
-        items = sorted(show[g], key=lambda x: -x[1])
-        lines.append(f"【{g}】{GROUP_DESC.get(g, '')}")
-        for name, cnt, info in items[:12]:
-            tag = "可直接使用" if info.get("use") == "direct" else "需合成/锻造"
-            price = eco.price_of(name, mats)
-            lines.append(f"· {name} ×{cnt}　{info.get('rarity','')}　{tag}　售 {price}")
-        if len(items) > 12:
-            lines.append(f"　……还有 {len(items) - 12} 种")
-        lines.append("")
-    lines.append("发 材料 灵材 / 丹材 / 器材 / 奇物 只看一类")
-    lines.append("直接可用的发 使用材料 <名>，其余需合成")
-    return render_text_card("材料背包", lines), None
+                            accent_lines=[f"淬体经验 +{gain_exp}"]), None
 
 
 def my_panel(plugin, player: dict):
@@ -563,7 +551,9 @@ def my_panel(plugin, player: dict):
         f"灵力：{player.get('spirit', 0)}　魔力：{player.get('mp', 0)}",
         f"总护甲：{stats['armor']}　减伤：{stats['dmg_reduce'] * 100:.0f}%　减蓝耗：{stats['mp_reduce'] * 100:.0f}%",
         f"攻击：{stats['attack']}　法强：{stats['magic']}　全元素伤害：+{stats['elem_all'] * 100:.0f}%",
-        f"体修：攻击 {stats['attack']} · 气血 {stats.get('bonus_hp', 0)} · 护甲 {stats['armor']}",
+        f"体修 Lv.{(player.get('body') or {}).get('level', 1)}："
+        f"攻击 +{(player.get('trained') or {}).get('attack', 0)} · "
+        f"气血 +{stats.get('bonus_hp', 0)} · 防御 +{(player.get('trained') or {}).get('defense', 0)}",
         "【装备】",
     ]
     for slot in ("头", "身", "裤", "鞋"):
