@@ -1,0 +1,226 @@
+{
+ "sect_buffs": {
+  "剑道宗脉": {
+   "atk_pct": 0.08,
+   "desc": "剑气凝聚，成员攻击力 +8%"
+  },
+  "玄冰护盾": {
+   "armor_flat": 25,
+   "desc": "寒冰壁垒，成员护甲 +25"
+  },
+  "圣光祝福": {
+   "dmg_reduce": 0.06,
+   "desc": "圣光庇护，成员减伤 +6%"
+  },
+  "雷霆加速": {
+   "cooldown_reduce": 0.15,
+   "desc": "雷霆之速，宗门各冷却 -15%"
+  },
+  "生命汇聚": {
+   "hp_flat": 300,
+   "desc": "生命共鸣，成员气血 +300"
+  },
+  "炼丹造化": {
+   "craft_discount": 0.2,
+   "desc": "丹炉永燃，制造装备时间 -20%"
+  },
+  "商道通天": {
+   "sell_bonus": 0.15,
+   "desc": "商财通达，出售材料 +15% 辰"
+  },
+  "灵力涌现": {
+   "spirit_pct": 0.1,
+   "desc": "灵脉共鸣，做任务灵力收益 +10%"
+  },
+  "幸运星陨": {
+   "lucky": 0.1,
+   "desc": "星陨庇佑，强化装备成功率 +10%"
+  },
+  "迷宫探路": {
+   "maze_spirit_pct": 0.12,
+   "desc": "探路先行，迷宫灵力收益 +12%"
+  }
+ },
+ "sect_quests": [
+  {
+   "name": "捐献物资",
+   "desc": "向宗门捐献 5 件任意材料。",
+   "type": "donate",
+   "require": {
+    "materials": 5
+   },
+   "reward": {
+    "contribution": 50,
+    "coins": 300
+   }
+  },
+  {
+   "name": "巡逻边境",
+   "desc": "完成 2 次做任务。",
+   "type": "quest_count",
+   "require": {
+    "quests": 2
+   },
+   "reward": {
+    "contribution": 60,
+    "spirit": 500
+   }
+  },
+  {
+   "name": "迷宫探险",
+   "desc": "在迷宫中通过 3 层。",
+   "type": "maze_floors",
+   "require": {
+    "floors": 3
+   },
+   "reward": {
+    "contribution": 100,
+    "coins": 1200
+   }
+  },
+  {
+   "name": "切磋练兵",
+   "desc": "与任意人完成 1 场切磋。",
+   "type": "pvp_count",
+   "require": {
+    "pvp": 1
+   },
+   "reward": {
+    "contribution": 70,
+    "spirit": 800
+   }
+  },
+  {
+   "name": "强化军备",
+   "desc": "对任意装备强化一次。",
+   "type": "enhance_count",
+   "require": {
+    "enhance": 1
+   },
+   "reward": {
+    "contribution": 60,
+    "coins": 500
+   }
+  },
+  {
+   "name": "淬炼体魄",
+   "desc": "完成 2 次体修。",
+   "type": "train_count",
+   "require": {
+    "train": 2
+   },
+   "reward": {
+    "contribution": 50,
+    "spirit": 600
+   }
+  },
+  {
+   "name": "积累灵力",
+   "desc": "打坐 2 次。",
+   "type": "meditate_count",
+   "require": {
+    "meditate": 2
+   },
+   "reward": {
+    "contribution": 40,
+    "spirit": 400
+   }
+  },
+  {
+   "name": "丹材采集",
+   "desc": "背包中备有 3 种丹材。",
+   "type": "has_danmat",
+   "require": {
+    "kinds": 3
+   },
+   "reward": {
+    "contribution": 60,
+    "coins": 600
+   }
+  },
+  {
+   "name": "推进主线",
+   "desc": "完成 1 条主线支线。",
+   "type": "story_quest",
+   "require": {
+    "quests": 1
+   },
+   "reward": {
+    "contribution": 80,
+    "coins": 1500
+   }
+  },
+  {
+   "name": "宗门招募",
+   "desc": "邀请 1 人加入宗门（确认后获得）。",
+   "type": "recruit",
+   "require": {
+    "members": 1
+   },
+   "reward": {
+    "contribution": 120,
+    "spirit": 1200
+   }
+  },
+  {
+   "name": "材料大奉献",
+   "desc": "向宗门捐献 15 件任意材料。",
+   "type": "donate",
+   "require": {
+    "materials": 15
+   },
+   "reward": {
+    "contribution": 150,
+    "coins": 1000
+   }
+  },
+  {
+   "name": "高阶探险",
+   "desc": "在迷宫通过 8 层（难度更高）。",
+   "type": "maze_floors",
+   "require": {
+    "floors": 8
+   },
+   "reward": {
+    "contribution": 200,
+    "coins": 3000
+   }
+  },
+  {
+   "name": "切磋三连",
+   "desc": "完成 3 场切磋。",
+   "type": "pvp_count",
+   "require": {
+    "pvp": 3
+   },
+   "reward": {
+    "contribution": 180,
+    "spirit": 2000
+   }
+  },
+  {
+   "name": "钻研技艺",
+   "desc": "完成 3 次做任务。",
+   "type": "quest_count",
+   "require": {
+    "quests": 3
+   },
+   "reward": {
+    "contribution": 100,
+    "spirit": 1500
+   }
+  },
+  {
+   "name": "淬炼巅峰",
+   "desc": "完成 4 次体修。",
+   "type": "train_count",
+   "require": {
+    "train": 4
+   },
+   "reward": {
+    "contribution": 120,
+    "coins": 1200
+   }
+  }
+ ]
+}

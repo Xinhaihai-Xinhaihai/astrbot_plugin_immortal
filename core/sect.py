@@ -64,9 +64,9 @@ class SectStore:
 
     # ---------- 变更（调用方先做校验） ----------
 
-    def create(self, name: str, leader: str, desc: str = "") -> dict:
+    def create(self, name: str, leader: str, desc: str = "", buff: str = "") -> dict:
         s = {"name": name, "leader": leader, "members": [leader],
-             "created_at": time.time(), "desc": desc}
+             "created_at": time.time(), "desc": desc, "buff": buff}
         self._sects[name] = s
         self._save()
         return s

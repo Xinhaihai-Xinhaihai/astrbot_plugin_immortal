@@ -13,7 +13,7 @@ from astrbot.api.star import Context, Star, StarTools
 from astrbot.api.message_components import At, Plain
 
 from .core.render import render_text_card
-from .core import economy, handlers, social, story
+from .core import economy, handlers, sect_system, social, story
 from .core.group import group_members
 from .core.sect import SectStore
 from .core.storage import PlayerStore
@@ -354,6 +354,7 @@ class ImmortalPlugin(Star):
         spirit_gain = random.randint(5, 15)
         new_spirit = player.get("spirit", 0) + spirit_gain
         # 打坐同时回满魔力
+        sect_system.bump_progress(self, user_id, "meditate")
         self.store.update_player(user_id, spirit=new_spirit, last_mediate=now,
                                  mp=self.book.max_mp(player.get("level", 1)))
 
@@ -521,6 +522,7 @@ class ImmortalPlugin(Star):
             user_id, spirit=new_spirit, inventory=inventory, last_quest=now
         )
 
+        sect_system.bump_progress(self, user_id, "quests")
         # 材料行
         mat_lines = []
         for m, c in got_materials.items():
@@ -755,7 +757,9 @@ class ImmortalPlugin(Star):
         if not player:
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
             return
+        sect_system.bump_progress(self, uid, "story_quests")
         yield self._reply(event, *story.do_side_quest(self, uid, player, raw or ""))
+
 
     @filter.command("切磋榜", alias={"PVP榜", "pvp榜", "斗法榜"})
     async def cmd_pvp_rank(self, event: AstrMessageEvent):
@@ -784,6 +788,31 @@ class ImmortalPlugin(Star):
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
             return
         yield self._reply(event, *social.sect_join(self, uid, raw or ""))
+
+    def sect_bump(self, uid: str, event_type: str, amount: int = 1):
+        """供 core 模块回调：记录宗门任务进度（不打扰玩家）."""
+        try:
+            sect_system.bump_progress(self, uid, event_type, amount)
+        except Exception:
+            pass
+
+    @filter.command("宗门任务", alias={"宗门日常"})
+    async def cmd_sect_quests(self, event: AstrMessageEvent):
+        """查看本宗门的加成与今日宗门任务."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *sect_system.sect_quest_view(self, uid, player))
+
+    @filter.command("完成宗门任务", alias={"领宗门任务"})
+    async def cmd_sect_quest_done(self, event: AstrMessageEvent, raw: str = ""):
+        """完成宗门任务 <名字>."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *sect_system.finish_sect_quest(self, uid, player, raw or ""))
 
     @filter.command("退出宗门", alias={"退宗", "叛出宗门"})
     async def cmd_sect_leave(self, event: AstrMessageEvent):
@@ -890,6 +919,7 @@ class ImmortalPlugin(Star):
         if not player:
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
             return
+        sect_system.bump_progress(self, uid, "enhance")
         yield self._reply(event, *economy.enhance(self, uid, player, raw or ""))
 
     @filter.command("个人面板", alias={"面板", "属性", "我的装备"})
@@ -935,6 +965,7 @@ class ImmortalPlugin(Star):
         if not player:
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
             return
+        sect_system.bump_progress(self, uid, "train")
         yield self._reply(event, *economy.body_train(self, uid, player))
 
     @filter.command("修仙排行榜", alias={"修仙榜", "修炼榜"})

@@ -160,6 +160,7 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
         for name in used:
             store.add_proficiency(user_id, name, prof_up, book.prof_max)
         state.update(floor=floor_n, gained_spirit=state.get("gained_spirit", 0) + gain)
+        plugin.sect_bump(user_id, "maze_floors")
         store.update_player(
             user_id,
             spirit=player.get("spirit", 0) + gain,

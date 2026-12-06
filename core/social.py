@@ -12,6 +12,7 @@ import time
 from .duel import ACCEPT_TIMEOUT, Duel, DuelInvite, DuelRegistry, MAX_ROUNDS
 from .render import render_text_card
 from .sect import LEAVE_COOLDOWN, NAME_MAX_LEN
+from .sect_system import SECT_BUFFS, roll_buff
 from .economy import equip_stats
 from .systems import battle_damage
 
@@ -238,6 +239,10 @@ def _settle(plugin, d: Duel) -> str:
                 l.get("level", 1) * PVP_STAKE_CAP_LEVEL)
     store.update_player(loser, spirit=max(0, l.get("spirit", 0) - stake),
                         pvp_lose=l.get("pvp_lose", 0) + 1)
+    for _pid in (d.winner, loser):
+        _bump = getattr(plugin, "sect_bump", None)
+        if callable(_bump):
+            _bump(_pid, "pvp")
     store.update_player(d.winner, spirit=w.get("spirit", 0) + stake,
                         pvp_win=w.get("pvp_win", 0) + 1)
     lines = d.log[-6:] + ["", f"胜者：{d.name_of(d.winner)}"]
@@ -276,8 +281,12 @@ def sect_create(plugin, uid: str, name: str):
         return None, f"刚退出宗门，还需 {int(left // 3600)} 小时 {int(left % 3600 // 60)} 分才能再加入或创建。"
     if sects.get(name):
         return None, f"宗门「{name}」已存在，换个名字吧。"
-    sects.create(name, uid)
-    return None, f"宗门「{name}」创立成功，你是宗主。其他群的道友也可以发 `加入宗门 {name}`。"
+    buff = roll_buff()
+    sects.create(name, uid, buff=buff)
+    desc = SECT_BUFFS[buff]["desc"]
+    return None, (f"宗门「{name}」创立成功，你是宗主。\n"
+                  f"宗门加成：【{buff}】{desc}\n"
+                  f"其他群的道友也可以发 `加入宗门 {name}`。")
 
 
 def sect_join(plugin, uid: str, name: str):
@@ -319,7 +328,10 @@ def sect_info(plugin, uid: str, name: str = ""):
     members.sort(key=lambda p: (p.get("level", 1), p.get("spirit", 0)), reverse=True)
     total_spirit = sum(p.get("spirit", 0) for p in members)
     leader = store.get_player(s["leader"]) or {}
-    lines = [f"宗主：{leader.get('nickname', s['leader'])}",
+    buff_name = s.get("buff", "")
+    buff_desc = SECT_BUFFS.get(buff_name, {}).get("desc", "（无加成）")
+    lines = [f"宗门加成：【{buff_name}】{buff_desc}",
+             f"宗主：{leader.get('nickname', s['leader'])}",
              f"人数：{len(members)}",
              f"宗门总灵力：{total_spirit}",
              "【成员】"]
