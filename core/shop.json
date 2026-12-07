@@ -285,5 +285,108 @@
    }
   }
  },
- "element_reroll_price": 50000
+ "element_reroll_price": 50000,
+ "daily_signin": {
+  "base_coins": 200,
+  "base_spirit": 100,
+  "streak_bonus_per_day": 0.1,
+  "max_streak_days": 30,
+  "streak_rewards": {
+   "3": {
+    "coins": 500,
+    "materials": {
+     "狼牙": 3
+    }
+   },
+   "7": {
+    "coins": 1500,
+    "materials": {
+     "月光石": 1
+    }
+   },
+   "14": {
+    "coins": 3800,
+    "materials": {
+     "雷角": 2
+    }
+   },
+   "30": {
+    "coins": 12000,
+    "materials": {
+     "圣光结晶": 1
+    }
+   }
+  },
+  "reset_hour": 5
+ },
+ "pvp_rank": {
+  "tiers": [
+   {
+    "name": "凡人",
+    "min": 0,
+    "color": "⚪"
+   },
+   {
+    "name": "炼气",
+    "min": 100,
+    "color": "⚪"
+   },
+   {
+    "name": "筑基",
+    "min": 300,
+    "color": "🟢"
+   },
+   {
+    "name": "金丹",
+    "min": 600,
+    "color": "🟢"
+   },
+   {
+    "name": "元婴",
+    "min": 1000,
+    "color": "🔵"
+   },
+   {
+    "name": "化神",
+    "min": 1600,
+    "color": "🔵"
+   },
+   {
+    "name": "剑意",
+    "min": 2400,
+    "color": "🟣"
+   },
+   {
+    "name": "剑心",
+    "min": 3400,
+    "color": "🟣"
+   },
+   {
+    "name": "剑魂",
+    "min": 4600,
+    "color": "🟠"
+   },
+   {
+    "name": "剑仙",
+    "min": 6000,
+    "color": "🟠"
+   },
+   {
+    "name": "剑圣",
+    "min": 8000,
+    "color": "🔴"
+   },
+   {
+    "name": "剑神",
+    "min": 11000,
+    "color": "🔴"
+   }
+  ],
+  "win_points": 30,
+  "lose_points": 15,
+  "win_points_low_vs_high": 25,
+  "lose_points_high_vs_low": 22,
+  "streak_bonus_per": 3,
+  "max_streak_bonus": 30
+ }
 }

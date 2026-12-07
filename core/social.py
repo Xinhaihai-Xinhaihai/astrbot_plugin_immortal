@@ -189,6 +189,11 @@ def duel_action(plugin, uid: str, player: dict, group_id: str, kind: str, arg: s
     stats = equip_stats(plugin.eco, player)
     atk = stats["attack"] + stats["magic"]
 
+    # 对手的护甲与免伤同样生效：1 点护甲抵 1 点伤害，再按免伤百分比结算
+    opp = plugin.store.get_player(d.other(uid)) or {}
+    opp_stats = equip_stats(plugin.eco, opp)
+    from .systems import incoming_reduced
+
     if kind == "skill":
         name = arg.strip()
         owned = player.get("skills") or {}
@@ -197,16 +202,22 @@ def duel_action(plugin, uid: str, player: dict, group_id: str, kind: str, arg: s
         sdef = book.by_name[name]
         cap = book.max_mp(player.get("level", 1))
         mp = player.get("mp", cap)
+        # 减蓝耗生效
         cost = max(1, int(sdef["mp_cost"] * (1 - stats["mp_reduce"])))
         if mp < cost:
             return None, f"魔力不够，「{name}」需要 {cost}，你现在 {mp}。"
         power = book.effective_power(name, owned[name])
-        dmg = int((power + atk) * (1 + stats["elem_all"]))
+        raw = int((power + atk) * (1 + stats["elem_all"]))
+        dmg = max(1, incoming_reduced(opp_stats, raw))
         plugin.store.update_player(uid, mp=mp - cost)
-        d.hit(uid, dmg, name)
+        label = name if dmg >= raw else f"{name}（原始 {raw}，护甲/免伤后 {dmg}）"
+        d.hit(uid, dmg, label)
     else:
         lv = player.get("level", 1)
-        d.hit(uid, int((lv * 5 + atk) * (1 + stats["elem_all"])), "普攻")
+        raw = int((lv * 5 + atk) * (1 + stats["elem_all"]))
+        dmg = max(1, incoming_reduced(opp_stats, raw))
+        label = "普攻" if dmg >= raw else f"普攻（原始 {raw}，护甲/免伤后 {dmg}）"
+        d.hit(uid, dmg, label)
 
     d.check_round_limit()
     if d.finished:
@@ -237,30 +248,69 @@ def _settle(plugin, d: Duel) -> str:
     l = store.get_player(loser) or {}
     stake = min(int(l.get("spirit", 0) * PVP_STAKE_RATE),
                 l.get("level", 1) * PVP_STAKE_CAP_LEVEL)
-    store.update_player(loser, spirit=max(0, l.get("spirit", 0) - stake),
-                        pvp_lose=l.get("pvp_lose", 0) + 1)
     for _pid in (d.winner, loser):
         _bump = getattr(plugin, "sect_bump", None)
         if callable(_bump):
             _bump(_pid, "pvp")
+
+    # 段位积分结算
+    cfg = plugin.eco.pvp_rank
+    w_pts, l_pts = w.get("pvp_points", 0), l.get("pvp_points", 0)
+    w_streak = w.get("pvp_streak", 0) + 1
+    if w_pts >= l_pts:
+        win_pts, lose_pts = cfg["win_points_low_vs_high"], cfg["lose_points_high_vs_low"]
+    else:
+        win_pts, lose_pts = cfg["win_points"], cfg["lose_points"]
+    streak_bonus = min(cfg["max_streak_bonus"], (w_streak - 1) * cfg["streak_bonus_per"])
+    win_pts += streak_bonus
+
+    store.update_player(loser, spirit=max(0, l.get("spirit", 0) - stake),
+                        pvp_lose=l.get("pvp_lose", 0) + 1,
+                        pvp_points=max(0, l_pts - lose_pts), pvp_streak=0)
     store.update_player(d.winner, spirit=w.get("spirit", 0) + stake,
-                        pvp_win=w.get("pvp_win", 0) + 1)
+                        pvp_win=w.get("pvp_win", 0) + 1,
+                        pvp_points=w_pts + win_pts, pvp_streak=w_streak)
+
+    t_old, t_new = tier_of(cfg, w_pts), tier_of(cfg, w_pts + win_pts)
     lines = d.log[-6:] + ["", f"胜者：{d.name_of(d.winner)}"]
     if stake:
         lines.append(f"夺取灵力：{stake}")
-    return render_text_card("切磋结束", lines)
+    lines.append(f"积分：{d.name_of(d.winner)} +{win_pts} → {w_pts + win_pts}　"
+                 f"{d.name_of(loser)} -{lose_pts} → {max(0, l_pts - lose_pts)}")
+    if streak_bonus:
+        lines.append(f"连胜 {w_streak} 场，额外 +{streak_bonus}")
+    if t_new != t_old:
+        lines.append(f"★ 升段！{t_old} → {t_new}")
+    return render_text_card("切磋结束", lines, accent_lines=[f"胜者：{d.name_of(d.winner)}"])
 
 
-def pvp_rank(plugin, member_ids: set[str]):
+def tier_of(cfg: dict, points: int) -> str:
+    """按积分取段位名."""
+    name = cfg["tiers"][0]["color"] + " " + cfg["tiers"][0]["name"]
+    for t in cfg["tiers"]:
+        if points >= t["min"]:
+            name = f"{t['color']} {t['name']}"
+    return name
+
+
+def pvp_rank(plugin, member_ids: set[str], global_rank: bool = False):
+    cfg = plugin.eco.pvp_rank
     players = [p for p in plugin.store.get_all_players()
-               if not p.get("_pending") and p.get("user_id") in member_ids
-               and (p.get("pvp_win", 0) + p.get("pvp_lose", 0)) > 0]
+               if not p.get("_pending")
+               and (global_rank or p.get("user_id") in member_ids)
+               and p.get("pvp_points", 0) > 0]
     if not players:
-        return None, "本群还没人切磋过。"
-    players.sort(key=lambda p: (p.get("pvp_win", 0), -p.get("pvp_lose", 0)), reverse=True)
-    lines = [f"{i + 1}. {p['nickname']} · {p.get('pvp_win', 0)} 胜 {p.get('pvp_lose', 0)} 负"
-             for i, p in enumerate(players[:10])]
-    return render_text_card("本群切磋榜", lines), None
+        return None, "还没人打过有积分的切磋。"
+    players.sort(key=lambda p: p.get("pvp_points", 0), reverse=True)
+    title = "段位榜 · 全服" if global_rank else "段位榜 · 本群"
+    lines = []
+    for i, pl in enumerate(players[:10]):
+        tier = tier_of(cfg, pl.get("pvp_points", 0))
+        streak = pl.get("pvp_streak", 0)
+        tail = f"　{streak} 连胜" if streak >= 2 else ""
+        lines.append(f"{i + 1}. {pl['nickname']} · {tier} · {pl.get('pvp_points', 0)} 分"
+                     f"（{pl.get('pvp_win', 0)}胜{pl.get('pvp_lose', 0)}负）{tail}")
+    return render_text_card(title, lines), None
 
 
 # ---------------- 宗门 ----------------

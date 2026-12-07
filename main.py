@@ -761,15 +761,18 @@ class ImmortalPlugin(Star):
         yield self._reply(event, *story.do_side_quest(self, uid, player, raw or ""))
 
 
-    @filter.command("切磋榜", alias={"PVP榜", "pvp榜", "斗法榜"})
-    async def cmd_pvp_rank(self, event: AstrMessageEvent):
-        """本群切磋胜场排行."""
-        group_id = str(event.get_group_id() or "")
-        if not group_id:
-            yield event.plain_result("切磋榜只能在群里看。")
-            return
-        img, text = social.pvp_rank(self, await group_members(self.context, group_id))
-        yield self._reply(event, img, text)
+    @filter.command("切磋榜", alias={"PVP榜", "pvp榜", "斗法榜", "段位榜"})
+    async def cmd_pvp_rank(self, event: AstrMessageEvent, raw: str = ""):
+        """切磋榜（本群）/ 切磋榜 全服."""
+        want_global = "全服" in (raw or "")
+        members: set[str] = set()
+        if not want_global:
+            gid = str(event.get_group_id() or "")
+            if not gid:
+                yield event.plain_result("私聊里发 `切磋榜 全服` 看全服榜。")
+                return
+            members = await group_members(self.context, gid)
+        yield self._reply(event, *social.pvp_rank(self, members, global_rank=want_global))
 
     @filter.command("创建宗门", alias={"开宗立派"})
     async def cmd_sect_create(self, event: AstrMessageEvent, raw: str = ""):
@@ -967,6 +970,15 @@ class ImmortalPlugin(Star):
             return
         sect_system.bump_progress(self, uid, "train")
         yield self._reply(event, *economy.body_train(self, uid, player))
+
+    @filter.command("签到", alias={"每日签到"})
+    async def cmd_signin(self, event: AstrMessageEvent):
+        """每日签到：连续签到叠加奖励，里程碑送材料."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *daily.signin(self, uid, player))
 
     @filter.command("修仙排行榜", alias={"修仙榜", "修炼榜"})
     async def cmd_ranking(self, event: AstrMessageEvent):

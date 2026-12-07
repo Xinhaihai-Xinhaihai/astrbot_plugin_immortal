@@ -40,6 +40,7 @@ class Economy:
         self.enhance_materials = shop.get("enhance_materials", {})
         self.buy_equip_mult = shop.get("buy_equip_multiplier", 3.0)
         self.body_training = shop.get("body_training", {})
+        self.signin = shop.get("daily_signin", {})
         self.equip = _load("equipment.json")["sets"]
         # 装备名 -> (件定义, 套装定义)
         self.item_by_name: dict[str, tuple[dict, dict]] = {}
