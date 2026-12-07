@@ -13,7 +13,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 1,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "粗布盔甲",
@@ -38,7 +38,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 2,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -47,8 +47,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -65,7 +65,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 1,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "见习盔甲",
@@ -90,7 +90,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 3,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -99,8 +99,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -117,7 +117,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 1,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "铁皮盔甲",
@@ -142,7 +142,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 3,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -151,8 +151,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -169,7 +169,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 1,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "新兵盔甲",
@@ -194,7 +194,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 3,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -203,8 +203,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -221,7 +221,7 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 2,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "学徒盔甲",
@@ -246,7 +246,7 @@
       "learn_level": 1,
       "armor": 1,
       "attack": 4,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -255,8 +255,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -273,7 +273,7 @@
       "learn_level": 2,
       "armor": 5,
       "attack": 3,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "精铁盔甲",
@@ -298,7 +298,7 @@
       "learn_level": 2,
       "armor": 5,
       "attack": 6,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -307,8 +307,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -325,7 +325,7 @@
       "learn_level": 2,
       "armor": 5,
       "attack": 3,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "猎风盔甲",
@@ -350,7 +350,7 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 7,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -359,8 +359,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -377,7 +377,7 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 4,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "游侠盔甲",
@@ -402,7 +402,7 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 8,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -411,8 +411,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -429,7 +429,7 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 4,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "骑士盔甲",
@@ -454,7 +454,7 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 8,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -463,8 +463,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -481,7 +481,7 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 4,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "月影盔甲",
@@ -506,7 +506,7 @@
       "learn_level": 2,
       "armor": 3,
       "attack": 9,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -515,8 +515,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -533,7 +533,7 @@
       "learn_level": 3,
       "armor": 11,
       "attack": 7,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "玄铁盔甲",
@@ -558,7 +558,7 @@
       "learn_level": 3,
       "armor": 10,
       "attack": 14,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -567,8 +567,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -585,7 +585,7 @@
       "learn_level": 3,
       "armor": 10,
       "attack": 7,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "疾风盔甲",
@@ -610,7 +610,7 @@
       "learn_level": 3,
       "armor": 9,
       "attack": 15,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -619,8 +619,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -637,7 +637,7 @@
       "learn_level": 3,
       "armor": 9,
       "attack": 8,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "霜纹盔甲",
@@ -662,7 +662,7 @@
       "learn_level": 3,
       "armor": 8,
       "attack": 17,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -671,8 +671,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -689,7 +689,7 @@
       "learn_level": 3,
       "armor": 9,
       "attack": 9,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "秘银盔甲",
@@ -714,7 +714,7 @@
       "learn_level": 3,
       "armor": 8,
       "attack": 18,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -723,8 +723,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -741,7 +741,7 @@
       "learn_level": 3,
       "armor": 8,
       "attack": 10,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "星辉盔甲",
@@ -766,7 +766,7 @@
       "learn_level": 3,
       "armor": 7,
       "attack": 20,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -775,8 +775,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -793,7 +793,7 @@
       "learn_level": 4,
       "armor": 21,
       "attack": 14,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "烈阳盔甲",
@@ -818,7 +818,7 @@
       "learn_level": 4,
       "armor": 18,
       "attack": 28,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -827,8 +827,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -845,7 +845,7 @@
       "learn_level": 4,
       "armor": 19,
       "attack": 15,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "寒月盔甲",
@@ -870,7 +870,7 @@
       "learn_level": 4,
       "armor": 17,
       "attack": 31,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -879,8 +879,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -897,7 +897,7 @@
       "learn_level": 4,
       "armor": 18,
       "attack": 17,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "雷鸣盔甲",
@@ -922,7 +922,7 @@
       "learn_level": 4,
       "armor": 16,
       "attack": 34,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -931,8 +931,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -949,7 +949,7 @@
       "learn_level": 4,
       "armor": 16,
       "attack": 18,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "青锋盔甲",
@@ -974,7 +974,7 @@
       "learn_level": 4,
       "armor": 14,
       "attack": 37,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -983,8 +983,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -1001,7 +1001,7 @@
       "learn_level": 4,
       "armor": 15,
       "attack": 20,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "暗夜盔甲",
@@ -1026,7 +1026,7 @@
       "learn_level": 4,
       "armor": 13,
       "attack": 40,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -1035,8 +1035,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -1053,7 +1053,7 @@
       "learn_level": 5,
       "armor": 36,
       "attack": 26,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "赤霄盔甲",
@@ -1078,7 +1078,7 @@
       "learn_level": 5,
       "armor": 31,
       "attack": 52,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -1087,8 +1087,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -1105,7 +1105,7 @@
       "learn_level": 5,
       "armor": 34,
       "attack": 29,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "幽冥盔甲",
@@ -1130,7 +1130,7 @@
       "learn_level": 5,
       "armor": 29,
       "attack": 58,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -1139,8 +1139,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -1157,7 +1157,7 @@
       "learn_level": 5,
       "armor": 31,
       "attack": 31,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "霜华盔甲",
@@ -1182,7 +1182,7 @@
       "learn_level": 5,
       "armor": 27,
       "attack": 63,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -1191,8 +1191,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -1209,7 +1209,7 @@
       "learn_level": 5,
       "armor": 29,
       "attack": 34,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "雷霆盔甲",
@@ -1234,7 +1234,7 @@
       "learn_level": 5,
       "armor": 25,
       "attack": 68,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -1243,8 +1243,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -1261,7 +1261,7 @@
       "learn_level": 5,
       "armor": 26,
       "attack": 36,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "玄冰盔甲",
@@ -1286,7 +1286,7 @@
       "learn_level": 5,
       "armor": 23,
       "attack": 73,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -1295,8 +1295,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -1313,7 +1313,7 @@
       "learn_level": 6,
       "armor": 57,
       "attack": 45,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "鬼泣盔甲",
@@ -1338,7 +1338,7 @@
       "learn_level": 6,
       "armor": 50,
       "attack": 91,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -1347,8 +1347,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -1365,7 +1365,7 @@
       "learn_level": 6,
       "armor": 53,
       "attack": 50,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "血饮盔甲",
@@ -1390,7 +1390,7 @@
       "learn_level": 6,
       "armor": 47,
       "attack": 100,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -1399,8 +1399,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -1417,7 +1417,7 @@
       "learn_level": 6,
       "armor": 49,
       "attack": 54,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "蚀骨盔甲",
@@ -1442,7 +1442,7 @@
       "learn_level": 6,
       "armor": 43,
       "attack": 109,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -1451,8 +1451,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -1469,7 +1469,7 @@
       "learn_level": 6,
       "armor": 46,
       "attack": 59,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "幽魂盔甲",
@@ -1494,7 +1494,7 @@
       "learn_level": 6,
       "armor": 40,
       "attack": 118,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -1503,8 +1503,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -1521,7 +1521,7 @@
       "learn_level": 6,
       "armor": 42,
       "attack": 63,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "罗刹盔甲",
@@ -1546,7 +1546,7 @@
       "learn_level": 6,
       "armor": 36,
       "attack": 127,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -1555,8 +1555,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -1573,7 +1573,7 @@
       "learn_level": 7,
       "armor": 91,
       "attack": 76,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "天罡盔甲",
@@ -1598,7 +1598,7 @@
       "learn_level": 7,
       "armor": 79,
       "attack": 153,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -1607,8 +1607,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -1625,7 +1625,7 @@
       "learn_level": 7,
       "armor": 85,
       "attack": 84,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "星辰盔甲",
@@ -1650,7 +1650,7 @@
       "learn_level": 7,
       "armor": 74,
       "attack": 168,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -1659,8 +1659,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -1677,7 +1677,7 @@
       "learn_level": 7,
       "armor": 79,
       "attack": 92,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "日月盔甲",
@@ -1702,7 +1702,7 @@
       "learn_level": 7,
       "armor": 69,
       "attack": 184,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -1711,8 +1711,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -1729,7 +1729,7 @@
       "learn_level": 7,
       "armor": 72,
       "attack": 99,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "苍穹盔甲",
@@ -1754,7 +1754,7 @@
       "learn_level": 7,
       "armor": 63,
       "attack": 199,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -1763,8 +1763,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -1781,7 +1781,7 @@
       "learn_level": 7,
       "armor": 66,
       "attack": 107,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "无极盔甲",
@@ -1806,7 +1806,7 @@
       "learn_level": 7,
       "armor": 58,
       "attack": 215,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -1815,8 +1815,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -1833,7 +1833,7 @@
       "learn_level": 8,
       "armor": 139,
       "attack": 124,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "仙灵盔甲",
@@ -1858,7 +1858,7 @@
       "learn_level": 8,
       "armor": 121,
       "attack": 249,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -1867,8 +1867,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -1885,7 +1885,7 @@
       "learn_level": 8,
       "armor": 129,
       "attack": 137,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "太虚盔甲",
@@ -1910,7 +1910,7 @@
       "learn_level": 8,
       "armor": 113,
       "attack": 274,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -1919,8 +1919,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -1937,7 +1937,7 @@
       "learn_level": 8,
       "armor": 120,
       "attack": 149,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "长生盔甲",
@@ -1962,7 +1962,7 @@
       "learn_level": 8,
       "armor": 105,
       "attack": 299,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -1971,8 +1971,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -1989,7 +1989,7 @@
       "learn_level": 8,
       "armor": 111,
       "attack": 162,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "缥缈盔甲",
@@ -2014,7 +2014,7 @@
       "learn_level": 8,
       "armor": 97,
       "attack": 324,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -2023,8 +2023,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -2041,7 +2041,7 @@
       "learn_level": 8,
       "armor": 102,
       "attack": 174,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "天音盔甲",
@@ -2066,7 +2066,7 @@
       "learn_level": 8,
       "armor": 89,
       "attack": 349,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -2075,8 +2075,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -2093,7 +2093,7 @@
       "learn_level": 9,
       "armor": 211,
       "attack": 204,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "神威盔甲",
@@ -2118,7 +2118,7 @@
       "learn_level": 9,
       "armor": 184,
       "attack": 408,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -2127,8 +2127,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -2145,7 +2145,7 @@
       "learn_level": 9,
       "armor": 197,
       "attack": 224,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "创世盔甲",
@@ -2170,7 +2170,7 @@
       "learn_level": 9,
       "armor": 172,
       "attack": 448,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -2179,8 +2179,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -2197,7 +2197,7 @@
       "learn_level": 9,
       "armor": 183,
       "attack": 244,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "永恒盔甲",
@@ -2222,7 +2222,7 @@
       "learn_level": 9,
       "armor": 160,
       "attack": 489,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -2231,8 +2231,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -2249,7 +2249,7 @@
       "learn_level": 9,
       "armor": 168,
       "attack": 265,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "混沌盔甲",
@@ -2274,7 +2274,7 @@
       "learn_level": 9,
       "armor": 147,
       "attack": 530,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -2283,8 +2283,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -2301,7 +2301,7 @@
       "learn_level": 9,
       "armor": 154,
       "attack": 285,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "大道盔甲",
@@ -2326,7 +2326,7 @@
       "learn_level": 9,
       "armor": 135,
       "attack": 571,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -2335,8 +2335,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -2355,7 +2355,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 1,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "粗布魔法袍",
@@ -2380,7 +2380,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 2,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -2389,8 +2389,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -2407,7 +2407,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 1,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "见习魔法袍",
@@ -2432,7 +2432,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 3,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -2441,8 +2441,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -2459,7 +2459,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 1,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "铁皮魔法袍",
@@ -2484,7 +2484,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 3,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -2493,8 +2493,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -2511,7 +2511,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 1,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "新兵魔法袍",
@@ -2536,7 +2536,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 3,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -2545,8 +2545,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -2563,7 +2563,7 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 2,
-      "mp_reduce": 0.025
+      "mp_reduce": 0.036
      },
      {
       "name": "学徒魔法袍",
@@ -2588,7 +2588,7 @@
       "learn_level": 1,
       "armor": 1,
       "magic": 4,
-      "dmg_reduce": 0.013
+      "dmg_reduce": 0.025
      }
     ],
     "bonus_2": {
@@ -2597,8 +2597,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.03,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +3%"
     }
@@ -2615,7 +2615,7 @@
       "learn_level": 2,
       "armor": 5,
       "magic": 3,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "精铁魔法袍",
@@ -2640,7 +2640,7 @@
       "learn_level": 2,
       "armor": 5,
       "magic": 6,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -2649,8 +2649,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -2667,7 +2667,7 @@
       "learn_level": 2,
       "armor": 5,
       "magic": 3,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "猎风魔法袍",
@@ -2692,7 +2692,7 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 7,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -2701,8 +2701,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -2719,7 +2719,7 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 4,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "游侠魔法袍",
@@ -2744,7 +2744,7 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 8,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -2753,8 +2753,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -2771,7 +2771,7 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 4,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "骑士魔法袍",
@@ -2796,7 +2796,7 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 8,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -2805,8 +2805,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -2823,7 +2823,7 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 4,
-      "mp_reduce": 0.03
+      "mp_reduce": 0.042
      },
      {
       "name": "月影魔法袍",
@@ -2848,7 +2848,7 @@
       "learn_level": 2,
       "armor": 3,
       "magic": 9,
-      "dmg_reduce": 0.016
+      "dmg_reduce": 0.03
      }
     ],
     "bonus_2": {
@@ -2857,8 +2857,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.04,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +4%"
     }
@@ -2875,7 +2875,7 @@
       "learn_level": 3,
       "armor": 11,
       "magic": 7,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "玄铁魔法袍",
@@ -2900,7 +2900,7 @@
       "learn_level": 3,
       "armor": 10,
       "magic": 14,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -2909,8 +2909,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -2927,7 +2927,7 @@
       "learn_level": 3,
       "armor": 10,
       "magic": 7,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "疾风魔法袍",
@@ -2952,7 +2952,7 @@
       "learn_level": 3,
       "armor": 9,
       "magic": 15,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -2961,8 +2961,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -2979,7 +2979,7 @@
       "learn_level": 3,
       "armor": 9,
       "magic": 8,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "霜纹魔法袍",
@@ -3004,7 +3004,7 @@
       "learn_level": 3,
       "armor": 8,
       "magic": 17,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -3013,8 +3013,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -3031,7 +3031,7 @@
       "learn_level": 3,
       "armor": 9,
       "magic": 9,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "秘银魔法袍",
@@ -3056,7 +3056,7 @@
       "learn_level": 3,
       "armor": 8,
       "magic": 18,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -3065,8 +3065,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -3083,7 +3083,7 @@
       "learn_level": 3,
       "armor": 8,
       "magic": 10,
-      "mp_reduce": 0.035
+      "mp_reduce": 0.048
      },
      {
       "name": "星辉魔法袍",
@@ -3108,7 +3108,7 @@
       "learn_level": 3,
       "armor": 7,
       "magic": 20,
-      "dmg_reduce": 0.019
+      "dmg_reduce": 0.035
      }
     ],
     "bonus_2": {
@@ -3117,8 +3117,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.05,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +5%"
     }
@@ -3135,7 +3135,7 @@
       "learn_level": 4,
       "armor": 21,
       "magic": 14,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "烈阳魔法袍",
@@ -3160,7 +3160,7 @@
       "learn_level": 4,
       "armor": 18,
       "magic": 28,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -3169,8 +3169,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -3187,7 +3187,7 @@
       "learn_level": 4,
       "armor": 19,
       "magic": 15,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "寒月魔法袍",
@@ -3212,7 +3212,7 @@
       "learn_level": 4,
       "armor": 17,
       "magic": 31,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -3221,8 +3221,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -3239,7 +3239,7 @@
       "learn_level": 4,
       "armor": 18,
       "magic": 17,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "雷鸣魔法袍",
@@ -3264,7 +3264,7 @@
       "learn_level": 4,
       "armor": 16,
       "magic": 34,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -3273,8 +3273,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -3291,7 +3291,7 @@
       "learn_level": 4,
       "armor": 16,
       "magic": 18,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "青锋魔法袍",
@@ -3316,7 +3316,7 @@
       "learn_level": 4,
       "armor": 14,
       "magic": 37,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -3325,8 +3325,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -3343,7 +3343,7 @@
       "learn_level": 4,
       "armor": 15,
       "magic": 20,
-      "mp_reduce": 0.04
+      "mp_reduce": 0.054
      },
      {
       "name": "暗夜魔法袍",
@@ -3368,7 +3368,7 @@
       "learn_level": 4,
       "armor": 13,
       "magic": 40,
-      "dmg_reduce": 0.022
+      "dmg_reduce": 0.04
      }
     ],
     "bonus_2": {
@@ -3377,8 +3377,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.06,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +6%"
     }
@@ -3395,7 +3395,7 @@
       "learn_level": 5,
       "armor": 36,
       "magic": 26,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "赤霄魔法袍",
@@ -3420,7 +3420,7 @@
       "learn_level": 5,
       "armor": 31,
       "magic": 52,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -3429,8 +3429,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -3447,7 +3447,7 @@
       "learn_level": 5,
       "armor": 34,
       "magic": 29,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "幽冥魔法袍",
@@ -3472,7 +3472,7 @@
       "learn_level": 5,
       "armor": 29,
       "magic": 58,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -3481,8 +3481,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -3499,7 +3499,7 @@
       "learn_level": 5,
       "armor": 31,
       "magic": 31,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "霜华魔法袍",
@@ -3524,7 +3524,7 @@
       "learn_level": 5,
       "armor": 27,
       "magic": 63,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -3533,8 +3533,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -3551,7 +3551,7 @@
       "learn_level": 5,
       "armor": 29,
       "magic": 34,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "雷霆魔法袍",
@@ -3576,7 +3576,7 @@
       "learn_level": 5,
       "armor": 25,
       "magic": 68,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -3585,8 +3585,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -3603,7 +3603,7 @@
       "learn_level": 5,
       "armor": 26,
       "magic": 36,
-      "mp_reduce": 0.045
+      "mp_reduce": 0.06
      },
      {
       "name": "玄冰魔法袍",
@@ -3628,7 +3628,7 @@
       "learn_level": 5,
       "armor": 23,
       "magic": 73,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.045
      }
     ],
     "bonus_2": {
@@ -3637,8 +3637,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.07,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +7%"
     }
@@ -3655,7 +3655,7 @@
       "learn_level": 6,
       "armor": 57,
       "magic": 45,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "鬼泣魔法袍",
@@ -3680,7 +3680,7 @@
       "learn_level": 6,
       "armor": 50,
       "magic": 91,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -3689,8 +3689,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -3707,7 +3707,7 @@
       "learn_level": 6,
       "armor": 53,
       "magic": 50,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "血饮魔法袍",
@@ -3732,7 +3732,7 @@
       "learn_level": 6,
       "armor": 47,
       "magic": 100,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -3741,8 +3741,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -3759,7 +3759,7 @@
       "learn_level": 6,
       "armor": 49,
       "magic": 54,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "蚀骨魔法袍",
@@ -3784,7 +3784,7 @@
       "learn_level": 6,
       "armor": 43,
       "magic": 109,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -3793,8 +3793,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -3811,7 +3811,7 @@
       "learn_level": 6,
       "armor": 46,
       "magic": 59,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "幽魂魔法袍",
@@ -3836,7 +3836,7 @@
       "learn_level": 6,
       "armor": 40,
       "magic": 118,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -3845,8 +3845,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -3863,7 +3863,7 @@
       "learn_level": 6,
       "armor": 42,
       "magic": 63,
-      "mp_reduce": 0.05
+      "mp_reduce": 0.066
      },
      {
       "name": "罗刹魔法袍",
@@ -3888,7 +3888,7 @@
       "learn_level": 6,
       "armor": 36,
       "magic": 127,
-      "dmg_reduce": 0.028
+      "dmg_reduce": 0.05
      }
     ],
     "bonus_2": {
@@ -3897,8 +3897,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.08,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +8%"
     }
@@ -3915,7 +3915,7 @@
       "learn_level": 7,
       "armor": 91,
       "magic": 76,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "天罡魔法袍",
@@ -3940,7 +3940,7 @@
       "learn_level": 7,
       "armor": 79,
       "magic": 153,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -3949,8 +3949,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -3967,7 +3967,7 @@
       "learn_level": 7,
       "armor": 85,
       "magic": 84,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "星辰魔法袍",
@@ -3992,7 +3992,7 @@
       "learn_level": 7,
       "armor": 74,
       "magic": 168,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -4001,8 +4001,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -4019,7 +4019,7 @@
       "learn_level": 7,
       "armor": 79,
       "magic": 92,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "日月魔法袍",
@@ -4044,7 +4044,7 @@
       "learn_level": 7,
       "armor": 69,
       "magic": 184,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -4053,8 +4053,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -4071,7 +4071,7 @@
       "learn_level": 7,
       "armor": 72,
       "magic": 99,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "苍穹魔法袍",
@@ -4096,7 +4096,7 @@
       "learn_level": 7,
       "armor": 63,
       "magic": 199,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -4105,8 +4105,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -4123,7 +4123,7 @@
       "learn_level": 7,
       "armor": 66,
       "magic": 107,
-      "mp_reduce": 0.055
+      "mp_reduce": 0.072
      },
      {
       "name": "无极魔法袍",
@@ -4148,7 +4148,7 @@
       "learn_level": 7,
       "armor": 58,
       "magic": 215,
-      "dmg_reduce": 0.031
+      "dmg_reduce": 0.055
      }
     ],
     "bonus_2": {
@@ -4157,8 +4157,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.09,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +9%"
     }
@@ -4175,7 +4175,7 @@
       "learn_level": 8,
       "armor": 139,
       "magic": 124,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "仙灵魔法袍",
@@ -4200,7 +4200,7 @@
       "learn_level": 8,
       "armor": 121,
       "magic": 249,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -4209,8 +4209,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -4227,7 +4227,7 @@
       "learn_level": 8,
       "armor": 129,
       "magic": 137,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "太虚魔法袍",
@@ -4252,7 +4252,7 @@
       "learn_level": 8,
       "armor": 113,
       "magic": 274,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -4261,8 +4261,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -4279,7 +4279,7 @@
       "learn_level": 8,
       "armor": 120,
       "magic": 149,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "长生魔法袍",
@@ -4304,7 +4304,7 @@
       "learn_level": 8,
       "armor": 105,
       "magic": 299,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -4313,8 +4313,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -4331,7 +4331,7 @@
       "learn_level": 8,
       "armor": 111,
       "magic": 162,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "缥缈魔法袍",
@@ -4356,7 +4356,7 @@
       "learn_level": 8,
       "armor": 97,
       "magic": 324,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -4365,8 +4365,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -4383,7 +4383,7 @@
       "learn_level": 8,
       "armor": 102,
       "magic": 174,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.078
      },
      {
       "name": "天音魔法袍",
@@ -4408,7 +4408,7 @@
       "learn_level": 8,
       "armor": 89,
       "magic": 349,
-      "dmg_reduce": 0.034
+      "dmg_reduce": 0.06
      }
     ],
     "bonus_2": {
@@ -4417,8 +4417,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.1,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +10%"
     }
@@ -4435,7 +4435,7 @@
       "learn_level": 9,
       "armor": 211,
       "magic": 204,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "神威魔法袍",
@@ -4460,7 +4460,7 @@
       "learn_level": 9,
       "armor": 184,
       "magic": 408,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -4469,8 +4469,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -4487,7 +4487,7 @@
       "learn_level": 9,
       "armor": 197,
       "magic": 224,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "创世魔法袍",
@@ -4512,7 +4512,7 @@
       "learn_level": 9,
       "armor": 172,
       "magic": 448,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -4521,8 +4521,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -4539,7 +4539,7 @@
       "learn_level": 9,
       "armor": 183,
       "magic": 244,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "永恒魔法袍",
@@ -4564,7 +4564,7 @@
       "learn_level": 9,
       "armor": 160,
       "magic": 489,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -4573,8 +4573,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -4591,7 +4591,7 @@
       "learn_level": 9,
       "armor": 168,
       "magic": 265,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "混沌魔法袍",
@@ -4616,7 +4616,7 @@
       "learn_level": 9,
       "armor": 147,
       "magic": 530,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -4625,8 +4625,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
@@ -4643,7 +4643,7 @@
       "learn_level": 9,
       "armor": 154,
       "magic": 285,
-      "mp_reduce": 0.065
+      "mp_reduce": 0.084
      },
      {
       "name": "大道魔法袍",
@@ -4668,7 +4668,7 @@
       "learn_level": 9,
       "armor": 135,
       "magic": 571,
-      "dmg_reduce": 0.037
+      "dmg_reduce": 0.065
      }
     ],
     "bonus_2": {
@@ -4677,8 +4677,8 @@
     },
     "bonus_4": {
      "pct": 0.06,
-     "mp_reduce": 0.05,
-     "dmg_reduce": 0.05,
+     "mp_reduce": 0.06,
+     "dmg_reduce": 0.06,
      "elem_all": 0.11,
      "desc": "全身属性再 +6%，蓝耗 -5%，受伤 -5%，全元素伤害 +11%"
     }
