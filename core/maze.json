@@ -33,7 +33,8 @@
     "常见",
     "少见"
    ],
-   "coins": 15
+   "coins": 15,
+   "monster_power": 35
   },
   {
    "floor": 2,
@@ -48,7 +49,8 @@
     "常见",
     "少见"
    ],
-   "coins": 21
+   "coins": 21,
+   "monster_power": 38
   },
   {
    "floor": 3,
@@ -63,7 +65,8 @@
     "常见",
     "少见"
    ],
-   "coins": 27
+   "coins": 27,
+   "monster_power": 41
   },
   {
    "floor": 4,
@@ -78,7 +81,8 @@
     "常见",
     "少见"
    ],
-   "coins": 33
+   "coins": 33,
+   "monster_power": 48
   },
   {
    "floor": 5,
@@ -93,7 +97,8 @@
     "常见",
     "少见"
    ],
-   "coins": 39
+   "coins": 39,
+   "monster_power": 48
   },
   {
    "floor": 6,
@@ -108,7 +113,8 @@
     "常见",
     "少见"
    ],
-   "coins": 46
+   "coins": 46,
+   "monster_power": 52
   },
   {
    "floor": 7,
@@ -123,7 +129,8 @@
     "常见",
     "少见"
    ],
-   "coins": 52
+   "coins": 52,
+   "monster_power": 56
   },
   {
    "floor": 8,
@@ -138,7 +145,8 @@
     "常见",
     "少见"
    ],
-   "coins": 59
+   "coins": 59,
+   "monster_power": 60
   },
   {
    "floor": 9,
@@ -153,7 +161,8 @@
     "常见",
     "少见"
    ],
-   "coins": 66
+   "coins": 66,
+   "monster_power": 65
   },
   {
    "floor": 10,
@@ -168,7 +177,8 @@
     "常见",
     "少见"
    ],
-   "coins": 73
+   "coins": 73,
+   "monster_power": 69
   },
   {
    "floor": 11,
@@ -183,7 +193,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 80
+   "coins": 80,
+   "monster_power": 61
   },
   {
    "floor": 12,
@@ -198,7 +209,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 88
+   "coins": 88,
+   "monster_power": 61
   },
   {
    "floor": 13,
@@ -213,7 +225,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 96
+   "coins": 96,
+   "monster_power": 61
   },
   {
    "floor": 14,
@@ -228,7 +241,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 104
+   "coins": 104,
+   "monster_power": 61
   },
   {
    "floor": 15,
@@ -243,7 +257,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 112
+   "coins": 112,
+   "monster_power": 61
   },
   {
    "floor": 16,
@@ -258,7 +273,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 121
+   "coins": 121,
+   "monster_power": 66
   },
   {
    "floor": 17,
@@ -273,7 +289,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 130
+   "coins": 130,
+   "monster_power": 72
   },
   {
    "floor": 18,
@@ -288,7 +305,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 140
+   "coins": 140,
+   "monster_power": 77
   },
   {
    "floor": 19,
@@ -303,7 +321,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 150
+   "coins": 150,
+   "monster_power": 82
   },
   {
    "floor": 20,
@@ -318,7 +337,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 161
+   "coins": 161,
+   "monster_power": 88
   },
   {
    "floor": 21,
@@ -333,7 +353,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 172
+   "coins": 172,
+   "monster_power": 74
   },
   {
    "floor": 22,
@@ -348,7 +369,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 184
+   "coins": 184,
+   "monster_power": 74
   },
   {
    "floor": 23,
@@ -363,7 +385,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 196
+   "coins": 196,
+   "monster_power": 74
   },
   {
    "floor": 24,
@@ -378,7 +401,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 209
+   "coins": 209,
+   "monster_power": 74
   },
   {
    "floor": 25,
@@ -393,7 +417,8 @@
     "少见",
     "稀有"
    ],
-   "coins": 223
+   "coins": 223,
+   "monster_power": 74
   },
   {
    "floor": 26,
@@ -408,7 +433,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 238
+   "coins": 238,
+   "monster_power": 81
   },
   {
    "floor": 27,
@@ -423,7 +449,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 254
+   "coins": 254,
+   "monster_power": 87
   },
   {
    "floor": 28,
@@ -438,7 +465,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 271
+   "coins": 271,
+   "monster_power": 94
   },
   {
    "floor": 29,
@@ -453,7 +481,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 289
+   "coins": 289,
+   "monster_power": 100
   },
   {
    "floor": 30,
@@ -468,7 +497,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 308
+   "coins": 308,
+   "monster_power": 107
   },
   {
    "floor": 31,
@@ -483,7 +513,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 329
+   "coins": 329,
+   "monster_power": 88
   },
   {
    "floor": 32,
@@ -498,7 +529,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 351
+   "coins": 351,
+   "monster_power": 88
   },
   {
    "floor": 33,
@@ -513,7 +545,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 376
+   "coins": 376,
+   "monster_power": 88
   },
   {
    "floor": 34,
@@ -528,7 +561,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 402
+   "coins": 402,
+   "monster_power": 88
   },
   {
    "floor": 35,
@@ -543,7 +577,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 430
+   "coins": 430,
+   "monster_power": 88
   },
   {
    "floor": 36,
@@ -558,7 +593,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 461
+   "coins": 461,
+   "monster_power": 95
   },
   {
    "floor": 37,
@@ -573,7 +609,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 494
+   "coins": 494,
+   "monster_power": 103
   },
   {
    "floor": 38,
@@ -588,7 +625,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 530
+   "coins": 530,
+   "monster_power": 110
   },
   {
    "floor": 39,
@@ -603,7 +641,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 569
+   "coins": 569,
+   "monster_power": 118
   },
   {
    "floor": 40,
@@ -618,7 +657,8 @@
     "稀有",
     "史诗"
    ],
-   "coins": 611
+   "coins": 611,
+   "monster_power": 126
   },
   {
    "floor": 41,
@@ -633,7 +673,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 657
+   "coins": 657,
+   "monster_power": 133
   },
   {
    "floor": 42,
@@ -648,7 +689,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 707
+   "coins": 707,
+   "monster_power": 141
   },
   {
    "floor": 43,
@@ -663,7 +705,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 762
+   "coins": 762,
+   "monster_power": 101
   },
   {
    "floor": 44,
@@ -678,7 +721,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 822
+   "coins": 822,
+   "monster_power": 101
   },
   {
    "floor": 45,
@@ -693,7 +737,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 887
+   "coins": 887,
+   "monster_power": 101
   },
   {
    "floor": 46,
@@ -708,7 +753,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 958
+   "coins": 958,
+   "monster_power": 101
   },
   {
    "floor": 47,
@@ -723,7 +769,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1036
+   "coins": 1036,
+   "monster_power": 101
   },
   {
    "floor": 48,
@@ -738,7 +785,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1121
+   "coins": 1121,
+   "monster_power": 101
   },
   {
    "floor": 49,
@@ -753,7 +801,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1215
+   "coins": 1215,
+   "monster_power": 101
   },
   {
    "floor": 50,
@@ -768,7 +817,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1317
+   "coins": 1317,
+   "monster_power": 101
   },
   {
    "floor": 51,
@@ -783,7 +833,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1428
+   "coins": 1428,
+   "monster_power": 109
   },
   {
    "floor": 52,
@@ -798,7 +849,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1551
+   "coins": 1551,
+   "monster_power": 118
   },
   {
    "floor": 53,
@@ -813,7 +865,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1685
+   "coins": 1685,
+   "monster_power": 127
   },
   {
    "floor": 54,
@@ -828,7 +881,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1832
+   "coins": 1832,
+   "monster_power": 136
   },
   {
    "floor": 55,
@@ -843,7 +897,8 @@
     "史诗",
     "传说"
    ],
-   "coins": 1993
+   "coins": 1993,
+   "monster_power": 144
   },
   {
    "floor": 56,
@@ -858,7 +913,8 @@
     "传说",
     "神话"
    ],
-   "coins": 2170
+   "coins": 2170,
+   "monster_power": 114
   },
   {
    "floor": 57,
@@ -873,7 +929,8 @@
     "传说",
     "神话"
    ],
-   "coins": 2364
+   "coins": 2364,
+   "monster_power": 114
   },
   {
    "floor": 58,
@@ -888,7 +945,8 @@
     "传说",
     "神话"
    ],
-   "coins": 2577
+   "coins": 2577,
+   "monster_power": 114
   },
   {
    "floor": 59,
@@ -903,7 +961,8 @@
     "传说",
     "神话"
    ],
-   "coins": 2811
+   "coins": 2811,
+   "monster_power": 114
   },
   {
    "floor": 60,
@@ -918,7 +977,8 @@
     "传说",
     "神话"
    ],
-   "coins": 3068
+   "coins": 3068,
+   "monster_power": 114
   },
   {
    "floor": 61,
@@ -933,7 +993,8 @@
     "传说",
     "神话"
    ],
-   "coins": 3349
+   "coins": 3349,
+   "monster_power": 124
   },
   {
    "floor": 62,
@@ -948,7 +1009,8 @@
     "传说",
     "神话"
    ],
-   "coins": 3659
+   "coins": 3659,
+   "monster_power": 134
   },
   {
    "floor": 63,
@@ -963,7 +1025,8 @@
     "传说",
     "神话"
    ],
-   "coins": 3999
+   "coins": 3999,
+   "monster_power": 144
   },
   {
    "floor": 64,
@@ -978,7 +1041,8 @@
     "传说",
     "神话"
    ],
-   "coins": 4372
+   "coins": 4372,
+   "monster_power": 153
   },
   {
    "floor": 65,
@@ -993,7 +1057,8 @@
     "传说",
     "神话"
    ],
-   "coins": 4782
+   "coins": 4782,
+   "monster_power": 163
   },
   {
    "floor": 66,
@@ -1008,7 +1073,8 @@
     "传说",
     "神话"
    ],
-   "coins": 5233
+   "coins": 5233,
+   "monster_power": 173
   },
   {
    "floor": 67,
@@ -1023,7 +1089,8 @@
     "传说",
     "神话"
    ],
-   "coins": 5729
+   "coins": 5729,
+   "monster_power": 183
   },
   {
    "floor": 68,
@@ -1038,7 +1105,8 @@
     "传说",
     "神话"
    ],
-   "coins": 6273
+   "coins": 6273,
+   "monster_power": 127
   },
   {
    "floor": 69,
@@ -1053,7 +1121,8 @@
     "传说",
     "神话"
    ],
-   "coins": 6871
+   "coins": 6871,
+   "monster_power": 127
   },
   {
    "floor": 70,
@@ -1068,7 +1137,8 @@
     "传说",
     "神话"
    ],
-   "coins": 7529
+   "coins": 7529,
+   "monster_power": 127
   },
   {
    "floor": 71,
@@ -1083,7 +1153,8 @@
     "神话",
     "神域"
    ],
-   "coins": 8252
+   "coins": 8252,
+   "monster_power": 127
   },
   {
    "floor": 72,
@@ -1098,7 +1169,8 @@
     "神话",
     "神域"
    ],
-   "coins": 9047
+   "coins": 9047,
+   "monster_power": 127
   },
   {
    "floor": 73,
@@ -1113,7 +1185,8 @@
     "神话",
     "神域"
    ],
-   "coins": 9920
+   "coins": 9920,
+   "monster_power": 127
   },
   {
    "floor": 74,
@@ -1128,7 +1201,8 @@
     "神话",
     "神域"
    ],
-   "coins": 10881
+   "coins": 10881,
+   "monster_power": 127
   },
   {
    "floor": 75,
@@ -1143,7 +1217,8 @@
     "神话",
     "神域"
    ],
-   "coins": 11937
+   "coins": 11937,
+   "monster_power": 127
   },
   {
    "floor": 76,
@@ -1158,7 +1233,8 @@
     "神话",
     "神域"
    ],
-   "coins": 13098
+   "coins": 13098,
+   "monster_power": 138
   },
   {
    "floor": 77,
@@ -1173,7 +1249,8 @@
     "神话",
     "神域"
    ],
-   "coins": 14375
+   "coins": 14375,
+   "monster_power": 149
   },
   {
    "floor": 78,
@@ -1188,7 +1265,8 @@
     "神话",
     "神域"
    ],
-   "coins": 15779
+   "coins": 15779,
+   "monster_power": 160
   },
   {
    "floor": 79,
@@ -1203,7 +1281,8 @@
     "神话",
     "神域"
    ],
-   "coins": 17323
+   "coins": 17323,
+   "monster_power": 171
   },
   {
    "floor": 80,
@@ -1218,7 +1297,8 @@
     "神话",
     "神域"
    ],
-   "coins": 19021
+   "coins": 19021,
+   "monster_power": 182
   },
   {
    "floor": 81,
@@ -1233,7 +1313,8 @@
     "神话",
     "神域"
    ],
-   "coins": 20889
+   "coins": 20889,
+   "monster_power": 140
   },
   {
    "floor": 82,
@@ -1248,7 +1329,8 @@
     "神话",
     "神域"
    ],
-   "coins": 22942
+   "coins": 22942,
+   "monster_power": 140
   },
   {
    "floor": 83,
@@ -1263,7 +1345,8 @@
     "神话",
     "神域"
    ],
-   "coins": 25200
+   "coins": 25200,
+   "monster_power": 140
   },
   {
    "floor": 84,
@@ -1278,7 +1361,8 @@
     "神话",
     "神域"
    ],
-   "coins": 27684
+   "coins": 27684,
+   "monster_power": 140
   },
   {
    "floor": 85,
@@ -1293,7 +1377,8 @@
     "神话",
     "神域"
    ],
-   "coins": 30415
+   "coins": 30415,
+   "monster_power": 140
   },
   {
    "floor": 86,
@@ -1308,7 +1393,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 33419
+   "coins": 33419,
+   "monster_power": 152
   },
   {
    "floor": 87,
@@ -1323,7 +1409,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 36723
+   "coins": 36723,
+   "monster_power": 165
   },
   {
    "floor": 88,
@@ -1338,7 +1425,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 40357
+   "coins": 40357,
+   "monster_power": 177
   },
   {
    "floor": 89,
@@ -1353,7 +1441,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 44354
+   "coins": 44354,
+   "monster_power": 189
   },
   {
    "floor": 90,
@@ -1368,7 +1457,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 48750
+   "coins": 48750,
+   "monster_power": 201
   },
   {
    "floor": 91,
@@ -1383,7 +1473,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 53585
+   "coins": 53585,
+   "monster_power": 213
   },
   {
    "floor": 92,
@@ -1398,7 +1489,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 58903
+   "coins": 58903,
+   "monster_power": 225
   },
   {
    "floor": 93,
@@ -1413,7 +1505,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 64752
+   "coins": 64752,
+   "monster_power": 238
   },
   {
    "floor": 94,
@@ -1428,7 +1521,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 71186
+   "coins": 71186,
+   "monster_power": 250
   },
   {
    "floor": 95,
@@ -1443,7 +1537,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 78262
+   "coins": 78262,
+   "monster_power": 262
   },
   {
    "floor": 96,
@@ -1458,7 +1553,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 86046
+   "coins": 86046,
+   "monster_power": 274
   },
   {
    "floor": 97,
@@ -1473,7 +1569,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 94608
+   "coins": 94608,
+   "monster_power": 286
   },
   {
    "floor": 98,
@@ -1488,7 +1585,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 104025
+   "coins": 104025,
+   "monster_power": 298
   },
   {
    "floor": 99,
@@ -1503,7 +1601,8 @@
     "神域",
     "圣域"
    ],
-   "coins": 114384
+   "coins": 114384,
+   "monster_power": 311
   },
   {
    "floor": 100,
@@ -1518,7 +1617,8 @@
     "圣域",
     "彼岸"
    ],
-   "coins": 125778
+   "coins": 125778,
+   "monster_power": 950
   }
  ],
  "battle": {
@@ -1526,5 +1626,6 @@
   "normal_attack_per_level": 5
  },
  "level10_boost": 2.0,
- "level10_reward_boost": 2.0
+ "level10_reward_boost": 2.0,
+ "max_floor": 100
 }
