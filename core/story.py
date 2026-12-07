@@ -43,6 +43,14 @@ def story_view(plugin, player: dict):
              f"本章奖励：{ch['reward']['coins']} 辰 + {ch['reward']['spirit']} 灵力 + "
              f"{ch['reward']['material_kinds']} 种{ch['reward']['rarity']}材料",
              f"支线难度：{int(ch['reward']['success_rate'] * 100)}%（等级越高越稳）",
+             "额外奖励：" + "、".join(
+                 ([f"强化材料{'/'.join(ch['reward']['extra']['enhance'].keys())}"]
+                  if ch['reward'].get('extra', {}).get('enhance') else [])
+                 + ([f"药水{'/'.join(ch['reward']['extra']['potions'].keys())}"]
+                    if ch['reward'].get('extra', {}).get('potions') else [])
+                 + ([f"{ch['reward']['extra']['equip']}级整件装备"]
+                    if ch['reward'].get('extra', {}).get('equip') else [])
+             ),
              "【支线】"]
     for q in ch["side_quests"]:
         mark = "✓" if q["id"] in done else "·"
@@ -107,18 +115,48 @@ def do_side_quest(plugin, uid: str, player: dict, name: str):
     for m, n in drops.items():
         inv[m] = inv.get(m, 0) + n
 
-    plugin.store.update_player(
-        uid, story={"chapter": prog["chapter"], "done": done},
+    # 额外奖励：强化材料 + 药水 + 关键章节送装备
+    extra = rw.get("extra") or {}
+    got_enh = dict(extra.get("enhance") or {})
+    got_potion = dict(extra.get("potions") or {})
+    for name, n in {**got_enh, **got_potion}.items():
+        inv[name] = inv.get(name, 0) + n
+
+    equip_name = None
+    eq_lv = extra.get("equip")
+    if eq_lv:
+        # 送本职业该等级第 1 套的「身」部位（护甲最高的那件）
+        sets = plugin.eco.set_of(player["char_class"], int(eq_lv))
+        if sets:
+            body = next((p for p in sets[0]["parts"] if p["slot"] == "身"), None)
+            if body:
+                equip_name = body["name"]
+
+    update = dict(
+        story={"chapter": prog["chapter"], "done": done},
         coins=player.get("coins", 0) + coins,
         spirit=player.get("spirit", 0) + spirit,
         inventory=inv, last_side_quest=time.time(),
     )
+    if equip_name:
+        worn = dict(player.get("equipped") or {})
+        worn["身"] = {"name": equip_name, "plus": 0}
+        update["equipped"] = worn
+    plugin.store.update_player(uid, **update)
 
     lines = [f"完成支线：{q['name']}", f"难度判定：{int(rate * 100)}%（成功）",
              f"获得辰：+{coins}", f"获得灵力：+{spirit}"]
     if drops:
         lines.append("【获得材料】")
         lines += [f"　· {m} ×{n}" for m, n in drops.items()]
+    if got_enh:
+        lines.append("【强化材料】")
+        lines += [f"　· {m} ×{n}" for m, n in got_enh.items()]
+    if got_potion:
+        lines.append("【药水】")
+        lines += [f"　· {m} ×{n}" for m, n in got_potion.items()]
+    if equip_name:
+        lines.append(f"【装备】{equip_name}（已自动穿上）")
     if chapter_done >= NEED_PER_CHAPTER and prog["chapter"] < len(CHAPTERS):
         plugin.store.update_player(uid, story={"chapter": prog["chapter"] + 1, "done": done})
         nxt = CHAPTERS[prog["chapter"]]

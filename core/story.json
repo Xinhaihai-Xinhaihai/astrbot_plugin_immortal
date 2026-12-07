@@ -36,9 +36,18 @@
     "coins": 1000,
     "spirit": 800,
     "rarity": "常见",
-    "material_kinds": 2,
+    "material_kinds": 3,
     "success_rate": 0.95,
-    "need_slots": 1
+    "need_slots": 1,
+    "extra": {
+     "enhance": {
+      "精炼石": 2
+     },
+     "potions": {
+      "回灵散": 2
+     },
+     "equip": null
+    }
    }
   },
   {
@@ -76,9 +85,19 @@
     "coins": 3000,
     "spirit": 2500,
     "rarity": "少见",
-    "material_kinds": 3,
+    "material_kinds": 4,
     "success_rate": 0.9,
-    "need_slots": 1
+    "need_slots": 1,
+    "extra": {
+     "enhance": {
+      "精炼石": 3
+     },
+     "potions": {
+      "回灵散": 3,
+      "回魔水": 2
+     },
+     "equip": null
+    }
    }
   },
   {
@@ -116,9 +135,19 @@
     "coins": 9000,
     "spirit": 8000,
     "rarity": "稀有",
-    "material_kinds": 3,
+    "material_kinds": 4,
     "success_rate": 0.85,
-    "need_slots": 1
+    "need_slots": 1,
+    "extra": {
+     "enhance": {
+      "精炼石": 4,
+      "幸运符": 1
+     },
+     "potions": {
+      "聚灵丹": 2
+     },
+     "equip": "3"
+    }
    }
   },
   {
@@ -156,9 +185,20 @@
     "coins": 25000,
     "spirit": 25000,
     "rarity": "史诗",
-    "material_kinds": 4,
+    "material_kinds": 5,
     "success_rate": 0.78,
-    "need_slots": 2
+    "need_slots": 2,
+    "extra": {
+     "enhance": {
+      "精炼石": 5,
+      "幸运符": 2
+     },
+     "potions": {
+      "聚灵丹": 3,
+      "清心露": 2
+     },
+     "equip": null
+    }
    }
   },
   {
@@ -196,9 +236,19 @@
     "coins": 70000,
     "spirit": 80000,
     "rarity": "传说",
-    "material_kinds": 4,
+    "material_kinds": 5,
     "success_rate": 0.7,
-    "need_slots": 2
+    "need_slots": 2,
+    "extra": {
+     "enhance": {
+      "精炼石": 6,
+      "星尘砂": 1
+     },
+     "potions": {
+      "凝神露": 2
+     },
+     "equip": "5"
+    }
    }
   },
   {
@@ -236,9 +286,21 @@
     "coins": 200000,
     "spirit": 250000,
     "rarity": "神话",
-    "material_kinds": 5,
+    "material_kinds": 6,
     "success_rate": 0.62,
-    "need_slots": 2
+    "need_slots": 2,
+    "extra": {
+     "enhance": {
+      "精炼石": 8,
+      "星尘砂": 2,
+      "幸运符": 3
+     },
+     "potions": {
+      "凝神露": 3,
+      "破障丹": 2
+     },
+     "equip": null
+    }
    }
   },
   {
@@ -276,9 +338,19 @@
     "coins": 600000,
     "spirit": 800000,
     "rarity": "神域",
-    "material_kinds": 5,
+    "material_kinds": 6,
     "success_rate": 0.54,
-    "need_slots": 3
+    "need_slots": 3,
+    "extra": {
+     "enhance": {
+      "星尘砂": 3,
+      "幸运符": 4
+     },
+     "potions": {
+      "破障丹": 3
+     },
+     "equip": "7"
+    }
    }
   },
   {
@@ -316,9 +388,19 @@
     "coins": 1800000,
     "spirit": 2500000,
     "rarity": "圣域",
-    "material_kinds": 6,
+    "material_kinds": 7,
     "success_rate": 0.46,
-    "need_slots": 3
+    "need_slots": 3,
+    "extra": {
+     "enhance": {
+      "星尘砂": 5,
+      "幸运符": 6
+     },
+     "potions": {
+      "九转还魂丹": 2
+     },
+     "equip": null
+    }
    }
   },
   {
@@ -356,9 +438,19 @@
     "coins": 5000000,
     "spirit": 8000000,
     "rarity": "彼岸",
-    "material_kinds": 6,
+    "material_kinds": 7,
     "success_rate": 0.38,
-    "need_slots": 3
+    "need_slots": 3,
+    "extra": {
+     "enhance": {
+      "星尘砂": 8,
+      "幸运符": 8
+     },
+     "potions": {
+      "九转还魂丹": 3
+     },
+     "equip": "9"
+    }
    }
   },
   {
@@ -396,9 +488,19 @@
     "coins": 15000000,
     "spirit": 25000000,
     "rarity": "彼岸",
-    "material_kinds": 8,
+    "material_kinds": 9,
     "success_rate": 0.3,
-    "need_slots": 3
+    "need_slots": 3,
+    "extra": {
+     "enhance": {
+      "星尘砂": 12,
+      "幸运符": 12
+     },
+     "potions": {
+      "九转还魂丹": 5
+     },
+     "equip": "9"
+    }
    }
   }
  ],
