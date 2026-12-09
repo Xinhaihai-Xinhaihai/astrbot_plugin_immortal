@@ -310,6 +310,7 @@ class ImmortalPlugin(Star):
             "　使用材料 <名>　　　　　｜直接服用灵材（每样有冷却与次数）",
             "",
             "【NPC】",
+            "　珍宝阁 / 购买 <名> ｜ 旭无极的高级材料（传说以上）与突破强化道具",
             "　药剂铺 / 购买 <药>　　　｜米灵的药水（普通~传说五档品质）",
             "　杂货铺 / 购买杂货 <名>　｜伍珉贤的常规材料（五档品质都有）",
             "　铁匠铺　　　　　　　　　｜本职业全等级套装一览",
@@ -1010,6 +1011,24 @@ class ImmortalPlugin(Star):
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
             return
         yield self._reply(event, *economy.my_panel(self, player))
+
+    @filter.command("珍宝阁", alias={"旭无极", "珍宝"})
+    async def cmd_pavilion(self, event: AstrMessageEvent):
+        """旭无极的珍宝阁：高级材料/突破/强化道具."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.xuji_pavilion(self, player))
+
+    @filter.command("购买", alias={"买"})
+    async def cmd_pavilion_buy(self, event: AstrMessageEvent, raw: str = ""):
+        """珍宝阁购买：购买 <物品名> [数量]."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.buy_pavilion_item(self, uid, player, raw or ""))
 
     @filter.command("商城", alias={"万宝商城", "总店"})
     async def cmd_mall(self, event: AstrMessageEvent):

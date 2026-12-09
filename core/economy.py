@@ -29,7 +29,7 @@ class Economy:
         self.potion_by_name = {p["name"]: p for p in self.potions}
         # JSON 的 dict 键会变成字符串，统一转成 int 方便按等级取
         craft = shop["craft"]
-        self.goods = dict(shop.get("goods", {})).items()  # [(名, {price,quality})]
+        self.goods = list(shop.get("goods", {}).items())  # [(名, {price,quality})]
         self.craft = {
             "rarity_by_level": {int(k): v for k, v in craft["rarity_by_level"].items()},
             "minutes_by_level": {int(k): v for k, v in craft["minutes_by_level"].items()},
@@ -39,6 +39,7 @@ class Economy:
         self.enhance = shop["enhance"]
         self.enhance_materials = shop.get("enhance_materials", {})
         self.breakthrough_materials = shop.get("breakthrough_materials", {})
+        self.xu_pavilion = shop.get("xu_pavilion", {})
         self.buy_equip_mult = shop.get("buy_equip_multiplier", 3.0)
         self.body_training = shop.get("body_training", {})
         self.signin = shop.get("daily_signin", {})
@@ -380,7 +381,7 @@ def general_store(plugin, player: dict):
     lines = [f"当前辰：{player.get('coins', 0)}", "【伍珉贤 · 杂货铺】"]
     order = ["常见","少见","稀有","史诗","传说","神话","神域","圣域","彼岸"]
     for q in order:
-        group = [(n, i) for n, i in eco.goods.items() if i.get("quality") == q]
+        group = [(n, i) for n, i in eco.goods if i.get("quality") == q]
         if not group:
             continue
         lines.append(f"—— {q} ——")
@@ -403,7 +404,7 @@ def buy_goods(plugin, uid: str, player: dict, raw: str):
     info = dict(eco.goods).get(name)
     if not info:
         return None, f"杂货铺没有「{name}」，发 `杂货铺` 看看。"
-    price = info["price"] if isinstance(info, dict) else info
+    price = price_info["price"]
     total = price * cnt
     coins = player.get("coins", 0)
     if coins < total:
@@ -669,6 +670,61 @@ def body_train(plugin, uid: str, player: dict):
                                 accent_lines=[f"★ 连升 {len(leveled)} 级 → Lv.{state['level']}"]), None
     return render_text_card("锻炼 · 淬体", lines,
                             accent_lines=[f"炼体经验 +{gain_exp}"]), None
+
+
+def xuji_pavilion(plugin, player: dict):
+    """旭无极 · 珍宝阁：高级材料 + 突破/强化道具."""
+    eco = plugin.eco
+    pav = eco.xu_pavilion
+    lines = [f"当前辰：{player.get('coins', 0)}", "【旭无极 · 珍宝阁】"]
+    order = ["传说","神话","神域","圣域","彼岸"]
+    mats = pav.get("materials", {})
+    lines.append("—— 高级材料 ——")
+    for q in order:
+        group = [(n, i) for n, i in mats.items() if i.get("quality") == q]
+        if not group:
+            continue
+        lines.append(f"{q}：")
+        for name, info in group:
+            lines.append(f"  · {name}　{info['price']} 辰")
+    lines.append("")
+    lines.append("—— 突破道具 ——")
+    for name, cfg in pav.get("breakthrough", {}).items():
+        lines.append(f"  · {name}　{cfg['price']} 辰　{cfg['desc']}")
+    lines.append("")
+    lines.append("—— 强化道具 ——")
+    for name, cfg in pav.get("enhance", {}).items():
+        lines.append(f"  · {name}　{cfg['price']} 辰　{cfg['desc']}")
+    lines.append("")
+    lines.append("发送 购买材料 <名> [数量] / 购买突破材料 <名> / 购买强化材料 <名>")
+    return render_text_card("旭无极 · 珍宝阁", lines), None
+
+
+def buy_pavilion_item(plugin, uid: str, player: dict, raw: str):
+    """珍宝阁统一购买入口：自动判别材料/突破/强化."""
+    eco, store = plugin.eco, plugin.store
+    raw = (raw or "").strip()
+    if not raw:
+        return None, "用法：购买 <物品名> [数量]，先发 `珍宝阁` 看货"
+    parts = raw.rsplit(" ", 1)
+    name, cnt = raw, 1
+    if len(parts) == 2 and parts[1].isdigit():
+        name, cnt = parts[0].strip(), int(parts[1])
+
+    pav = eco.xu_pavilion
+    info = pav.get("materials", {}).get(name) or pav.get("breakthrough", {}).get(name) \
+        or pav.get("enhance", {}).get(name)
+    if not info:
+        return None, f"珍宝阁没有「{name}」，发 `珍宝阁` 看看。"
+    price = info.get("price", 0) if isinstance(info, dict) else info
+    total = price * cnt
+    coins = player.get("coins", 0)
+    if coins < total:
+        return None, f"辰不够，{name} ×{cnt} 需要 {total} 辰，你有 {coins}。"
+    inv = dict(player.get("inventory") or {})
+    inv[name] = inv.get(name, 0) + cnt
+    store.update_player(uid, coins=coins - total, inventory=inv)
+    return None, f"购买 {name} ×{cnt}，花费 {total} 辰，剩余 {coins - total} 辰。"
 
 
 def buy_breakthrough_material(plugin, uid: str, player: dict, raw: str):
