@@ -672,38 +672,73 @@ def body_train(plugin, uid: str, player: dict):
                             accent_lines=[f"炼体经验 +{gain_exp}"]), None
 
 
-def xuji_pavilion(plugin, player: dict):
-    """旭无极 · 珍宝阁：高级材料 + 突破/强化道具."""
+PAVILION_MIN_LEVEL = 6        # 剑鬼/法鬼（Lv.6）才能进
+PAVILION_DAILY_COUNT = 10     # 每天刷新 10 种高级材料
+
+
+def _pavilion_today() -> str:
+    import time
+    return time.strftime("%Y-%m-%d")
+
+
+def _pavilion_stock(plugin) -> dict:
+    """取今日珍宝阁货架：每天刷新一次，材料随机抽，突破/强化固定常驻."""
+    import random
     eco = plugin.eco
     pav = eco.xu_pavilion
-    lines = [f"当前辰：{player.get('coins', 0)}", "【旭无极 · 珍宝阁】"]
-    order = ["传说","神话","神域","圣域","彼岸"]
+    today = _pavilion_today()
+    key = f"pavilion_stock_{today}"
+
+    stock = plugin._pavilion_cache.get(key)
+    if stock is not None:
+        return stock
+
     mats = pav.get("materials", {})
-    lines.append("—— 高级材料 ——")
-    for q in order:
-        group = [(n, i) for n, i in mats.items() if i.get("quality") == q]
-        if not group:
-            continue
-        lines.append(f"{q}：")
-        for name, info in group:
-            lines.append(f"  · {name}　{info['price']} 辰")
+    picks = random.sample(list(mats.keys()), min(PAVILION_DAILY_COUNT, len(mats)))
+    stock = {
+        "materials": {n: mats[n] for n in picks},
+        "breakthrough": pav.get("breakthrough", {}),
+        "enhance": pav.get("enhance", {}),
+    }
+    plugin._pavilion_cache = {key: stock}
+    return stock
+
+
+def xuji_pavilion(plugin, player: dict):
+    """旭无极 · 珍宝阁：等级门槛 + 每日刷新的高级货."""
+    eco = plugin.eco
+    level = player.get("level", 1)
+    if level < PAVILION_MIN_LEVEL:
+        return None, (f"旭无极抬眼看了看你：「修为不够，出去。」\n"
+                      f"需 {PAVILION_MIN_LEVEL} 级（剑鬼/法鬼）才能入内，你现在 {level} 级。")
+    stock = _pavilion_stock(plugin)
+    lines = [f"当前辰：{player.get('coins', 0)}",
+             f"【旭无极 · 珍宝阁】（今日货架 {_pavilion_today()}）",
+             "高级材料每日刷新，突破/强化道具常驻", ""]
+    lines.append("—— 今日高级材料 ——")
+    for name, info in stock["materials"].items():
+        lines.append(f"  {info.get('quality', '')} · {name}　{info['price']} 辰")
     lines.append("")
-    lines.append("—— 突破道具 ——")
-    for name, cfg in pav.get("breakthrough", {}).items():
+    lines.append("—— 突破道具（常驻）——")
+    for name, cfg in stock["breakthrough"].items():
         lines.append(f"  · {name}　{cfg['price']} 辰　{cfg['desc']}")
     lines.append("")
-    lines.append("—— 强化道具 ——")
-    for name, cfg in pav.get("enhance", {}).items():
+    lines.append("—— 强化道具（常驻）——")
+    for name, cfg in stock["enhance"].items():
         lines.append(f"  · {name}　{cfg['price']} 辰　{cfg['desc']}")
     lines.append("")
-    lines.append("发送 购买材料 <名> [数量] / 购买突破材料 <名> / 购买强化材料 <名>")
+    lines.append("发送 购买 <物品名> [数量]")
     return render_text_card("旭无极 · 珍宝阁", lines), None
 
 
 def buy_pavilion_item(plugin, uid: str, player: dict, raw: str):
-    """珍宝阁统一购买入口：自动判别材料/突破/强化."""
+    """珍宝阁统一购买：自动判别材料/突破/强化，每日刷新的货只有当天能买."""
     eco, store = plugin.eco, plugin.store
     raw = (raw or "").strip()
+    level = player.get("level", 1)
+    if level < PAVILION_MIN_LEVEL:
+        return None, f"修为不足，{PAVILION_MIN_LEVEL} 级（剑鬼/法鬼）才能购买。"
+
     if not raw:
         return None, "用法：购买 <物品名> [数量]，先发 `珍宝阁` 看货"
     parts = raw.rsplit(" ", 1)
@@ -711,11 +746,12 @@ def buy_pavilion_item(plugin, uid: str, player: dict, raw: str):
     if len(parts) == 2 and parts[1].isdigit():
         name, cnt = parts[0].strip(), int(parts[1])
 
-    pav = eco.xu_pavilion
-    info = pav.get("materials", {}).get(name) or pav.get("breakthrough", {}).get(name) \
-        or pav.get("enhance", {}).get(name)
+    stock = _pavilion_stock(plugin)
+    info = (stock["materials"].get(name)
+            or stock["breakthrough"].get(name)
+            or stock["enhance"].get(name))
     if not info:
-        return None, f"珍宝阁没有「{name}」，发 `珍宝阁` 看看。"
+        return None, f"珍宝阁今天没有「{name}」（高级材料每日刷新，明天请早）。"
     price = info.get("price", 0) if isinstance(info, dict) else info
     total = price * cnt
     coins = player.get("coins", 0)

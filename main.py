@@ -47,6 +47,7 @@ class ImmortalPlugin(Star):
         self.materials = self.task_data["materials"]
         self.book = SkillBook()
         self.sects = SectStore(self.data_dir / "sects.json")
+        self._pavilion_cache: dict[str, dict] = {}
         self.eco = economy.Economy()
         self.maze = Maze()
         logger.info("[immortal] 插件初始化完成，任务 %d 个，技能 %d 个，迷宫 %d 层",
