@@ -127,6 +127,13 @@ class ImmortalPlugin(Star):
             f"切磋：{player.get('pvp_win', 0)} 胜 {player.get('pvp_lose', 0)} 负",
             f"辰：{player.get('coins', 0)}",
         ]
+        # 战斗总属性（装备+体修+技能栏）
+        if stats:
+            lines.append(
+                f"总攻 {stats.get('attack', 0) + stats.get('magic', 0)}　总防 {stats.get('armor', 0)}"
+                f"　气血 {200 + level * 120 + stats.get('armor', 0) * 2 + stats.get('bonus_hp', 0)}"
+                f"　全元素 +{stats.get('elem_all', 0) * 100:.0f}%"
+            )
 
         # 装备
         equipped = player.get("equipped") or {}
@@ -262,61 +269,75 @@ class ImmortalPlugin(Star):
         """修仙插件功能一览."""
         body = [
             "【角色】",
-            "　开始修仙　　　　　转世投胎，随机前世与元素",
-            "　选择职业 剑士/魔法师　选定职业后正式启程",
-            "　我的修为　　　　　查看境界、灵力、装备等全部状态",
-            "　个人面板　　　　　只看装备属性与套装效果",
-            "　修仙排行榜　　　　全服境界排行",
+            "　开始修仙　　　　　　　　｜转世投胎，随机前世与元素",
+            "　选择职业 剑士/魔法师　　｜选定职业后正式启程",
+            "　我的修为　　　　　　　　｜境界、灵力、装备等全部状态",
+            "　个人面板　　　　　　　　｜装备属性与套装效果",
+            "　修仙排行榜　　　　　　　｜全服境界排行",
+            "",
             "【修炼】",
-            "　打坐　　　　　　　获得灵力并回满魔力（10 分钟冷却）",
-            "　突破　　　　　　　灵力达标后冲击下一境界",
-            "　锻炼　　　　　　　淬体涨经验自动升级，永久加攻击/气血/防御",
+            "　打坐　　　　　　　　　　｜获得灵力并回满魔力（10 分钟冷却）",
+            "　突破　　　　　　　　　　｜灵力达标后冲击下一境界",
+            "　锻炼　　　　　　　　　　｜淬体涨经验自动升级，永久加攻击/气血/防御",
+            "",
             "【技能】",
-            "　技能列表　　　　　本职业本元素可学的剑术/法术",
-            "　学习技能 <名>　　　学会一个技能（每级可学 3×等级 个）",
-            "　遗忘技能 <名>　　　腾出技能栏",
-            "　我的技能　　　　　威力、耗蓝与熟练度进度",
+            "　技能列表　　　　　　　　｜本职业本元素可学的剑术/法术",
+            "　学习技能 <名>　　　　　｜学会一个技能（每级可学 等级×3 个）",
+            "　遗忘技能 <名>　　　　　｜腾出技能栏",
+            "　我的技能　　　　　　　　｜威力、耗蓝与熟练度进度",
+            "",
             "【冒险家协会】",
-            "　冒险家协会　　　　查看可接任务等级与示例",
-            "　做任务　　　　　　随机接一个任务（30 分钟冷却）",
+            "　冒险家协会　　　　　　　｜查看可接任务等级与示例",
+            "　做任务　　　　　　　　　｜随机接一个任务（30 分钟冷却）",
+            "",
             "【迷宫 · 100 层】",
-            "　挑战迷宫　　　　　从当前层开始闯",
-            "　继续　　　　　　 通关后打下一层",
-            "　退出迷宫　　　　　收手离开（触发 2 小时冷却）",
-            "　迷宫状态　　　　　下一层怪物血量、预计伤害、通关率",
-            "　迷宫排行　　　　 按历史最深层数排名",
+            "　挑战迷宫　　　　　　　　｜从当前层开始闯",
+            "　继续　　　　　　　　　　｜通关后打下一层",
+            "　退出迷宫　　　　　　　　｜收手离开（触发 2 小时冷却）",
+            "　扫荡迷宫　　　　　　　　｜扫荡已通关层数（3 小时冷却）",
+            "　迷宫状态　　　　　　　　｜下一层怪物血量、预计伤害、通关率",
+            "　迷宫排行　　　　　　　　｜按历史最深层数排名",
+            "",
             "【主线 · 10 章 50 支线】",
-            "　主线　　　　　　　看当前章节故事与支线清单",
-            "　做支线 <名>　　　 完成一条，每章 3 条解锁下一章（15 分钟冷却）",
+            "　主线　　　　　　　　　　｜看当前章节故事与支线清单",
+            "　做支线 <名>　　　　　　｜完成一条，每章 3 条解锁下一章（15 分钟冷却）",
+            "",
             "【商店 · 货币 辰】",
-            "　商店　　　　　　　出售材料换辰（出售 <材料> [数量]）",
-            "　一键出售 <品级>　 一次卖掉该品级及以下所有材料",
-            "　商城　　　　　　　材料 / 药水 / 强化材料 / 装备 总览",
-            "　材料　　　　　　　按灵材丹材器材奇物分类查背包",
-            "　使用材料 <名>　　 直接服用灵材（每样有冷却与次数）",
-            "　药剂铺 / 购买 <药>　 米灵的药水",
-            "　杂货铺 / 购买杂货 <名>　 伍珉贤的常规材料",
-            "　购买强化材料 <名>　 精炼石、星尘砂、幸运符",
-            "【NPC 诺瓦德 · 铁匠】",
-            "　铁匠铺　　　　　　本职业当前等级可造套装",
-            "　制造装备 <名>　　 按等级耗时 2 分钟 ~ 24 小时",
-            "　锻造进度　　　　　查看制造进度并领取",
-            "　强化装备 头/身/裤/鞋 每级 +12%，成功率递减",
-            "　购买装备 <名>　　 成品直购，贵 3 倍但不用等",
+            "　商店　　　　　　　　　　｜出售材料换辰（出售 <材料> [数量]）",
+            "　一键出售 <品级>　　　　｜一次卖掉该品级及以下所有材料",
+            "　商城　　　　　　　　　　｜材料 / 药水 / 强化材料 / 装备 总览",
+            "　材料　　　　　　　　　　｜按灵材丹材器材奇物分类查背包",
+            "　使用材料 <名>　　　　　｜直接服用灵材（每样有冷却与次数）",
+            "",
+            "【NPC】",
+            "　药剂铺 / 购买 <药>　　　｜米灵的药水（普通~传说五档品质）",
+            "　杂货铺 / 购买杂货 <名>　｜伍珉贤的常规材料（五档品质都有）",
+            "　铁匠铺　　　　　　　　　｜本职业全等级套装一览",
+            "　制造装备 <名>　　　　　｜按等级耗时 2 分钟 ~ 24 小时",
+            "　锻造进度　　　　　　　　｜查看制造进度并领取",
+            "　强化装备 部位　　　　　｜每级 +12%，成功率递减",
+            "　购买装备 <名>　　　　　｜成品直购，贵 3 倍但不用等",
+            "　购买强化材料 <名>　　　｜精炼石、星尘砂、幸运符",
+            "　购买突破材料 <名>　　　｜破境符、天机丹、九转金丹",
+            "",
             "【切磋 · 仅限本群】",
-            "　切磋 @群友　　　　 发起邀请，对方 30 秒内需回应",
-            "　出招 <技能> / 普攻 / 喝药 <药> / 认输 / 切磋状态",
-            "　同意切磋 / 拒绝切磋　 被邀请方回应",
-            "　切磋榜　　　　　 本群战绩排行",
+            "　切磋 @群友　　　　　　｜发起邀请，对方 90 秒内需回应",
+            "　出招 <技能>　　　　　　｜回合制对战，每回合 30 秒",
+            "　普攻 / 喝药 <药> / 认输 / 切磋状态",
+            "　同意切磋 / 拒绝切磋　　｜被邀请方回应",
+            "　切磋榜　　　　　　　　｜本群战绩排行",
+            "",
             "【宗门 · 全服通用】",
-            "　创建宗门 <名>　　 全服唯一名",
+            "　创建宗门 <名>　　　　　｜全服唯一名",
             "　加入宗门 <名> / 退出宗门",
             "　我的宗门 / 宗门列表",
             "　一人只能入一个宗门，退出后 24 小时冷却",
+            "",
             "【职业体系 · 10 级】",
             "　剑士：剑士 剑客 大剑客 剑宗 剑魔 剑鬼 剑尊 剑仙 剑神 魔剑神",
             "　法师：法士 法师 大法师 法宗 法魔 法鬼 法尊 法仙 魔导师 魔导神",
             "　第 10 级需 3000 万灵力：迷宫通关率翻倍、通关奖励翻倍",
+            "",
             "【元素】火 水 木 土 风 光 暗 冰 雷",
             "　用 喝药 万象轮回丹 可重选元素（开局赠送一瓶）",
         ]
@@ -397,6 +418,20 @@ class ImmortalPlugin(Star):
         rates = self.break_config["success_rates"]
         rate = rates[min(level - 1, len(rates) - 1)]
 
+        # 自动消耗突破材料提升成功率
+        inv = dict(player.get("inventory") or {})
+        used_bt, bt_bonus = None, 0.0
+        for mname, mcfg in self.eco.breakthrough_materials.items():
+            if inv.get(mname, 0) > 0:
+                used_bt = mname
+                bt_bonus = mcfg.get("bonus_rate", 0)
+                inv[mname] -= 1
+                if inv[mname] <= 0:
+                    del inv[mname]
+                break
+        rate = min(1.0, rate + bt_bonus)
+        self.store.update_player(user_id, inventory=inv)
+
         if random.random() < rate:
             self.store.update_player(user_id, spirit=cur - need, level=level + 1,
                                      mp=self.book.max_mp(level + 1))
@@ -411,6 +446,8 @@ class ImmortalPlugin(Star):
                         f"剩余灵力：{cur - need}",
                         f"已学技能 {boosted} 个，威力继承提升至 1.25 倍",
                         f"技能栏扩充至 {self.book.slots(level + 1)} 格",
+                        (f"消耗 {used_bt}，成功率 +{bt_bonus * 100:.0f}%" if used_bt
+                         else f"本次成功率 {rate * 100:.0f}%"),
                     ],
                 )
             )
@@ -426,6 +463,8 @@ class ImmortalPlugin(Star):
                         "但灵力失控，反噬自身",
                         f"灵力倒退：{lost}",
                         f"当前灵力：{new_spirit}",
+                        (f"消耗 {used_bt}，成功率 +{bt_bonus * 100:.0f}%" if used_bt
+                         else f"本次成功率 {rate * 100:.0f}%"),
                         "不要气馁，继续修炼",
                     ],
                 )
@@ -599,6 +638,17 @@ class ImmortalPlugin(Star):
         async for r in self._dispatch(event, handlers.maze_fight, False, need_uid=True):
             yield r
 
+    @filter.command("扫荡迷宫", alias={"扫荡", "一键迷宫"})
+    async def cmd_maze_sweep(self, event: AstrMessageEvent):
+        """扫荡已通关的迷宫层数（3 小时冷却）."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        from .core.handlers import maze_sweep
+        img, text = maze_sweep(self, uid, player)
+        yield self._reply(event, img, text)
+
     @filter.command("退出迷宫", alias={"离开迷宫"})
     async def cmd_maze_exit(self, event: AstrMessageEvent):
         """退出迷宫（进入冷却）."""
@@ -637,6 +687,33 @@ class ImmortalPlugin(Star):
         if not self.store.has_player(uid):
             return uid, None
         return uid, self.store.get_player(uid)
+
+    @filter.command("购买材料", alias={"买材料"})
+    async def cmd_buy_goods(self, event: AstrMessageEvent, raw: str = ""):
+        """购买杂货铺常规材料：购买材料 <名> [数量]."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.buy_goods(self, uid, player, raw or ""))
+
+    @filter.command("购买突破材料", alias={"买突破材料"})
+    async def cmd_buy_break_mat(self, event: AstrMessageEvent, raw: str = ""):
+        """购买突破材料：破境符 / 天机丹 / 九转金丹."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.buy_breakthrough_material(self, uid, player, raw or ""))
+
+    @filter.command("转世重修", alias={"转换元素"})
+    async def cmd_change_element(self, event: AstrMessageEvent):
+        """万象轮回丹：转换元素."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.change_element(self, uid, player))
 
     @filter.command("一键出售", alias={"批量出售"})
     async def cmd_bulk_sell(self, event: AstrMessageEvent, raw: str = ""):

@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import json
+import time
 import random
 import time
 from pathlib import Path
@@ -75,6 +76,14 @@ def do_side_quest(plugin, uid: str, player: dict, name: str):
         return None, f"当前章节没有叫「{name}」的支线。发 `主线` 查看。"
     if q["id"] in set(prog["done"]):
         return None, f"「{name}」已经做完了。"
+    # 支线冷却，防止一口气连做多条
+    cd_min = STORY.get("side_quest_cooldown_minutes", 30)
+    if cd_min > 0:
+        now = time.time()
+        left = player.get("last_side_quest", 0) + cd_min * 60 - now
+        if left > 0:
+            return None, (f"刚做完支线，还需 {int(left // 60)} 分 {int(left % 60)} 秒。\n"
+                          f"支线冷却 {cd_min} 分钟，歇口气再来。")
     if player.get("level", 1) < q["level_need"]:
         return None, f"「{name}」需要 {q['level_need']} 级，你现在 {player.get('level', 1)} 级。"
 

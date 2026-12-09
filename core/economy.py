@@ -29,7 +29,7 @@ class Economy:
         self.potion_by_name = {p["name"]: p for p in self.potions}
         # JSON 的 dict 键会变成字符串，统一转成 int 方便按等级取
         craft = shop["craft"]
-        self.goods = list(shop.get("goods", {}).items())
+        self.goods = dict(shop.get("goods", {})).items()  # [(名, {price,quality})]
         self.craft = {
             "rarity_by_level": {int(k): v for k, v in craft["rarity_by_level"].items()},
             "minutes_by_level": {int(k): v for k, v in craft["minutes_by_level"].items()},
@@ -38,6 +38,7 @@ class Economy:
         }
         self.enhance = shop["enhance"]
         self.enhance_materials = shop.get("enhance_materials", {})
+        self.breakthrough_materials = shop.get("breakthrough_materials", {})
         self.buy_equip_mult = shop.get("buy_equip_multiplier", 3.0)
         self.body_training = shop.get("body_training", {})
         self.signin = shop.get("daily_signin", {})
@@ -235,8 +236,15 @@ def shop_list(plugin, player: dict):
     """米灵药剂铺：出售药水."""
     eco = plugin.eco
     lines = [f"当前辰：{player.get('coins', 0)}", "【米灵 · 药剂铺】"]
-    for p in eco.potions:
-        lines.append(f"· {p['name']}　{p['price']} 辰　{p['desc']}")
+    order = ["普通", "精良", "稀有", "史诗", "传说"]
+    for q in order:
+        group = [p for p in eco.potions if p.get("quality") == q]
+        if not group:
+            continue
+        lines.append(f"—— {q} ——")
+        for p in group:
+            lines.append(f"· {p['name']}　{p['price']} 辰　{p['desc']}")
+        lines.append("")
     lines.append("发送 购买 <药水名> 买下")
     return render_text_card("米灵 · 药剂铺", lines), None
 
@@ -370,8 +378,15 @@ def general_store(plugin, player: dict):
     """伍珉贤杂货铺：卖常规材料与杂货."""
     eco = plugin.eco
     lines = [f"当前辰：{player.get('coins', 0)}", "【伍珉贤 · 杂货铺】"]
-    for name, price in eco.goods:
-        lines.append(f"· {name}　{price} 辰")
+    order = ["常见","少见","稀有","史诗","传说","神话","神域","圣域","彼岸"]
+    for q in order:
+        group = [(n, i) for n, i in eco.goods.items() if i.get("quality") == q]
+        if not group:
+            continue
+        lines.append(f"—— {q} ——")
+        for name, info in group:
+            lines.append(f"· {name}　{info['price']} 辰")
+        lines.append("")
     lines.append("发送 购买杂货 <名字> [数量] 买下")
     return render_text_card("伍珉贤 · 杂货铺", lines), None
 
@@ -406,11 +421,23 @@ def forge_list(plugin, player: dict):
     fee = eco.craft["fee_by_level"][level]
     rar = eco.craft["rarity_by_level"][level]
     lines = [f"当前辰：{player.get('coins', 0)}",
-             f"【诺瓦德 · 铁匠铺】{player['char_class']} {level} 级套装（全元素通用）",
-             f"每件 {fee} 辰 + {eco.craft['material_count']} 个{rar}材料"]
-    for s in sets:
-        lines.append(f"· {s['set_name']}：" + " / ".join(p["name"] for p in s["parts"]))
-    lines.append(f"造一件需 {eco.craft['minutes_by_level'][level]} 分钟")
+             f"【诺瓦德 · 铁匠铺】{player['char_class']} 全等级套装",
+             "◉=当前可造  ○=以后再来  （每件需辰+材料）", ""]
+    for lv in range(1, 11):
+        lv_sets = eco.set_of(player["char_class"], lv)
+        if not lv_sets:
+            continue
+        can_make = "◉" if lv == level else "○"
+        f_lv = eco.craft["fee_by_level"].get(lv) or 0
+        r_lv = eco.craft["rarity_by_level"].get(lv) or "？"
+        need_c = eco.craft.get("material_count", 3)
+        mins = eco.craft["minutes_by_level"].get(lv) or 0
+        h = mins // 60
+        lines.append(f"{can_make} Lv.{lv}　{f_lv} 辰 + {need_c} 个{r_lv}材料　（{h}小时）" if h else
+                     f"{can_make} Lv.{lv}　{f_lv} 辰 + {need_c} 个{r_lv}材料　（{mins}分钟）")
+        for st_ in lv_sets:
+            lines.append("    " + " / ".join(pt["name"] for pt in st_["parts"]))
+        lines.append("")
     lines.append("发送 制造装备 <装备名> / 强化装备 <部位> / 我的装备")
     return render_text_card("诺瓦德 · 铁匠铺", lines), None
 
@@ -641,6 +668,57 @@ def body_train(plugin, uid: str, player: dict):
                                 accent_lines=[f"★ 连升 {len(leveled)} 级 → Lv.{state['level']}"]), None
     return render_text_card("锻炼 · 淬体", lines,
                             accent_lines=[f"炼体经验 +{gain_exp}"]), None
+
+
+def buy_breakthrough_material(plugin, uid: str, player: dict, raw: str):
+    """购买突破道具."""
+    eco, store = plugin.eco, plugin.store
+    raw = (raw or "").strip()
+    if not raw:
+        lines = [f"当前辰：{player.get('coins', 0)}", "【突破道具】"]
+        for name, cfg in eco.breakthrough_materials.items():
+            lines.append(f"· {name}　{cfg['price']} 辰　{cfg['desc']}")
+        lines.append("发送 购买突破材料 <名字> [数量]")
+        return render_text_card("突破道具铺", lines), None
+    parts = raw.rsplit(" ", 1)
+    name, cnt = raw, 1
+    if len(parts) == 2 and parts[1].isdigit():
+        name, cnt = parts[0].strip(), int(parts[1])
+    cfg = eco.breakthrough_materials.get(name)
+    if not cfg:
+        return None, f"没有叫「{name}」的突破道具，发 `购买突破材料` 看看。"
+    total = cfg["price"] * cnt
+    coins = player.get("coins", 0)
+    if coins < total:
+        return None, f"辰不够，{name} ×{cnt} 需要 {total} 辰，你有 {coins}。"
+    inv = dict(player.get("inventory") or {})
+    inv[name] = inv.get(name, 0) + cnt
+    store.update_player(uid, coins=coins - total, inventory=inv)
+    return None, f"购买 {name} ×{cnt}，花费 {total} 辰，剩余 {coins - total} 辰。"
+
+
+def change_element(plugin, uid: str, player: dict):
+    """万象轮回丹：转换元素（只改元素亲和，技能建议跟着换）."""
+    eco, store = plugin.eco, plugin.store
+    inv = dict(player.get("inventory") or {})
+    name = "万象轮回丹"
+    if inv.get(name, 0) <= 0:
+        return None, f"背包里没有 {name}。"
+    cur = player.get("element", "")
+    pool = [e["name"] for e in plugin.elements if e["name"] != cur]
+    if not pool:
+        return None, "没有可选的元素。"
+    new_el = random.choice(pool)
+    inv[name] -= 1
+    if inv[name] <= 0:
+        del inv[name]
+    store.update_player(uid, inventory=inv, element=new_el)
+    skills = player.get("skills") or {}
+    warn = ""
+    if skills:
+        warn = (f"\n注意：你已学的 {len(skills)} 个技能是「{cur}」系的，元素不匹配将无法在战斗中生效。"
+                f"\n建议 `遗忘技能` 清空后，去 `技能列表` 重新学{new_el}系。")
+    return None, f"万象轮转，元素亲和从「{cur}」转为「{new_el}」！{warn}"
 
 
 def my_panel(plugin, player: dict):

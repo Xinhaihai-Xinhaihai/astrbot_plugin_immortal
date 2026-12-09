@@ -1627,5 +1627,6 @@
  },
  "level10_boost": 2.0,
  "level10_reward_boost": 2.0,
- "max_floor": 100
+ "max_floor": 100,
+ "sweep_cooldown_minutes": 180
 }

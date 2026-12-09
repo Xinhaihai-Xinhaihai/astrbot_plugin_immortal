@@ -60,6 +60,7 @@ class Maze:
         self.min_rate = data["min_rate"]
         self.last_rate = data["last_floor_rate"]
         self.cooldown_s = data["cooldown_minutes"] * 60
+        self.sweep_cooldown_s = data.get("sweep_cooldown_minutes", 180) * 60
         self.prof_gain = data["proficiency_gain"]
         self.floors = data["floors"]
         self.max_floor = len(self.floors)

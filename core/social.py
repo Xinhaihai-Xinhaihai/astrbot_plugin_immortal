@@ -200,6 +200,26 @@ def duel_action(plugin, uid: str, player: dict, group_id: str, kind: str, arg: s
         if name not in owned or name not in book.by_name:
             return None, f"你没学会「{name}」。发 `我的技能` 看看。"
         sdef = book.by_name[name]
+
+        # 特殊技能：原子之力/虚式茈，按对手最大气血 60% 造成伤害，有冷却
+        if "special_dmg_pct" in sdef:
+            remain = d.check_skill_cooldown(uid, name)
+            if remain > 0:
+                return None, f"{name} 冷却中，还需 {remain // 60} 分 {remain % 60} 秒。"
+            raw = int(opp_stats.get("max_hp", 200) * sdef["special_dmg_pct"])
+            dmg = incoming_reduced(opp_stats, raw)
+            cost = sdef.get("mp_cost", 0)
+            if player.get("mp", 0) < cost:
+                return None, f"魔力不够，「{name}」需要 {cost}。"
+            plugin.store.update_player(uid, mp=mp - cost)
+            d.use_skill_cooldown(uid, name, sdef.get("cooldown_seconds", 0))
+            label = f"{name}（最大气血 60% → 原始 {raw}，护甲/免伤后 {dmg}）"
+            d.hit(uid, dmg, label)
+            d.check_round_limit()
+            if d.finished:
+                return _settle(plugin, d), None
+            return _duel_view(d), None
+
         cap = book.max_mp(player.get("level", 1))
         mp = player.get("mp", cap)
         # 减蓝耗生效

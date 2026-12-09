@@ -120,7 +120,9 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
         left = state.get("cooldown_until", 0) - now
         if left > 0:
             return None, f"迷宫冷却中，还需 {int(left // 60)} 分 {int(left % 60)} 秒。"
-        state = {"active": True, "floor": 0, "cooldown_until": 0, "gained_spirit": 0}
+        # 从历史最深层继续，不再重置到第 1 层
+        state = {"active": True, "floor": player.get("maze_best", 0),
+                 "cooldown_until": 0, "gained_spirit": 0, "resumed": True}
     else:
         if not state.get("active"):
             return None, "你不在迷宫里，发 `挑战迷宫` 进入。"
@@ -224,3 +226,60 @@ def maze_status(plugin, player: dict) -> tuple[str | None, str | None]:
         left = state.get("cooldown_until", 0) - time.time()
         lines.append(f"冷却剩余：{int(left // 60)} 分钟" if left > 0 else "可以进入迷宫")
     return render_text_card("迷宫状态", lines), None
+
+def maze_sweep(plugin, user_id: str, player: dict):
+    """扫荡已通关的层数：一次连打，3 小时冷却."""
+    maze, book, store = plugin.maze, plugin.book, plugin.store
+    now = time.time()
+    state = player.get("maze") or {}
+    best = player.get("maze_best", 0)
+
+    if state.get("active"):
+        return None, f"你已经在迷宫第 {state['floor']} 层了，先 `退出迷宫` 或继续打。"
+    left = state.get("sweep_cooldown_until", 0) - now
+    if left > 0:
+        return None, f"扫荡冷却中，还需 {int(left // 60)} 分钟。"
+    if best <= 0:
+        return None, "你还没有通关记录，先去 `挑战迷宫` 吧。"
+
+    # 扫荡 1~best 层
+    total_spirit = 0
+    total_coins = 0
+    drops_all = {}
+    mp = player.get("mp", book.max_mp(player.get("level", 1)))
+    level = player.get("level", 1)
+    inv = dict(player.get("inventory") or {})
+    stats = equip_stats(plugin.eco, player)
+    stats["temp_armor"] = (player.get("buffs") or {}).get("temp_armor", 0)
+
+    for f in range(1, best + 1):
+        cfg = maze.floor(f)
+        gain = cfg["spirit"]
+        total_spirit += gain
+        total_coins += cfg.get("coins", 0)
+        for k, v in maze.roll_materials(f, plugin.materials).items():
+            drops_all[k] = drops_all.get(k, 0) + v
+        # 扫荡也扣魔力（用最省蓝方式）
+        _, mp, _ = battle_damage(book, maze, player, mp, stats)
+
+    for k, v in drops_all.items():
+        inv[k] = inv.get(k, 0) + v
+    store.update_player(
+        user_id, inventory=inv, mp=mp,
+        spirit=player.get("spirit", 0) + total_spirit,
+        coins=player.get("coins", 0) + total_coins,
+        maze={**state, "sweep_cooldown_until": now + plugin.maze.sweep_cooldown_s},
+    )
+    lines = [
+        f"扫荡完成：第 1 ~ {best} 层",
+        f"获得灵力：+{total_spirit}",
+        f"获得辰：+{total_coins}",
+        f"剩余魔力：{mp}",
+        "【累计掉落】",
+    ]
+    lines += [f"　· {k} ×{v}" for k, v in list(drops_all.items())[:12]]
+    if len(drops_all) > 12:
+        lines.append(f"　……共 {len(drops_all)} 种")
+    lines.append(f"扫荡冷却 {plugin.maze.sweep_cooldown_s // 3600} 小时")
+    return render_text_card("迷宫扫荡", lines, accent_lines=[f"扫荡完成：第 1 ~ {best} 层"]), None
+
