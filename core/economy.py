@@ -400,9 +400,10 @@ def buy_goods(plugin, uid: str, player: dict, raw: str):
     name, cnt = raw, 1
     if len(parts) == 2 and parts[1].isdigit():
         name, cnt = parts[0].strip(), int(parts[1])
-    price = dict(eco.goods).get(name)
-    if not price:
+    info = dict(eco.goods).get(name)
+    if not info:
         return None, f"杂货铺没有「{name}」，发 `杂货铺` 看看。"
+    price = info["price"] if isinstance(info, dict) else info
     total = price * cnt
     coins = player.get("coins", 0)
     if coins < total:
