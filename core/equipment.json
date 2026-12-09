@@ -13,7 +13,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 1,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "油灯": 2,
+       "羊毛": 2
+      }
      },
      {
       "name": "粗布盔甲",
@@ -21,7 +25,11 @@
       "set_name": "粗布套",
       "learn_level": 1,
       "armor": 5,
-      "attack": 2
+      "attack": 2,
+      "materials": {
+       "羊毛": 2,
+       "旧砖": 2
+      }
      },
      {
       "name": "粗布裤腿",
@@ -29,7 +37,11 @@
       "set_name": "粗布套",
       "learn_level": 1,
       "armor": 3,
-      "attack": 1
+      "attack": 1,
+      "materials": {
+       "旧砖": 2,
+       "野果": 2
+      }
      },
      {
       "name": "粗布战靴",
@@ -38,7 +50,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 2,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "野果": 2,
+       "油灯": 2
+      }
      }
     ],
     "bonus_2": {
@@ -65,7 +81,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 1,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "铜砂": 2,
+       "旧砖": 2
+      }
      },
      {
       "name": "见习盔甲",
@@ -73,7 +93,11 @@
       "set_name": "见习套",
       "learn_level": 1,
       "armor": 5,
-      "attack": 2
+      "attack": 2,
+      "materials": {
+       "旧砖": 2,
+       "桥钉": 2
+      }
      },
      {
       "name": "见习裤腿",
@@ -81,7 +105,11 @@
       "set_name": "见习套",
       "learn_level": 1,
       "armor": 3,
-      "attack": 1
+      "attack": 1,
+      "materials": {
+       "桥钉": 2,
+       "山羊毛": 2
+      }
      },
      {
       "name": "见习战靴",
@@ -90,7 +118,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 3,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "山羊毛": 2,
+       "铜砂": 2
+      }
      }
     ],
     "bonus_2": {
@@ -117,7 +149,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 1,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "油灯": 2,
+       "野猪獠牙": 2
+      }
      },
      {
       "name": "铁皮盔甲",
@@ -125,7 +161,11 @@
       "set_name": "铁皮套",
       "learn_level": 1,
       "armor": 4,
-      "attack": 2
+      "attack": 2,
+      "materials": {
+       "野猪獠牙": 2,
+       "粗铁矿": 2
+      }
      },
      {
       "name": "铁皮裤腿",
@@ -133,7 +173,11 @@
       "set_name": "铁皮套",
       "learn_level": 1,
       "armor": 3,
-      "attack": 1
+      "attack": 1,
+      "materials": {
+       "粗铁矿": 2,
+       "铁钉": 2
+      }
      },
      {
       "name": "铁皮战靴",
@@ -142,7 +186,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 3,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "铁钉": 2,
+       "油灯": 2
+      }
      }
     ],
     "bonus_2": {
@@ -169,7 +217,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 1,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "铜矿石": 2,
+       "狼牙": 2
+      }
      },
      {
       "name": "新兵盔甲",
@@ -177,7 +229,11 @@
       "set_name": "新兵套",
       "learn_level": 1,
       "armor": 4,
-      "attack": 3
+      "attack": 3,
+      "materials": {
+       "狼牙": 2,
+       "油灯": 2
+      }
      },
      {
       "name": "新兵裤腿",
@@ -185,7 +241,11 @@
       "set_name": "新兵套",
       "learn_level": 1,
       "armor": 2,
-      "attack": 1
+      "attack": 1,
+      "materials": {
+       "油灯": 2,
+       "铜铃草": 2
+      }
      },
      {
       "name": "新兵战靴",
@@ -194,7 +254,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 3,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "铜铃草": 2,
+       "铜矿石": 2
+      }
      }
     ],
     "bonus_2": {
@@ -221,7 +285,11 @@
       "learn_level": 1,
       "armor": 2,
       "attack": 2,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "史莱姆凝胶": 2,
+       "木材": 2
+      }
      },
      {
       "name": "学徒盔甲",
@@ -229,7 +297,11 @@
       "set_name": "学徒套",
       "learn_level": 1,
       "armor": 3,
-      "attack": 3
+      "attack": 3,
+      "materials": {
+       "木材": 2,
+       "晨露草": 2
+      }
      },
      {
       "name": "学徒裤腿",
@@ -237,7 +309,11 @@
       "set_name": "学徒套",
       "learn_level": 1,
       "armor": 2,
-      "attack": 1
+      "attack": 1,
+      "materials": {
+       "晨露草": 2,
+       "铜矿石": 2
+      }
      },
      {
       "name": "学徒战靴",
@@ -246,7 +322,11 @@
       "learn_level": 1,
       "armor": 1,
       "attack": 4,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "铜矿石": 2,
+       "史莱姆凝胶": 2
+      }
      }
     ],
     "bonus_2": {
@@ -273,7 +353,11 @@
       "learn_level": 2,
       "armor": 5,
       "attack": 3,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "符纸": 2,
+       "枯萎样本": 2
+      }
      },
      {
       "name": "精铁盔甲",
@@ -281,7 +365,11 @@
       "set_name": "精铁套",
       "learn_level": 2,
       "armor": 10,
-      "attack": 5
+      "attack": 5,
+      "materials": {
+       "枯萎样本": 2,
+       "铜戒": 2
+      }
      },
      {
       "name": "精铁裤腿",
@@ -289,7 +377,11 @@
       "set_name": "精铁套",
       "learn_level": 2,
       "armor": 7,
-      "attack": 2
+      "attack": 2,
+      "materials": {
+       "铜戒": 2,
+       "低阶水晶": 2
+      }
      },
      {
       "name": "精铁战靴",
@@ -298,7 +390,11 @@
       "learn_level": 2,
       "armor": 5,
       "attack": 6,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "低阶水晶": 2,
+       "符纸": 2
+      }
      }
     ],
     "bonus_2": {
@@ -325,7 +421,11 @@
       "learn_level": 2,
       "armor": 5,
       "attack": 3,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "月见草": 2,
+       "庙石": 2
+      }
      },
      {
       "name": "猎风盔甲",
@@ -333,7 +433,11 @@
       "set_name": "猎风套",
       "learn_level": 2,
       "armor": 10,
-      "attack": 6
+      "attack": 6,
+      "materials": {
+       "庙石": 2,
+       "符纸": 2
+      }
      },
      {
       "name": "猎风裤腿",
@@ -341,7 +445,11 @@
       "set_name": "猎风套",
       "learn_level": 2,
       "armor": 6,
-      "attack": 2
+      "attack": 2,
+      "materials": {
+       "符纸": 2,
+       "船钉": 2
+      }
      },
      {
       "name": "猎风战靴",
@@ -350,7 +458,11 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 7,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "船钉": 2,
+       "月见草": 2
+      }
      }
     ],
     "bonus_2": {
@@ -377,7 +489,11 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 4,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "断刃残片": 2,
+       "匣心铁": 2
+      }
      },
      {
       "name": "游侠盔甲",
@@ -385,7 +501,11 @@
       "set_name": "游侠套",
       "learn_level": 2,
       "armor": 9,
-      "attack": 6
+      "attack": 6,
+      "materials": {
+       "匣心铁": 2,
+       "矿灯": 2
+      }
      },
      {
       "name": "游侠裤腿",
@@ -393,7 +513,11 @@
       "set_name": "游侠套",
       "learn_level": 2,
       "armor": 6,
-      "attack": 2
+      "attack": 2,
+      "materials": {
+       "矿灯": 2,
+       "萤火虫": 2
+      }
      },
      {
       "name": "游侠战靴",
@@ -402,7 +526,11 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 8,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "萤火虫": 2,
+       "断刃残片": 2
+      }
      }
     ],
     "bonus_2": {
@@ -429,7 +557,11 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 4,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "猫铃铛": 2,
+       "低阶水晶": 2
+      }
      },
      {
       "name": "骑士盔甲",
@@ -437,7 +569,11 @@
       "set_name": "骑士套",
       "learn_level": 2,
       "armor": 8,
-      "attack": 7
+      "attack": 7,
+      "materials": {
+       "低阶水晶": 2,
+       "盗贼匕首": 2
+      }
      },
      {
       "name": "骑士裤腿",
@@ -445,7 +581,11 @@
       "set_name": "骑士套",
       "learn_level": 2,
       "armor": 5,
-      "attack": 2
+      "attack": 2,
+      "materials": {
+       "盗贼匕首": 2,
+       "铁线藤": 2
+      }
      },
      {
       "name": "骑士战靴",
@@ -454,7 +594,11 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 8,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "铁线藤": 2,
+       "猫铃铛": 2
+      }
      }
     ],
     "bonus_2": {
@@ -481,7 +625,11 @@
       "learn_level": 2,
       "armor": 4,
       "attack": 4,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "猫铃铛": 2,
+       "毒蛙腺体": 2
+      }
      },
      {
       "name": "月影盔甲",
@@ -489,7 +637,11 @@
       "set_name": "月影套",
       "learn_level": 2,
       "armor": 7,
-      "attack": 7
+      "attack": 7,
+      "materials": {
+       "毒蛙腺体": 2,
+       "月见草": 2
+      }
      },
      {
       "name": "月影裤腿",
@@ -497,7 +649,11 @@
       "set_name": "月影套",
       "learn_level": 2,
       "armor": 5,
-      "attack": 3
+      "attack": 3,
+      "materials": {
+       "月见草": 2,
+       "断刃残片": 2
+      }
      },
      {
       "name": "月影战靴",
@@ -506,7 +662,11 @@
       "learn_level": 2,
       "armor": 3,
       "attack": 9,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "断刃残片": 2,
+       "猫铃铛": 2
+      }
      }
     ],
     "bonus_2": {
@@ -533,7 +693,11 @@
       "learn_level": 3,
       "armor": 11,
       "attack": 7,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "阵纹石": 2,
+       "诅咒样本": 2
+      }
      },
      {
       "name": "玄铁盔甲",
@@ -541,7 +705,11 @@
       "set_name": "玄铁套",
       "learn_level": 3,
       "armor": 21,
-      "attack": 12
+      "attack": 12,
+      "materials": {
+       "诅咒样本": 2,
+       "妖精翅膀": 2
+      }
      },
      {
       "name": "玄铁裤腿",
@@ -549,7 +717,11 @@
       "set_name": "玄铁套",
       "learn_level": 3,
       "armor": 14,
-      "attack": 4
+      "attack": 4,
+      "materials": {
+       "妖精翅膀": 2,
+       "藤心": 2
+      }
      },
      {
       "name": "玄铁战靴",
@@ -558,7 +730,11 @@
       "learn_level": 3,
       "armor": 10,
       "attack": 14,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "藤心": 2,
+       "阵纹石": 2
+      }
      }
     ],
     "bonus_2": {
@@ -585,7 +761,11 @@
       "learn_level": 3,
       "armor": 10,
       "attack": 7,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "木刻符": 2,
+       "净化砂": 2
+      }
      },
      {
       "name": "疾风盔甲",
@@ -593,7 +773,11 @@
       "set_name": "疾风套",
       "learn_level": 3,
       "armor": 20,
-      "attack": 13
+      "attack": 13,
+      "materials": {
+       "净化砂": 2,
+       "毒刺": 2
+      }
      },
      {
       "name": "疾风裤腿",
@@ -601,7 +785,11 @@
       "set_name": "疾风套",
       "learn_level": 3,
       "armor": 13,
-      "attack": 5
+      "attack": 5,
+      "materials": {
+       "毒刺": 2,
+       "法师杖头": 2
+      }
      },
      {
       "name": "疾风战靴",
@@ -610,7 +798,11 @@
       "learn_level": 3,
       "armor": 9,
       "attack": 15,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "法师杖头": 2,
+       "木刻符": 2
+      }
      }
     ],
     "bonus_2": {
@@ -637,7 +829,11 @@
       "learn_level": 3,
       "armor": 9,
       "attack": 8,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "毒刺": 2,
+       "古剑碎片": 2
+      }
      },
      {
       "name": "霜纹盔甲",
@@ -645,7 +841,11 @@
       "set_name": "霜纹套",
       "learn_level": 3,
       "armor": 18,
-      "attack": 14
+      "attack": 14,
+      "materials": {
+       "古剑碎片": 2,
+       "诅咒样本": 2
+      }
      },
      {
       "name": "霜纹裤腿",
@@ -653,7 +853,11 @@
       "set_name": "霜纹套",
       "learn_level": 3,
       "armor": 12,
-      "attack": 5
+      "attack": 5,
+      "materials": {
+       "诅咒样本": 2,
+       "法师杖头": 2
+      }
      },
      {
       "name": "霜纹战靴",
@@ -662,7 +866,11 @@
       "learn_level": 3,
       "armor": 8,
       "attack": 17,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "法师杖头": 2,
+       "毒刺": 2
+      }
      }
     ],
     "bonus_2": {
@@ -689,7 +897,11 @@
       "learn_level": 3,
       "armor": 9,
       "attack": 9,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "藤心": 2,
+       "战场残铁": 2
+      }
      },
      {
       "name": "秘银盔甲",
@@ -697,7 +909,11 @@
       "set_name": "秘银套",
       "learn_level": 3,
       "armor": 17,
-      "attack": 15
+      "attack": 15,
+      "materials": {
+       "战场残铁": 2,
+       "妖精翅膀": 2
+      }
      },
      {
       "name": "秘银裤腿",
@@ -705,7 +921,11 @@
       "set_name": "秘银套",
       "learn_level": 3,
       "armor": 11,
-      "attack": 6
+      "attack": 6,
+      "materials": {
+       "妖精翅膀": 2,
+       "古剑碎片": 2
+      }
      },
      {
       "name": "秘银战靴",
@@ -714,7 +934,11 @@
       "learn_level": 3,
       "armor": 8,
       "attack": 18,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "古剑碎片": 2,
+       "藤心": 2
+      }
      }
     ],
     "bonus_2": {
@@ -741,7 +965,11 @@
       "learn_level": 3,
       "armor": 8,
       "attack": 10,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "冰狼心": 2,
+       "妖精翅膀": 2
+      }
      },
      {
       "name": "星辉盔甲",
@@ -749,7 +977,11 @@
       "set_name": "星辉套",
       "learn_level": 3,
       "armor": 15,
-      "attack": 16
+      "attack": 16,
+      "materials": {
+       "妖精翅膀": 2,
+       "矿脉样本": 2
+      }
      },
      {
       "name": "星辉裤腿",
@@ -757,7 +989,11 @@
       "set_name": "星辉套",
       "learn_level": 3,
       "armor": 10,
-      "attack": 6
+      "attack": 6,
+      "materials": {
+       "矿脉样本": 2,
+       "星辰砂": 2
+      }
      },
      {
       "name": "星辉战靴",
@@ -766,7 +1002,11 @@
       "learn_level": 3,
       "armor": 7,
       "attack": 20,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "星辰砂": 2,
+       "冰狼心": 2
+      }
      }
     ],
     "bonus_2": {
@@ -793,7 +1033,11 @@
       "learn_level": 4,
       "armor": 21,
       "attack": 14,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "裂隙晶": 2,
+       "蠕虫甲": 2
+      }
      },
      {
       "name": "烈阳盔甲",
@@ -801,7 +1045,11 @@
       "set_name": "烈阳套",
       "learn_level": 4,
       "armor": 39,
-      "attack": 24
+      "attack": 24,
+      "materials": {
+       "蠕虫甲": 2,
+       "矿石": 2
+      }
      },
      {
       "name": "烈阳裤腿",
@@ -809,7 +1057,11 @@
       "set_name": "烈阳套",
       "learn_level": 4,
       "armor": 26,
-      "attack": 9
+      "attack": 9,
+      "materials": {
+       "矿石": 2,
+       "食梦粉": 2
+      }
      },
      {
       "name": "烈阳战靴",
@@ -818,7 +1070,11 @@
       "learn_level": 4,
       "armor": 18,
       "attack": 28,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "食梦粉": 2,
+       "裂隙晶": 2
+      }
      }
     ],
     "bonus_2": {
@@ -845,7 +1101,11 @@
       "learn_level": 4,
       "armor": 19,
       "attack": 15,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "沉船铁锚": 2,
+       "要塞铁片": 2
+      }
      },
      {
       "name": "寒月盔甲",
@@ -853,7 +1113,11 @@
       "set_name": "寒月套",
       "learn_level": 4,
       "armor": 36,
-      "attack": 26
+      "attack": 26,
+      "materials": {
+       "要塞铁片": 2,
+       "瘟疫样本": 2
+      }
      },
      {
       "name": "寒月裤腿",
@@ -861,7 +1125,11 @@
       "set_name": "寒月套",
       "learn_level": 4,
       "armor": 24,
-      "attack": 10
+      "attack": 10,
+      "materials": {
+       "瘟疫样本": 2,
+       "墓穴金片": 2
+      }
      },
      {
       "name": "寒月战靴",
@@ -870,7 +1138,11 @@
       "learn_level": 4,
       "armor": 17,
       "attack": 31,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "墓穴金片": 2,
+       "沉船铁锚": 2
+      }
      }
     ],
     "bonus_2": {
@@ -897,7 +1169,11 @@
       "learn_level": 4,
       "armor": 18,
       "attack": 17,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "使者密函": 2,
+       "鳄鱼皮": 2
+      }
      },
      {
       "name": "雷鸣盔甲",
@@ -905,7 +1181,11 @@
       "set_name": "雷鸣套",
       "learn_level": 4,
       "armor": 34,
-      "attack": 28
+      "attack": 28,
+      "materials": {
+       "鳄鱼皮": 2,
+       "熊胆": 2
+      }
      },
      {
       "name": "雷鸣裤腿",
@@ -913,7 +1193,11 @@
       "set_name": "雷鸣套",
       "learn_level": 4,
       "armor": 22,
-      "attack": 11
+      "attack": 11,
+      "materials": {
+       "熊胆": 2,
+       "血月牙": 2
+      }
      },
      {
       "name": "雷鸣战靴",
@@ -922,7 +1206,11 @@
       "learn_level": 4,
       "armor": 16,
       "attack": 34,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "血月牙": 2,
+       "使者密函": 2
+      }
      }
     ],
     "bonus_2": {
@@ -949,7 +1237,11 @@
       "learn_level": 4,
       "armor": 16,
       "attack": 18,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "沉船铁锚": 2,
+       "秘银块": 2
+      }
      },
      {
       "name": "青锋盔甲",
@@ -957,7 +1249,11 @@
       "set_name": "青锋套",
       "learn_level": 4,
       "armor": 31,
-      "attack": 31
+      "attack": 31,
+      "materials": {
+       "秘银块": 2,
+       "狂化晶核": 2
+      }
      },
      {
       "name": "青锋裤腿",
@@ -965,7 +1261,11 @@
       "set_name": "青锋套",
       "learn_level": 4,
       "armor": 21,
-      "attack": 12
+      "attack": 12,
+      "materials": {
+       "狂化晶核": 2,
+       "商队旗": 2
+      }
      },
      {
       "name": "青锋战靴",
@@ -974,7 +1274,11 @@
       "learn_level": 4,
       "armor": 14,
       "attack": 37,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "商队旗": 2,
+       "沉船铁锚": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1001,7 +1305,11 @@
       "learn_level": 4,
       "armor": 15,
       "attack": 20,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "巨鳄牙": 2,
+       "血月牙": 2
+      }
      },
      {
       "name": "暗夜盔甲",
@@ -1009,7 +1317,11 @@
       "set_name": "暗夜套",
       "learn_level": 4,
       "armor": 29,
-      "attack": 33
+      "attack": 33,
+      "materials": {
+       "血月牙": 2,
+       "裂隙晶": 2
+      }
      },
      {
       "name": "暗夜裤腿",
@@ -1017,7 +1329,11 @@
       "set_name": "暗夜套",
       "learn_level": 4,
       "armor": 19,
-      "attack": 13
+      "attack": 13,
+      "materials": {
+       "裂隙晶": 2,
+       "雷鸟羽": 2
+      }
      },
      {
       "name": "暗夜战靴",
@@ -1026,7 +1342,11 @@
       "learn_level": 4,
       "armor": 13,
       "attack": 40,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "雷鸟羽": 2,
+       "巨鳄牙": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1053,7 +1373,11 @@
       "learn_level": 5,
       "armor": 36,
       "attack": 26,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "神官玉牌": 2,
+       "死灵法典": 2
+      }
      },
      {
       "name": "赤霄盔甲",
@@ -1061,7 +1385,11 @@
       "set_name": "赤霄套",
       "learn_level": 5,
       "armor": 68,
-      "attack": 44
+      "attack": 44,
+      "materials": {
+       "死灵法典": 2,
+       "堕化圣契": 2
+      }
      },
      {
       "name": "赤霄裤腿",
@@ -1069,7 +1397,11 @@
       "set_name": "赤霄套",
       "learn_level": 5,
       "armor": 45,
-      "attack": 17
+      "attack": 17,
+      "materials": {
+       "堕化圣契": 2,
+       "炎魔之心": 2
+      }
      },
      {
       "name": "赤霄战靴",
@@ -1078,7 +1410,11 @@
       "learn_level": 5,
       "armor": 31,
       "attack": 52,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "炎魔之心": 2,
+       "神官玉牌": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1105,7 +1441,11 @@
       "learn_level": 5,
       "armor": 34,
       "attack": 29,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "天蚀羽": 2,
+       "时空砂": 2
+      }
      },
      {
       "name": "幽冥盔甲",
@@ -1113,7 +1453,11 @@
       "set_name": "幽冥套",
       "learn_level": 5,
       "armor": 63,
-      "attack": 48
+      "attack": 48,
+      "materials": {
+       "时空砂": 2,
+       "冠冕金片": 2
+      }
      },
      {
       "name": "幽冥裤腿",
@@ -1121,7 +1465,11 @@
       "set_name": "幽冥套",
       "learn_level": 5,
       "armor": 42,
-      "attack": 19
+      "attack": 19,
+      "materials": {
+       "冠冕金片": 2,
+       "锈铜钥": 2
+      }
      },
      {
       "name": "幽冥战靴",
@@ -1130,7 +1478,11 @@
       "learn_level": 5,
       "armor": 29,
       "attack": 58,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "锈铜钥": 2,
+       "天蚀羽": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1157,7 +1509,11 @@
       "learn_level": 5,
       "armor": 31,
       "attack": 31,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "时空砂": 2,
+       "暗影教令": 2
+      }
      },
      {
       "name": "霜华盔甲",
@@ -1165,7 +1521,11 @@
       "set_name": "霜华套",
       "learn_level": 5,
       "armor": 59,
-      "attack": 52
+      "attack": 52,
+      "materials": {
+       "暗影教令": 2,
+       "混沌晶核": 2
+      }
      },
      {
       "name": "霜华裤腿",
@@ -1173,7 +1533,11 @@
       "set_name": "霜华套",
       "learn_level": 5,
       "armor": 39,
-      "attack": 21
+      "attack": 21,
+      "materials": {
+       "混沌晶核": 2,
+       "龙牙": 2
+      }
      },
      {
       "name": "霜华战靴",
@@ -1182,7 +1546,11 @@
       "learn_level": 5,
       "armor": 27,
       "attack": 63,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "龙牙": 2,
+       "时空砂": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1209,7 +1577,11 @@
       "learn_level": 5,
       "armor": 29,
       "attack": 34,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "幽灵铁锚": 2,
+       "古龙鳞": 2
+      }
      },
      {
       "name": "雷霆盔甲",
@@ -1217,7 +1589,11 @@
       "set_name": "雷霆套",
       "learn_level": 5,
       "armor": 54,
-      "attack": 57
+      "attack": 57,
+      "materials": {
+       "古龙鳞": 2,
+       "熔火犬牙": 2
+      }
      },
      {
       "name": "雷霆裤腿",
@@ -1225,7 +1601,11 @@
       "set_name": "雷霆套",
       "learn_level": 5,
       "armor": 36,
-      "attack": 22
+      "attack": 22,
+      "materials": {
+       "熔火犬牙": 2,
+       "深渊铁令": 2
+      }
      },
      {
       "name": "雷霆战靴",
@@ -1234,7 +1614,11 @@
       "learn_level": 5,
       "armor": 25,
       "attack": 68,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "深渊铁令": 2,
+       "幽灵铁锚": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1261,7 +1645,11 @@
       "learn_level": 5,
       "armor": 26,
       "attack": 36,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "熔火犬牙": 2,
+       "幽灵铁锚": 2
+      }
      },
      {
       "name": "玄冰盔甲",
@@ -1269,7 +1657,11 @@
       "set_name": "玄冰套",
       "learn_level": 5,
       "armor": 50,
-      "attack": 61
+      "attack": 61,
+      "materials": {
+       "幽灵铁锚": 2,
+       "时空砂": 2
+      }
      },
      {
       "name": "玄冰裤腿",
@@ -1277,7 +1669,11 @@
       "set_name": "玄冰套",
       "learn_level": 5,
       "armor": 33,
-      "attack": 24
+      "attack": 24,
+      "materials": {
+       "时空砂": 2,
+       "虚空碎片": 2
+      }
      },
      {
       "name": "玄冰战靴",
@@ -1286,7 +1682,11 @@
       "learn_level": 5,
       "armor": 23,
       "attack": 73,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "虚空碎片": 2,
+       "熔火犬牙": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1313,7 +1713,11 @@
       "learn_level": 6,
       "armor": 57,
       "attack": 45,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "六翼龙鳞": 2,
+       "天罚之矛": 2
+      }
      },
      {
       "name": "鬼泣盔甲",
@@ -1321,7 +1725,11 @@
       "set_name": "鬼泣套",
       "learn_level": 6,
       "armor": 108,
-      "attack": 76
+      "attack": 76,
+      "materials": {
+       "天罚之矛": 2,
+       "黄昏之羽": 2
+      }
      },
      {
       "name": "鬼泣裤腿",
@@ -1329,7 +1737,11 @@
       "set_name": "鬼泣套",
       "learn_level": 6,
       "armor": 72,
-      "attack": 30
+      "attack": 30,
+      "materials": {
+       "黄昏之羽": 2,
+       "神血瓶": 2
+      }
      },
      {
       "name": "鬼泣战靴",
@@ -1338,7 +1750,11 @@
       "learn_level": 6,
       "armor": 50,
       "attack": 91,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "神血瓶": 2,
+       "六翼龙鳞": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1365,7 +1781,11 @@
       "learn_level": 6,
       "armor": 53,
       "attack": 50,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "文明遗物": 2,
+       "星之泪": 2
+      }
      },
      {
       "name": "血饮盔甲",
@@ -1373,7 +1793,11 @@
       "set_name": "血饮套",
       "learn_level": 6,
       "armor": 100,
-      "attack": 83
+      "attack": 83,
+      "materials": {
+       "星之泪": 2,
+       "魔将铁令": 2
+      }
      },
      {
       "name": "血饮裤腿",
@@ -1381,7 +1805,11 @@
       "set_name": "血饮套",
       "learn_level": 6,
       "armor": 67,
-      "attack": 33
+      "attack": 33,
+      "materials": {
+       "魔将铁令": 2,
+       "创世残片": 2
+      }
      },
      {
       "name": "血饮战靴",
@@ -1390,7 +1818,11 @@
       "learn_level": 6,
       "armor": 47,
       "attack": 100,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "创世残片": 2,
+       "文明遗物": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1417,7 +1849,11 @@
       "learn_level": 6,
       "armor": 49,
       "attack": 54,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "黑曜石印": 2,
+       "不死草": 2
+      }
      },
      {
       "name": "蚀骨盔甲",
@@ -1425,7 +1861,11 @@
       "set_name": "蚀骨套",
       "learn_level": 6,
       "armor": 93,
-      "attack": 91
+      "attack": 91,
+      "materials": {
+       "不死草": 2,
+       "天罚之矛": 2
+      }
      },
      {
       "name": "蚀骨裤腿",
@@ -1433,7 +1873,11 @@
       "set_name": "蚀骨套",
       "learn_level": 6,
       "armor": 62,
-      "attack": 36
+      "attack": 36,
+      "materials": {
+       "天罚之矛": 2,
+       "永恒水滴": 2
+      }
      },
      {
       "name": "蚀骨战靴",
@@ -1442,7 +1886,11 @@
       "learn_level": 6,
       "armor": 43,
       "attack": 109,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "永恒水滴": 2,
+       "黑曜石印": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1469,7 +1917,11 @@
       "learn_level": 6,
       "armor": 46,
       "attack": 59,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "巨头徽记": 2,
+       "神血瓶": 2
+      }
      },
      {
       "name": "幽魂盔甲",
@@ -1477,7 +1929,11 @@
       "set_name": "幽魂套",
       "learn_level": 6,
       "armor": 86,
-      "attack": 98
+      "attack": 98,
+      "materials": {
+       "神血瓶": 2,
+       "天灾之核": 2
+      }
      },
      {
       "name": "幽魂裤腿",
@@ -1485,7 +1941,11 @@
       "set_name": "幽魂套",
       "learn_level": 6,
       "armor": 57,
-      "attack": 39
+      "attack": 39,
+      "materials": {
+       "天灾之核": 2,
+       "魔将血": 2
+      }
      },
      {
       "name": "幽魂战靴",
@@ -1494,7 +1954,11 @@
       "learn_level": 6,
       "armor": 40,
       "attack": 118,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "魔将血": 2,
+       "巨头徽记": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1521,7 +1985,11 @@
       "learn_level": 6,
       "armor": 42,
       "attack": 63,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "结界核心": 2,
+       "创世残片": 2
+      }
      },
      {
       "name": "罗刹盔甲",
@@ -1529,7 +1997,11 @@
       "set_name": "罗刹套",
       "learn_level": 6,
       "armor": 79,
-      "attack": 106
+      "attack": 106,
+      "materials": {
+       "创世残片": 2,
+       "封印符文": 2
+      }
      },
      {
       "name": "罗刹裤腿",
@@ -1537,7 +2009,11 @@
       "set_name": "罗刹套",
       "learn_level": 6,
       "armor": 52,
-      "attack": 42
+      "attack": 42,
+      "materials": {
+       "封印符文": 2,
+       "六翼龙鳞": 2
+      }
      },
      {
       "name": "罗刹战靴",
@@ -1546,7 +2022,11 @@
       "learn_level": 6,
       "armor": 36,
       "attack": 127,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "六翼龙鳞": 2,
+       "结界核心": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1573,7 +2053,11 @@
       "learn_level": 7,
       "armor": 91,
       "attack": 76,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "长老龙鳞": 2,
+       "议会议事牌": 2
+      }
      },
      {
       "name": "天罡盔甲",
@@ -1581,7 +2065,11 @@
       "set_name": "天罡套",
       "learn_level": 7,
       "armor": 171,
-      "attack": 128
+      "attack": 128,
+      "materials": {
+       "议会议事牌": 2,
+       "亘古印记": 2
+      }
      },
      {
       "name": "天罡裤腿",
@@ -1589,7 +2077,11 @@
       "set_name": "天罡套",
       "learn_level": 7,
       "armor": 114,
-      "attack": 51
+      "attack": 51,
+      "materials": {
+       "亘古印记": 2,
+       "虚空令": 2
+      }
      },
      {
       "name": "天罡战靴",
@@ -1598,7 +2090,11 @@
       "learn_level": 7,
       "armor": 79,
       "attack": 153,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "虚空令": 2,
+       "长老龙鳞": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1625,7 +2121,11 @@
       "learn_level": 7,
       "armor": 85,
       "attack": 84,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "虚无之尘": 2,
+       "永恒鳞": 2
+      }
      },
      {
       "name": "星辰盔甲",
@@ -1633,7 +2133,11 @@
       "set_name": "星辰套",
       "learn_level": 7,
       "armor": 159,
-      "attack": 140
+      "attack": 140,
+      "materials": {
+       "永恒鳞": 2,
+       "天道碑文": 2
+      }
      },
      {
       "name": "星辰裤腿",
@@ -1641,7 +2145,11 @@
       "set_name": "星辰套",
       "learn_level": 7,
       "armor": 106,
-      "attack": 56
+      "attack": 56,
+      "materials": {
+       "天道碑文": 2,
+       "神域印记": 2
+      }
      },
      {
       "name": "星辰战靴",
@@ -1650,7 +2158,11 @@
       "learn_level": 7,
       "armor": 74,
       "attack": 168,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "神域印记": 2,
+       "虚无之尘": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1677,7 +2189,11 @@
       "learn_level": 7,
       "armor": 79,
       "attack": 92,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "神域印记": 2,
+       "深渊锁链": 2
+      }
      },
      {
       "name": "日月盔甲",
@@ -1685,7 +2201,11 @@
       "set_name": "日月套",
       "learn_level": 7,
       "armor": 148,
-      "attack": 153
+      "attack": 153,
+      "materials": {
+       "深渊锁链": 2,
+       "神器晶核": 2
+      }
      },
      {
       "name": "日月裤腿",
@@ -1693,7 +2213,11 @@
       "set_name": "日月套",
       "learn_level": 7,
       "armor": 98,
-      "attack": 61
+      "attack": 61,
+      "materials": {
+       "神器晶核": 2,
+       "教皇权冠": 2
+      }
      },
      {
       "name": "日月战靴",
@@ -1702,7 +2226,11 @@
       "learn_level": 7,
       "armor": 69,
       "attack": 184,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "教皇权冠": 2,
+       "神域印记": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1729,7 +2257,11 @@
       "learn_level": 7,
       "armor": 72,
       "attack": 99,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "星兽晶核": 2,
+       "长老龙鳞": 2
+      }
      },
      {
       "name": "苍穹盔甲",
@@ -1737,7 +2269,11 @@
       "set_name": "苍穹套",
       "learn_level": 7,
       "armor": 136,
-      "attack": 166
+      "attack": 166,
+      "materials": {
+       "长老龙鳞": 2,
+       "亘古印记": 2
+      }
      },
      {
       "name": "苍穹裤腿",
@@ -1745,7 +2281,11 @@
       "set_name": "苍穹套",
       "learn_level": 7,
       "armor": 91,
-      "attack": 66
+      "attack": 66,
+      "materials": {
+       "亘古印记": 2,
+       "世界之心": 2
+      }
      },
      {
       "name": "苍穹战靴",
@@ -1754,7 +2294,11 @@
       "learn_level": 7,
       "armor": 63,
       "attack": 199,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "世界之心": 2,
+       "星兽晶核": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1781,7 +2325,11 @@
       "learn_level": 7,
       "armor": 66,
       "attack": 107,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "世界之心": 2,
+       "亘古印记": 2
+      }
      },
      {
       "name": "无极盔甲",
@@ -1789,7 +2337,11 @@
       "set_name": "无极套",
       "learn_level": 7,
       "armor": 125,
-      "attack": 179
+      "attack": 179,
+      "materials": {
+       "亘古印记": 2,
+       "混沌源": 2
+      }
      },
      {
       "name": "无极裤腿",
@@ -1797,7 +2349,11 @@
       "set_name": "无极套",
       "learn_level": 7,
       "armor": 83,
-      "attack": 71
+      "attack": 71,
+      "materials": {
+       "混沌源": 2,
+       "恶魔王冠": 2
+      }
      },
      {
       "name": "无极战靴",
@@ -1806,7 +2362,11 @@
       "learn_level": 7,
       "armor": 58,
       "attack": 215,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "恶魔王冠": 2,
+       "世界之心": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1833,7 +2393,11 @@
       "learn_level": 8,
       "armor": 139,
       "attack": 124,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "太阳之核": 2,
+       "冥府之钥": 2
+      }
      },
      {
       "name": "仙灵盔甲",
@@ -1841,7 +2405,11 @@
       "set_name": "仙灵套",
       "learn_level": 8,
       "armor": 261,
-      "attack": 208
+      "attack": 208,
+      "materials": {
+       "冥府之钥": 2,
+       "审判印记": 2
+      }
      },
      {
       "name": "仙灵裤腿",
@@ -1849,7 +2417,11 @@
       "set_name": "仙灵套",
       "learn_level": 8,
       "armor": 174,
-      "attack": 83
+      "attack": 83,
+      "materials": {
+       "审判印记": 2,
+       "原初碎片": 2
+      }
      },
      {
       "name": "仙灵战靴",
@@ -1858,7 +2430,11 @@
       "learn_level": 8,
       "armor": 121,
       "attack": 249,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "原初碎片": 2,
+       "太阳之核": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1885,7 +2461,11 @@
       "learn_level": 8,
       "armor": 129,
       "attack": 137,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "起源之石": 2,
+       "炼狱之火": 2
+      }
      },
      {
       "name": "太虚盔甲",
@@ -1893,7 +2473,11 @@
       "set_name": "太虚套",
       "learn_level": 8,
       "armor": 243,
-      "attack": 228
+      "attack": 228,
+      "materials": {
+       "炼狱之火": 2,
+       "真理之典": 2
+      }
      },
      {
       "name": "太虚裤腿",
@@ -1901,7 +2485,11 @@
       "set_name": "太虚套",
       "learn_level": 8,
       "armor": 162,
-      "attack": 91
+      "attack": 91,
+      "materials": {
+       "真理之典": 2,
+       "轮回钥匙": 2
+      }
      },
      {
       "name": "太虚战靴",
@@ -1910,7 +2498,11 @@
       "learn_level": 8,
       "armor": 113,
       "attack": 274,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "轮回钥匙": 2,
+       "起源之石": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1937,7 +2529,11 @@
       "learn_level": 8,
       "armor": 120,
       "attack": 149,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "原初碎片": 2,
+       "先知法杖": 2
+      }
      },
      {
       "name": "长生盔甲",
@@ -1945,7 +2541,11 @@
       "set_name": "长生套",
       "learn_level": 8,
       "armor": 226,
-      "attack": 249
+      "attack": 249,
+      "materials": {
+       "先知法杖": 2,
+       "初代魔核": 2
+      }
      },
      {
       "name": "长生裤腿",
@@ -1953,7 +2553,11 @@
       "set_name": "长生套",
       "learn_level": 8,
       "armor": 150,
-      "attack": 99
+      "attack": 99,
+      "materials": {
+       "初代魔核": 2,
+       "轮回之纹": 2
+      }
      },
      {
       "name": "长生战靴",
@@ -1962,7 +2566,11 @@
       "learn_level": 8,
       "armor": 105,
       "attack": 299,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "轮回之纹": 2,
+       "原初碎片": 2
+      }
      }
     ],
     "bonus_2": {
@@ -1989,7 +2597,11 @@
       "learn_level": 8,
       "armor": 111,
       "attack": 162,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "审判印记": 2,
+       "雷劫之石": 2
+      }
      },
      {
       "name": "缥缈盔甲",
@@ -1997,7 +2609,11 @@
       "set_name": "缥缈套",
       "learn_level": 8,
       "armor": 208,
-      "attack": 270
+      "attack": 270,
+      "materials": {
+       "雷劫之石": 2,
+       "轮回之纹": 2
+      }
      },
      {
       "name": "缥缈裤腿",
@@ -2005,7 +2621,11 @@
       "set_name": "缥缈套",
       "learn_level": 8,
       "armor": 139,
-      "attack": 108
+      "attack": 108,
+      "materials": {
+       "轮回之纹": 2,
+       "光暗之心": 2
+      }
      },
      {
       "name": "缥缈战靴",
@@ -2014,7 +2634,11 @@
       "learn_level": 8,
       "armor": 97,
       "attack": 324,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "光暗之心": 2,
+       "审判印记": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2041,7 +2665,11 @@
       "learn_level": 8,
       "armor": 102,
       "attack": 174,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "君王之戒": 2,
+       "真理之典": 2
+      }
      },
      {
       "name": "天音盔甲",
@@ -2049,7 +2677,11 @@
       "set_name": "天音套",
       "learn_level": 8,
       "armor": 191,
-      "attack": 291
+      "attack": 291,
+      "materials": {
+       "真理之典": 2,
+       "光暗之心": 2
+      }
      },
      {
       "name": "天音裤腿",
@@ -2057,7 +2689,11 @@
       "set_name": "天音套",
       "learn_level": 8,
       "armor": 127,
-      "attack": 116
+      "attack": 116,
+      "materials": {
+       "光暗之心": 2,
+       "轮回钥匙": 2
+      }
      },
      {
       "name": "天音战靴",
@@ -2066,7 +2702,11 @@
       "learn_level": 8,
       "armor": 89,
       "attack": 349,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "轮回钥匙": 2,
+       "君王之戒": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2093,7 +2733,11 @@
       "learn_level": 9,
       "armor": 211,
       "attack": 204,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "终结之核": 2,
+       "命运之心": 2
+      }
      },
      {
       "name": "神威盔甲",
@@ -2101,7 +2745,11 @@
       "set_name": "神威套",
       "learn_level": 9,
       "armor": 396,
-      "attack": 340
+      "attack": 340,
+      "materials": {
+       "命运之心": 2,
+       "终焉钥匙": 2
+      }
      },
      {
       "name": "神威裤腿",
@@ -2109,7 +2757,11 @@
       "set_name": "神威套",
       "learn_level": 9,
       "armor": 264,
-      "attack": 136
+      "attack": 136,
+      "materials": {
+       "终焉钥匙": 2,
+       "诸天之印": 2
+      }
      },
      {
       "name": "神威战靴",
@@ -2118,7 +2770,11 @@
       "learn_level": 9,
       "armor": 184,
       "attack": 408,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "诸天之印": 2,
+       "终结之核": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2145,7 +2801,11 @@
       "learn_level": 9,
       "armor": 197,
       "attack": 224,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "终结之核": 2,
+       "世界心跳": 2
+      }
      },
      {
       "name": "创世盔甲",
@@ -2153,7 +2813,11 @@
       "set_name": "创世套",
       "learn_level": 9,
       "armor": 369,
-      "attack": 374
+      "attack": 374,
+      "materials": {
+       "世界心跳": 2,
+       "永恒之息": 2
+      }
      },
      {
       "name": "创世裤腿",
@@ -2161,7 +2825,11 @@
       "set_name": "创世套",
       "learn_level": 9,
       "armor": 246,
-      "attack": 149
+      "attack": 149,
+      "materials": {
+       "永恒之息": 2,
+       "宇宙之核": 2
+      }
      },
      {
       "name": "创世战靴",
@@ -2170,7 +2838,11 @@
       "learn_level": 9,
       "armor": 172,
       "attack": 448,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "宇宙之核": 2,
+       "终结之核": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2197,7 +2869,11 @@
       "learn_level": 9,
       "armor": 183,
       "attack": 244,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "时间之源": 2,
+       "本源之光": 2
+      }
      },
      {
       "name": "永恒盔甲",
@@ -2205,7 +2881,11 @@
       "set_name": "永恒套",
       "learn_level": 9,
       "armor": 343,
-      "attack": 408
+      "attack": 408,
+      "materials": {
+       "本源之光": 2,
+       "永恒之暗": 2
+      }
      },
      {
       "name": "永恒裤腿",
@@ -2213,7 +2893,11 @@
       "set_name": "永恒套",
       "learn_level": 9,
       "armor": 228,
-      "attack": 163
+      "attack": 163,
+      "materials": {
+       "永恒之暗": 2,
+       "神性精华": 2
+      }
      },
      {
       "name": "永恒战靴",
@@ -2222,7 +2906,11 @@
       "learn_level": 9,
       "armor": 160,
       "attack": 489,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "神性精华": 2,
+       "时间之源": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2249,7 +2937,11 @@
       "learn_level": 9,
       "armor": 168,
       "attack": 265,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "终极神核": 2,
+       "神性精华": 2
+      }
      },
      {
       "name": "混沌盔甲",
@@ -2257,7 +2949,11 @@
       "set_name": "混沌套",
       "learn_level": 9,
       "armor": 316,
-      "attack": 442
+      "attack": 442,
+      "materials": {
+       "神性精华": 2,
+       "议会玉印": 2
+      }
      },
      {
       "name": "混沌裤腿",
@@ -2265,7 +2961,11 @@
       "set_name": "混沌套",
       "learn_level": 9,
       "armor": 211,
-      "attack": 176
+      "attack": 176,
+      "materials": {
+       "议会玉印": 2,
+       "终结之核": 2
+      }
      },
      {
       "name": "混沌战靴",
@@ -2274,7 +2974,11 @@
       "learn_level": 9,
       "armor": 147,
       "attack": 530,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "终结之核": 2,
+       "终极神核": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2301,7 +3005,11 @@
       "learn_level": 9,
       "armor": 154,
       "attack": 285,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "虚空本源": 2,
+       "灭世神格": 2
+      }
      },
      {
       "name": "大道盔甲",
@@ -2309,7 +3017,11 @@
       "set_name": "大道套",
       "learn_level": 9,
       "armor": 290,
-      "attack": 476
+      "attack": 476,
+      "materials": {
+       "灭世神格": 2,
+       "审判终极印": 2
+      }
      },
      {
       "name": "大道裤腿",
@@ -2317,7 +3029,11 @@
       "set_name": "大道套",
       "learn_level": 9,
       "armor": 193,
-      "attack": 190
+      "attack": 190,
+      "materials": {
+       "审判终极印": 2,
+       "灵魂之珠": 2
+      }
      },
      {
       "name": "大道战靴",
@@ -2326,7 +3042,11 @@
       "learn_level": 9,
       "armor": 135,
       "attack": 571,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "灵魂之珠": 2,
+       "虚空本源": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2355,7 +3075,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 1,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "狼牙": 2,
+       "乌鸦羽": 2
+      }
      },
      {
       "name": "粗布魔法袍",
@@ -2363,7 +3087,11 @@
       "set_name": "粗布套",
       "learn_level": 1,
       "armor": 5,
-      "magic": 2
+      "magic": 2,
+      "materials": {
+       "乌鸦羽": 2,
+       "狼皮": 2
+      }
      },
      {
       "name": "粗布魔法裙",
@@ -2371,7 +3099,11 @@
       "set_name": "粗布套",
       "learn_level": 1,
       "armor": 3,
-      "magic": 1
+      "magic": 1,
+      "materials": {
+       "狼皮": 2,
+       "木马": 2
+      }
      },
      {
       "name": "粗布法靴",
@@ -2380,7 +3112,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 2,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "木马": 2,
+       "狼牙": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2407,7 +3143,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 1,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "粮袋": 2,
+       "铜砂": 2
+      }
      },
      {
       "name": "见习魔法袍",
@@ -2415,7 +3155,11 @@
       "set_name": "见习套",
       "learn_level": 1,
       "armor": 5,
-      "magic": 2
+      "magic": 2,
+      "materials": {
+       "铜砂": 2,
+       "木材": 2
+      }
      },
      {
       "name": "见习魔法裙",
@@ -2423,7 +3167,11 @@
       "set_name": "见习套",
       "learn_level": 1,
       "armor": 3,
-      "magic": 1
+      "magic": 1,
+      "materials": {
+       "木材": 2,
+       "鼠须草": 2
+      }
      },
      {
       "name": "见习法靴",
@@ -2432,7 +3180,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 3,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "鼠须草": 2,
+       "粮袋": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2459,7 +3211,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 1,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "虫壳": 2,
+       "桥钉": 2
+      }
      },
      {
       "name": "铁皮魔法袍",
@@ -2467,7 +3223,11 @@
       "set_name": "铁皮套",
       "learn_level": 1,
       "armor": 4,
-      "magic": 2
+      "magic": 2,
+      "materials": {
+       "桥钉": 2,
+       "木材": 2
+      }
      },
      {
       "name": "铁皮魔法裙",
@@ -2475,7 +3235,11 @@
       "set_name": "铁皮套",
       "learn_level": 1,
       "armor": 3,
-      "magic": 1
+      "magic": 1,
+      "materials": {
+       "木材": 2,
+       "鱼鳞片": 2
+      }
      },
      {
       "name": "铁皮法靴",
@@ -2484,7 +3248,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 3,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "鱼鳞片": 2,
+       "虫壳": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2511,7 +3279,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 1,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "藤蔓": 2,
+       "野兔皮": 2
+      }
      },
      {
       "name": "新兵魔法袍",
@@ -2519,7 +3291,11 @@
       "set_name": "新兵套",
       "learn_level": 1,
       "armor": 4,
-      "magic": 3
+      "magic": 3,
+      "materials": {
+       "野兔皮": 2,
+       "木材": 2
+      }
      },
      {
       "name": "新兵魔法裙",
@@ -2527,7 +3303,11 @@
       "set_name": "新兵套",
       "learn_level": 1,
       "armor": 2,
-      "magic": 1
+      "magic": 1,
+      "materials": {
+       "木材": 2,
+       "鱼鳞片": 2
+      }
      },
      {
       "name": "新兵法靴",
@@ -2536,7 +3316,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 3,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "鱼鳞片": 2,
+       "藤蔓": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2563,7 +3347,11 @@
       "learn_level": 1,
       "armor": 2,
       "magic": 2,
-      "mp_reduce": 0.036
+      "mp_reduce": 0.036,
+      "materials": {
+       "狼皮": 2,
+       "油灯": 2
+      }
      },
      {
       "name": "学徒魔法袍",
@@ -2571,7 +3359,11 @@
       "set_name": "学徒套",
       "learn_level": 1,
       "armor": 3,
-      "magic": 3
+      "magic": 3,
+      "materials": {
+       "油灯": 2,
+       "旧布片": 2
+      }
      },
      {
       "name": "学徒魔法裙",
@@ -2579,7 +3371,11 @@
       "set_name": "学徒套",
       "learn_level": 1,
       "armor": 2,
-      "magic": 1
+      "magic": 1,
+      "materials": {
+       "旧布片": 2,
+       "晨露草": 2
+      }
      },
      {
       "name": "学徒法靴",
@@ -2588,7 +3384,11 @@
       "learn_level": 1,
       "armor": 1,
       "magic": 4,
-      "dmg_reduce": 0.025
+      "dmg_reduce": 0.025,
+      "materials": {
+       "晨露草": 2,
+       "狼皮": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2615,7 +3415,11 @@
       "learn_level": 2,
       "armor": 5,
       "magic": 3,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "蜂蜜": 2,
+       "矿工头灯": 2
+      }
      },
      {
       "name": "精铁魔法袍",
@@ -2623,7 +3427,11 @@
       "set_name": "精铁套",
       "learn_level": 2,
       "armor": 10,
-      "magic": 5
+      "magic": 5,
+      "materials": {
+       "矿工头灯": 2,
+       "匣心铁": 2
+      }
      },
      {
       "name": "精铁魔法裙",
@@ -2631,7 +3439,11 @@
       "set_name": "精铁套",
       "learn_level": 2,
       "armor": 7,
-      "magic": 2
+      "magic": 2,
+      "materials": {
+       "匣心铁": 2,
+       "泉眼石": 2
+      }
      },
      {
       "name": "精铁法靴",
@@ -2640,7 +3452,11 @@
       "learn_level": 2,
       "armor": 5,
       "magic": 6,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "泉眼石": 2,
+       "蜂蜜": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2667,7 +3483,11 @@
       "learn_level": 2,
       "armor": 5,
       "magic": 3,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "船钉": 2,
+       "夜色花": 2
+      }
      },
      {
       "name": "猎风魔法袍",
@@ -2675,7 +3495,11 @@
       "set_name": "猎风套",
       "learn_level": 2,
       "armor": 10,
-      "magic": 6
+      "magic": 6,
+      "materials": {
+       "夜色花": 2,
+       "猫铃铛": 2
+      }
      },
      {
       "name": "猎风魔法裙",
@@ -2683,7 +3507,11 @@
       "set_name": "猎风套",
       "learn_level": 2,
       "armor": 6,
-      "magic": 2
+      "magic": 2,
+      "materials": {
+       "猫铃铛": 2,
+       "泉眼石": 2
+      }
      },
      {
       "name": "猎风法靴",
@@ -2692,7 +3520,11 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 7,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "泉眼石": 2,
+       "船钉": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2719,7 +3551,11 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 4,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "夜色花": 2,
+       "庙石": 2
+      }
      },
      {
       "name": "游侠魔法袍",
@@ -2727,7 +3563,11 @@
       "set_name": "游侠套",
       "learn_level": 2,
       "armor": 9,
-      "magic": 6
+      "magic": 6,
+      "materials": {
+       "庙石": 2,
+       "旧纸页": 2
+      }
      },
      {
       "name": "游侠魔法裙",
@@ -2735,7 +3575,11 @@
       "set_name": "游侠套",
       "learn_level": 2,
       "armor": 6,
-      "magic": 2
+      "magic": 2,
+      "materials": {
+       "旧纸页": 2,
+       "船钉": 2
+      }
      },
      {
       "name": "游侠法靴",
@@ -2744,7 +3588,11 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 8,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "船钉": 2,
+       "夜色花": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2771,7 +3619,11 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 4,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "夜色花": 2,
+       "蜂蜜": 2
+      }
      },
      {
       "name": "骑士魔法袍",
@@ -2779,7 +3631,11 @@
       "set_name": "骑士套",
       "learn_level": 2,
       "armor": 8,
-      "magic": 7
+      "magic": 7,
+      "materials": {
+       "蜂蜜": 2,
+       "铜戒": 2
+      }
      },
      {
       "name": "骑士魔法裙",
@@ -2787,7 +3643,11 @@
       "set_name": "骑士套",
       "learn_level": 2,
       "armor": 5,
-      "magic": 2
+      "magic": 2,
+      "materials": {
+       "铜戒": 2,
+       "雾精尘": 2
+      }
      },
      {
       "name": "骑士法靴",
@@ -2796,7 +3656,11 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 8,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "雾精尘": 2,
+       "夜色花": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2823,7 +3687,11 @@
       "learn_level": 2,
       "armor": 4,
       "magic": 4,
-      "mp_reduce": 0.042
+      "mp_reduce": 0.042,
+      "materials": {
+       "狼王牙": 2,
+       "巨蜥鳞": 2
+      }
      },
      {
       "name": "月影魔法袍",
@@ -2831,7 +3699,11 @@
       "set_name": "月影套",
       "learn_level": 2,
       "armor": 7,
-      "magic": 7
+      "magic": 7,
+      "materials": {
+       "巨蜥鳞": 2,
+       "蜂蜜": 2
+      }
      },
      {
       "name": "月影魔法裙",
@@ -2839,7 +3711,11 @@
       "set_name": "月影套",
       "learn_level": 2,
       "armor": 5,
-      "magic": 3
+      "magic": 3,
+      "materials": {
+       "蜂蜜": 2,
+       "铜戒": 2
+      }
      },
      {
       "name": "月影法靴",
@@ -2848,7 +3724,11 @@
       "learn_level": 2,
       "armor": 3,
       "magic": 9,
-      "dmg_reduce": 0.03
+      "dmg_reduce": 0.03,
+      "materials": {
+       "铜戒": 2,
+       "狼王牙": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2875,7 +3755,11 @@
       "learn_level": 3,
       "armor": 11,
       "magic": 7,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "毒气囊": 2,
+       "水精石": 2
+      }
      },
      {
       "name": "玄铁魔法袍",
@@ -2883,7 +3767,11 @@
       "set_name": "玄铁套",
       "learn_level": 3,
       "armor": 21,
-      "magic": 12
+      "magic": 12,
+      "materials": {
+       "水精石": 2,
+       "藤心": 2
+      }
      },
      {
       "name": "玄铁魔法裙",
@@ -2891,7 +3779,11 @@
       "set_name": "玄铁套",
       "learn_level": 3,
       "armor": 14,
-      "magic": 4
+      "magic": 4,
+      "materials": {
+       "藤心": 2,
+       "岩甲壳": 2
+      }
      },
      {
       "name": "玄铁法靴",
@@ -2900,7 +3792,11 @@
       "learn_level": 3,
       "armor": 10,
       "magic": 14,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "岩甲壳": 2,
+       "毒气囊": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2927,7 +3823,11 @@
       "learn_level": 3,
       "armor": 10,
       "magic": 7,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "藤心": 2,
+       "残卷页": 2
+      }
      },
      {
       "name": "疾风魔法袍",
@@ -2935,7 +3835,11 @@
       "set_name": "疾风套",
       "learn_level": 3,
       "armor": 20,
-      "magic": 13
+      "magic": 13,
+      "materials": {
+       "残卷页": 2,
+       "诅咒样本": 2
+      }
      },
      {
       "name": "疾风魔法裙",
@@ -2943,7 +3847,11 @@
       "set_name": "疾风套",
       "learn_level": 3,
       "armor": 13,
-      "magic": 5
+      "magic": 5,
+      "materials": {
+       "诅咒样本": 2,
+       "魔虫甲壳": 2
+      }
      },
      {
       "name": "疾风法靴",
@@ -2952,7 +3860,11 @@
       "learn_level": 3,
       "armor": 9,
       "magic": 15,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "魔虫甲壳": 2,
+       "藤心": 2
+      }
      }
     ],
     "bonus_2": {
@@ -2979,7 +3891,11 @@
       "learn_level": 3,
       "armor": 9,
       "magic": 8,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "洞窟晶石": 2,
+       "藤心": 2
+      }
      },
      {
       "name": "霜纹魔法袍",
@@ -2987,7 +3903,11 @@
       "set_name": "霜纹套",
       "learn_level": 3,
       "armor": 18,
-      "magic": 14
+      "magic": 14,
+      "materials": {
+       "藤心": 2,
+       "月光石": 2
+      }
      },
      {
       "name": "霜纹魔法裙",
@@ -2995,7 +3915,11 @@
       "set_name": "霜纹套",
       "learn_level": 3,
       "armor": 12,
-      "magic": 5
+      "magic": 5,
+      "materials": {
+       "月光石": 2,
+       "火蜥鳞": 2
+      }
      },
      {
       "name": "霜纹法靴",
@@ -3004,7 +3928,11 @@
       "learn_level": 3,
       "armor": 8,
       "magic": 17,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "火蜥鳞": 2,
+       "洞窟晶石": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3031,7 +3959,11 @@
       "learn_level": 3,
       "armor": 9,
       "magic": 9,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "朱砂印": 2,
+       "残卷页": 2
+      }
      },
      {
       "name": "秘银魔法袍",
@@ -3039,7 +3971,11 @@
       "set_name": "秘银套",
       "learn_level": 3,
       "armor": 17,
-      "magic": 15
+      "magic": 15,
+      "materials": {
+       "残卷页": 2,
+       "迷雾露": 2
+      }
      },
      {
       "name": "秘银魔法裙",
@@ -3047,7 +3983,11 @@
       "set_name": "秘银套",
       "learn_level": 3,
       "armor": 11,
-      "magic": 6
+      "magic": 6,
+      "materials": {
+       "迷雾露": 2,
+       "亡魂铁": 2
+      }
      },
      {
       "name": "秘银法靴",
@@ -3056,7 +3996,11 @@
       "learn_level": 3,
       "armor": 8,
       "magic": 18,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "亡魂铁": 2,
+       "朱砂印": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3083,7 +4027,11 @@
       "learn_level": 3,
       "armor": 8,
       "magic": 10,
-      "mp_reduce": 0.048
+      "mp_reduce": 0.048,
+      "materials": {
+       "星辰砂": 2,
+       "残卷页": 2
+      }
      },
      {
       "name": "星辉魔法袍",
@@ -3091,7 +4039,11 @@
       "set_name": "星辉套",
       "learn_level": 3,
       "armor": 15,
-      "magic": 16
+      "magic": 16,
+      "materials": {
+       "残卷页": 2,
+       "遗迹图": 2
+      }
      },
      {
       "name": "星辉魔法裙",
@@ -3099,7 +4051,11 @@
       "set_name": "星辉套",
       "learn_level": 3,
       "armor": 10,
-      "magic": 6
+      "magic": 6,
+      "materials": {
+       "遗迹图": 2,
+       "洞窟晶石": 2
+      }
      },
      {
       "name": "星辉法靴",
@@ -3108,7 +4064,11 @@
       "learn_level": 3,
       "armor": 7,
       "magic": 20,
-      "dmg_reduce": 0.035
+      "dmg_reduce": 0.035,
+      "materials": {
+       "洞窟晶石": 2,
+       "星辰砂": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3135,7 +4095,11 @@
       "learn_level": 4,
       "armor": 21,
       "magic": 14,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "使者密函": 2,
+       "符文石": 2
+      }
      },
      {
       "name": "烈阳魔法袍",
@@ -3143,7 +4107,11 @@
       "set_name": "烈阳套",
       "learn_level": 4,
       "armor": 39,
-      "magic": 24
+      "magic": 24,
+      "materials": {
+       "符文石": 2,
+       "鳄鱼皮": 2
+      }
      },
      {
       "name": "烈阳魔法裙",
@@ -3151,7 +4119,11 @@
       "set_name": "烈阳套",
       "learn_level": 4,
       "armor": 26,
-      "magic": 9
+      "magic": 9,
+      "materials": {
+       "鳄鱼皮": 2,
+       "蠕虫甲": 2
+      }
      },
      {
       "name": "烈阳法靴",
@@ -3160,7 +4132,11 @@
       "learn_level": 4,
       "armor": 18,
       "magic": 28,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "蠕虫甲": 2,
+       "使者密函": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3187,7 +4163,11 @@
       "learn_level": 4,
       "armor": 19,
       "magic": 15,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "要塞铁片": 2,
+       "沉船铁锚": 2
+      }
      },
      {
       "name": "寒月魔法袍",
@@ -3195,7 +4175,11 @@
       "set_name": "寒月套",
       "learn_level": 4,
       "armor": 36,
-      "magic": 26
+      "magic": 26,
+      "materials": {
+       "沉船铁锚": 2,
+       "魔狼皮": 2
+      }
      },
      {
       "name": "寒月魔法裙",
@@ -3203,7 +4187,11 @@
       "set_name": "寒月套",
       "learn_level": 4,
       "armor": 24,
-      "magic": 10
+      "magic": 10,
+      "materials": {
+       "魔狼皮": 2,
+       "秘法残卷": 2
+      }
      },
      {
       "name": "寒月法靴",
@@ -3212,7 +4200,11 @@
       "learn_level": 4,
       "armor": 17,
       "magic": 31,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "秘法残卷": 2,
+       "要塞铁片": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3239,7 +4231,11 @@
       "learn_level": 4,
       "armor": 18,
       "magic": 17,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "血月牙": 2,
+       "矿石": 2
+      }
      },
      {
       "name": "雷鸣魔法袍",
@@ -3247,7 +4243,11 @@
       "set_name": "雷鸣套",
       "learn_level": 4,
       "armor": 34,
-      "magic": 28
+      "magic": 28,
+      "materials": {
+       "矿石": 2,
+       "要塞铁片": 2
+      }
      },
      {
       "name": "雷鸣魔法裙",
@@ -3255,7 +4255,11 @@
       "set_name": "雷鸣套",
       "learn_level": 4,
       "armor": 22,
-      "magic": 11
+      "magic": 11,
+      "materials": {
+       "要塞铁片": 2,
+       "鳄鱼皮": 2
+      }
      },
      {
       "name": "雷鸣法靴",
@@ -3264,7 +4268,11 @@
       "learn_level": 4,
       "armor": 16,
       "magic": 34,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "鳄鱼皮": 2,
+       "血月牙": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3291,7 +4299,11 @@
       "learn_level": 4,
       "armor": 16,
       "magic": 18,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "鳄鱼皮": 2,
+       "秘银块": 2
+      }
      },
      {
       "name": "青锋魔法袍",
@@ -3299,7 +4311,11 @@
       "set_name": "青锋套",
       "learn_level": 4,
       "armor": 31,
-      "magic": 31
+      "magic": 31,
+      "materials": {
+       "秘银块": 2,
+       "刺客匕首": 2
+      }
      },
      {
       "name": "青锋魔法裙",
@@ -3307,7 +4323,11 @@
       "set_name": "青锋套",
       "learn_level": 4,
       "armor": 21,
-      "magic": 12
+      "magic": 12,
+      "materials": {
+       "刺客匕首": 2,
+       "沉船铁锚": 2
+      }
      },
      {
       "name": "青锋法靴",
@@ -3316,7 +4336,11 @@
       "learn_level": 4,
       "armor": 14,
       "magic": 37,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "沉船铁锚": 2,
+       "鳄鱼皮": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3343,7 +4367,11 @@
       "learn_level": 4,
       "armor": 15,
       "magic": 20,
-      "mp_reduce": 0.054
+      "mp_reduce": 0.054,
+      "materials": {
+       "使者密函": 2,
+       "矿石": 2
+      }
      },
      {
       "name": "暗夜魔法袍",
@@ -3351,7 +4379,11 @@
       "set_name": "暗夜套",
       "learn_level": 4,
       "armor": 29,
-      "magic": 33
+      "magic": 33,
+      "materials": {
+       "矿石": 2,
+       "雷鸟羽": 2
+      }
      },
      {
       "name": "暗夜魔法裙",
@@ -3359,7 +4391,11 @@
       "set_name": "暗夜套",
       "learn_level": 4,
       "armor": 19,
-      "magic": 13
+      "magic": 13,
+      "materials": {
+       "雷鸟羽": 2,
+       "神木心": 2
+      }
      },
      {
       "name": "暗夜法靴",
@@ -3368,7 +4404,11 @@
       "learn_level": 4,
       "armor": 13,
       "magic": 40,
-      "dmg_reduce": 0.04
+      "dmg_reduce": 0.04,
+      "materials": {
+       "神木心": 2,
+       "使者密函": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3395,7 +4435,11 @@
       "learn_level": 5,
       "armor": 36,
       "magic": 26,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "冠冕金片": 2,
+       "神器晶片": 2
+      }
      },
      {
       "name": "赤霄魔法袍",
@@ -3403,7 +4447,11 @@
       "set_name": "赤霄套",
       "learn_level": 5,
       "armor": 68,
-      "magic": 44
+      "magic": 44,
+      "materials": {
+       "神器晶片": 2,
+       "天蚀羽": 2
+      }
      },
      {
       "name": "赤霄魔法裙",
@@ -3411,7 +4459,11 @@
       "set_name": "赤霄套",
       "learn_level": 5,
       "armor": 45,
-      "magic": 17
+      "magic": 17,
+      "materials": {
+       "天蚀羽": 2,
+       "禁地符石": 2
+      }
      },
      {
       "name": "赤霄法靴",
@@ -3420,7 +4472,11 @@
       "learn_level": 5,
       "armor": 31,
       "magic": 52,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "禁地符石": 2,
+       "冠冕金片": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3447,7 +4503,11 @@
       "learn_level": 5,
       "armor": 34,
       "magic": 29,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "锈铜钥": 2,
+       "混沌晶核": 2
+      }
      },
      {
       "name": "幽冥魔法袍",
@@ -3455,7 +4515,11 @@
       "set_name": "幽冥套",
       "learn_level": 5,
       "armor": 63,
-      "magic": 48
+      "magic": 48,
+      "materials": {
+       "混沌晶核": 2,
+       "虚空碎片": 2
+      }
      },
      {
       "name": "幽冥魔法裙",
@@ -3463,7 +4527,11 @@
       "set_name": "幽冥套",
       "learn_level": 5,
       "armor": 42,
-      "magic": 19
+      "magic": 19,
+      "materials": {
+       "虚空碎片": 2,
+       "血魔之血": 2
+      }
      },
      {
       "name": "幽冥法靴",
@@ -3472,7 +4540,11 @@
       "learn_level": 5,
       "armor": 29,
       "magic": 58,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "血魔之血": 2,
+       "锈铜钥": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3499,7 +4571,11 @@
       "learn_level": 5,
       "armor": 31,
       "magic": 31,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "堕天使羽": 2,
+       "禁地符石": 2
+      }
      },
      {
       "name": "霜华魔法袍",
@@ -3507,7 +4583,11 @@
       "set_name": "霜华套",
       "learn_level": 5,
       "armor": 59,
-      "magic": 52
+      "magic": 52,
+      "materials": {
+       "禁地符石": 2,
+       "死灵法典": 2
+      }
      },
      {
       "name": "霜华魔法裙",
@@ -3515,7 +4595,11 @@
       "set_name": "霜华套",
       "learn_level": 5,
       "armor": 39,
-      "magic": 21
+      "magic": 21,
+      "materials": {
+       "死灵法典": 2,
+       "虚空碎片": 2
+      }
      },
      {
       "name": "霜华法靴",
@@ -3524,7 +4608,11 @@
       "learn_level": 5,
       "armor": 27,
       "magic": 63,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "虚空碎片": 2,
+       "堕天使羽": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3551,7 +4639,11 @@
       "learn_level": 5,
       "armor": 29,
       "magic": 34,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "主城铁章": 2,
+       "巨蛇鳞": 2
+      }
      },
      {
       "name": "雷霆魔法袍",
@@ -3559,7 +4651,11 @@
       "set_name": "雷霆套",
       "learn_level": 5,
       "armor": 54,
-      "magic": 57
+      "magic": 57,
+      "materials": {
+       "巨蛇鳞": 2,
+       "圣光结晶": 2
+      }
      },
      {
       "name": "雷霆魔法裙",
@@ -3567,7 +4663,11 @@
       "set_name": "雷霆套",
       "learn_level": 5,
       "armor": 36,
-      "magic": 22
+      "magic": 22,
+      "materials": {
+       "圣光结晶": 2,
+       "深渊铁令": 2
+      }
      },
      {
       "name": "雷霆法靴",
@@ -3576,7 +4676,11 @@
       "learn_level": 5,
       "armor": 25,
       "magic": 68,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "深渊铁令": 2,
+       "主城铁章": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3603,7 +4707,11 @@
       "learn_level": 5,
       "armor": 26,
       "magic": 36,
-      "mp_reduce": 0.06
+      "mp_reduce": 0.06,
+      "materials": {
+       "死灵法典": 2,
+       "混沌晶核": 2
+      }
      },
      {
       "name": "玄冰魔法袍",
@@ -3611,7 +4719,11 @@
       "set_name": "玄冰套",
       "learn_level": 5,
       "armor": 50,
-      "magic": 61
+      "magic": 61,
+      "materials": {
+       "混沌晶核": 2,
+       "堕天使羽": 2
+      }
      },
      {
       "name": "玄冰魔法裙",
@@ -3619,7 +4731,11 @@
       "set_name": "玄冰套",
       "learn_level": 5,
       "armor": 33,
-      "magic": 24
+      "magic": 24,
+      "materials": {
+       "堕天使羽": 2,
+       "炎魔之心": 2
+      }
      },
      {
       "name": "玄冰法靴",
@@ -3628,7 +4744,11 @@
       "learn_level": 5,
       "armor": 23,
       "magic": 73,
-      "dmg_reduce": 0.045
+      "dmg_reduce": 0.045,
+      "materials": {
+       "炎魔之心": 2,
+       "死灵法典": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3655,7 +4775,11 @@
       "learn_level": 6,
       "armor": 57,
       "magic": 45,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "封印钥晶": 2,
+       "三头犬首": 2
+      }
      },
      {
       "name": "鬼泣魔法袍",
@@ -3663,7 +4787,11 @@
       "set_name": "鬼泣套",
       "learn_level": 6,
       "armor": 108,
-      "magic": 76
+      "magic": 76,
+      "materials": {
+       "三头犬首": 2,
+       "六翼龙鳞": 2
+      }
      },
      {
       "name": "鬼泣魔法裙",
@@ -3671,7 +4799,11 @@
       "set_name": "鬼泣套",
       "learn_level": 6,
       "armor": 72,
-      "magic": 30
+      "magic": 30,
+      "materials": {
+       "六翼龙鳞": 2,
+       "星之泪": 2
+      }
      },
      {
       "name": "鬼泣法靴",
@@ -3680,7 +4812,11 @@
       "learn_level": 6,
       "armor": 50,
       "magic": 91,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "星之泪": 2,
+       "封印钥晶": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3707,7 +4843,11 @@
       "learn_level": 6,
       "armor": 53,
       "magic": 50,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "魔将铁令": 2,
+       "世界树之叶": 2
+      }
      },
      {
       "name": "血饮魔法袍",
@@ -3715,7 +4855,11 @@
       "set_name": "血饮套",
       "learn_level": 6,
       "armor": 100,
-      "magic": 83
+      "magic": 83,
+      "materials": {
+       "世界树之叶": 2,
+       "文明遗物": 2
+      }
      },
      {
       "name": "血饮魔法裙",
@@ -3723,7 +4867,11 @@
       "set_name": "血饮套",
       "learn_level": 6,
       "armor": 67,
-      "magic": 33
+      "magic": 33,
+      "materials": {
+       "文明遗物": 2,
+       "结界核心": 2
+      }
      },
      {
       "name": "血饮法靴",
@@ -3732,7 +4880,11 @@
       "learn_level": 6,
       "armor": 47,
       "magic": 100,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "结界核心": 2,
+       "魔将铁令": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3759,7 +4911,11 @@
       "learn_level": 6,
       "armor": 49,
       "magic": 54,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "圣火种子": 2,
+       "永恒水滴": 2
+      }
      },
      {
       "name": "蚀骨魔法袍",
@@ -3767,7 +4923,11 @@
       "set_name": "蚀骨套",
       "learn_level": 6,
       "armor": 93,
-      "magic": 91
+      "magic": 91,
+      "materials": {
+       "永恒水滴": 2,
+       "创世残片": 2
+      }
      },
      {
       "name": "蚀骨魔法裙",
@@ -3775,7 +4935,11 @@
       "set_name": "蚀骨套",
       "learn_level": 6,
       "armor": 62,
-      "magic": 36
+      "magic": 36,
+      "materials": {
+       "创世残片": 2,
+       "神灵遗骨": 2
+      }
      },
      {
       "name": "蚀骨法靴",
@@ -3784,7 +4948,11 @@
       "learn_level": 6,
       "armor": 43,
       "magic": 109,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "神灵遗骨": 2,
+       "圣火种子": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3811,7 +4979,11 @@
       "learn_level": 6,
       "armor": 46,
       "magic": 59,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "黑曜石印": 2,
+       "云铁令": 2
+      }
      },
      {
       "name": "幽魂魔法袍",
@@ -3819,7 +4991,11 @@
       "set_name": "幽魂套",
       "learn_level": 6,
       "armor": 86,
-      "magic": 98
+      "magic": 98,
+      "materials": {
+       "云铁令": 2,
+       "星之泪": 2
+      }
      },
      {
       "name": "幽魂魔法裙",
@@ -3827,7 +5003,11 @@
       "set_name": "幽魂套",
       "learn_level": 6,
       "armor": 57,
-      "magic": 39
+      "magic": 39,
+      "materials": {
+       "星之泪": 2,
+       "虚空之心": 2
+      }
      },
      {
       "name": "幽魂法靴",
@@ -3836,7 +5016,11 @@
       "learn_level": 6,
       "armor": 40,
       "magic": 118,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "虚空之心": 2,
+       "黑曜石印": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3863,7 +5047,11 @@
       "learn_level": 6,
       "armor": 42,
       "magic": 63,
-      "mp_reduce": 0.066
+      "mp_reduce": 0.066,
+      "materials": {
+       "圣火种子": 2,
+       "封印钥晶": 2
+      }
      },
      {
       "name": "罗刹魔法袍",
@@ -3871,7 +5059,11 @@
       "set_name": "罗刹套",
       "learn_level": 6,
       "armor": 79,
-      "magic": 106
+      "magic": 106,
+      "materials": {
+       "封印钥晶": 2,
+       "封印符文": 2
+      }
      },
      {
       "name": "罗刹魔法裙",
@@ -3879,7 +5071,11 @@
       "set_name": "罗刹套",
       "learn_level": 6,
       "armor": 52,
-      "magic": 42
+      "magic": 42,
+      "materials": {
+       "封印符文": 2,
+       "三头犬首": 2
+      }
      },
      {
       "name": "罗刹法靴",
@@ -3888,7 +5084,11 @@
       "learn_level": 6,
       "armor": 36,
       "magic": 127,
-      "dmg_reduce": 0.05
+      "dmg_reduce": 0.05,
+      "materials": {
+       "三头犬首": 2,
+       "圣火种子": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3915,7 +5115,11 @@
       "learn_level": 7,
       "armor": 91,
       "magic": 76,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "生命之泉": 2,
+       "星兽晶核": 2
+      }
      },
      {
       "name": "天罡魔法袍",
@@ -3923,7 +5127,11 @@
       "set_name": "天罡套",
       "learn_level": 7,
       "armor": 171,
-      "magic": 128
+      "magic": 128,
+      "materials": {
+       "星兽晶核": 2,
+       "虚空令": 2
+      }
      },
      {
       "name": "天罡魔法裙",
@@ -3931,7 +5139,11 @@
       "set_name": "天罡套",
       "learn_level": 7,
       "armor": 114,
-      "magic": 51
+      "magic": 51,
+      "materials": {
+       "虚空令": 2,
+       "天道碑文": 2
+      }
      },
      {
       "name": "天罡法靴",
@@ -3940,7 +5152,11 @@
       "learn_level": 7,
       "armor": 79,
       "magic": 153,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "天道碑文": 2,
+       "生命之泉": 2
+      }
      }
     ],
     "bonus_2": {
@@ -3967,7 +5183,11 @@
       "learn_level": 7,
       "armor": 85,
       "magic": 84,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "星辰之砂": 2,
+       "梦境碎片": 2
+      }
      },
      {
       "name": "星辰魔法袍",
@@ -3975,7 +5195,11 @@
       "set_name": "星辰套",
       "learn_level": 7,
       "armor": 159,
-      "magic": 140
+      "magic": 140,
+      "materials": {
+       "梦境碎片": 2,
+       "深渊锁链": 2
+      }
      },
      {
       "name": "星辰魔法裙",
@@ -3983,7 +5207,11 @@
       "set_name": "星辰套",
       "learn_level": 7,
       "armor": 106,
-      "magic": 56
+      "magic": 56,
+      "materials": {
+       "深渊锁链": 2,
+       "教皇权冠": 2
+      }
      },
      {
       "name": "星辰法靴",
@@ -3992,7 +5220,11 @@
       "learn_level": 7,
       "armor": 74,
       "magic": 168,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "教皇权冠": 2,
+       "星辰之砂": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4019,7 +5251,11 @@
       "learn_level": 7,
       "armor": 79,
       "magic": 92,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "堕落神性": 2,
+       "噬星魔晶": 2
+      }
      },
      {
       "name": "日月魔法袍",
@@ -4027,7 +5263,11 @@
       "set_name": "日月套",
       "learn_level": 7,
       "armor": 148,
-      "magic": 153
+      "magic": 153,
+      "materials": {
+       "噬星魔晶": 2,
+       "议会议事牌": 2
+      }
      },
      {
       "name": "日月魔法裙",
@@ -4035,7 +5275,11 @@
       "set_name": "日月套",
       "learn_level": 7,
       "armor": 98,
-      "magic": 61
+      "magic": 61,
+      "materials": {
+       "议会议事牌": 2,
+       "命运碎片": 2
+      }
      },
      {
       "name": "日月法靴",
@@ -4044,7 +5288,11 @@
       "learn_level": 7,
       "armor": 69,
       "magic": 184,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "命运碎片": 2,
+       "堕落神性": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4071,7 +5319,11 @@
       "learn_level": 7,
       "armor": 72,
       "magic": 99,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "深渊锁链": 2,
+       "生命之泉": 2
+      }
      },
      {
       "name": "苍穹魔法袍",
@@ -4079,7 +5331,11 @@
       "set_name": "苍穹套",
       "learn_level": 7,
       "armor": 136,
-      "magic": 166
+      "magic": 166,
+      "materials": {
+       "生命之泉": 2,
+       "天道碑文": 2
+      }
      },
      {
       "name": "苍穹魔法裙",
@@ -4087,7 +5343,11 @@
       "set_name": "苍穹套",
       "learn_level": 7,
       "armor": 91,
-      "magic": 66
+      "magic": 66,
+      "materials": {
+       "天道碑文": 2,
+       "星兽晶核": 2
+      }
      },
      {
       "name": "苍穹法靴",
@@ -4096,7 +5356,11 @@
       "learn_level": 7,
       "armor": 63,
       "magic": 199,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "星兽晶核": 2,
+       "深渊锁链": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4123,7 +5387,11 @@
       "learn_level": 7,
       "armor": 66,
       "magic": 107,
-      "mp_reduce": 0.072
+      "mp_reduce": 0.072,
+      "materials": {
+       "神器晶核": 2,
+       "命运碎片": 2
+      }
      },
      {
       "name": "无极魔法袍",
@@ -4131,7 +5399,11 @@
       "set_name": "无极套",
       "learn_level": 7,
       "armor": 125,
-      "magic": 179
+      "magic": 179,
+      "materials": {
+       "命运碎片": 2,
+       "虚空令": 2
+      }
      },
      {
       "name": "无极魔法裙",
@@ -4139,7 +5411,11 @@
       "set_name": "无极套",
       "learn_level": 7,
       "armor": 83,
-      "magic": 71
+      "magic": 71,
+      "materials": {
+       "虚空令": 2,
+       "深渊锁链": 2
+      }
      },
      {
       "name": "无极法靴",
@@ -4148,7 +5424,11 @@
       "learn_level": 7,
       "armor": 58,
       "magic": 215,
-      "dmg_reduce": 0.055
+      "dmg_reduce": 0.055,
+      "materials": {
+       "深渊锁链": 2,
+       "神器晶核": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4175,7 +5455,11 @@
       "learn_level": 8,
       "armor": 139,
       "magic": 124,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "原初碎片": 2,
+       "冥府之钥": 2
+      }
      },
      {
       "name": "仙灵魔法袍",
@@ -4183,7 +5467,11 @@
       "set_name": "仙灵套",
       "learn_level": 8,
       "armor": 261,
-      "magic": 208
+      "magic": 208,
+      "materials": {
+       "冥府之钥": 2,
+       "创世之叶": 2
+      }
      },
      {
       "name": "仙灵魔法裙",
@@ -4191,7 +5479,11 @@
       "set_name": "仙灵套",
       "learn_level": 8,
       "armor": 174,
-      "magic": 83
+      "magic": 83,
+      "materials": {
+       "创世之叶": 2,
+       "审判印记": 2
+      }
      },
      {
       "name": "仙灵法靴",
@@ -4200,7 +5492,11 @@
       "learn_level": 8,
       "armor": 121,
       "magic": 249,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "审判印记": 2,
+       "原初碎片": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4227,7 +5523,11 @@
       "learn_level": 8,
       "armor": 129,
       "magic": 137,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "星轨之纹": 2,
+       "起源之石": 2
+      }
      },
      {
       "name": "太虚魔法袍",
@@ -4235,7 +5535,11 @@
       "set_name": "太虚套",
       "learn_level": 8,
       "armor": 243,
-      "magic": 228
+      "magic": 228,
+      "materials": {
+       "起源之石": 2,
+       "彼岸之桥": 2
+      }
      },
      {
       "name": "太虚魔法裙",
@@ -4243,7 +5547,11 @@
       "set_name": "太虚套",
       "learn_level": 8,
       "armor": 162,
-      "magic": 91
+      "magic": 91,
+      "materials": {
+       "彼岸之桥": 2,
+       "虚无印记": 2
+      }
      },
      {
       "name": "太虚法靴",
@@ -4252,7 +5560,11 @@
       "learn_level": 8,
       "armor": 113,
       "magic": 274,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "虚无印记": 2,
+       "星轨之纹": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4279,7 +5591,11 @@
       "learn_level": 8,
       "armor": 120,
       "magic": 149,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "灭世之核": 2,
+       "星核": 2
+      }
      },
      {
       "name": "长生魔法袍",
@@ -4287,7 +5603,11 @@
       "set_name": "长生套",
       "learn_level": 8,
       "armor": 226,
-      "magic": 249
+      "magic": 249,
+      "materials": {
+       "星核": 2,
+       "审判印记": 2
+      }
      },
      {
       "name": "长生魔法裙",
@@ -4295,7 +5615,11 @@
       "set_name": "长生套",
       "learn_level": 8,
       "armor": 150,
-      "magic": 99
+      "magic": 99,
+      "materials": {
+       "审判印记": 2,
+       "真理之典": 2
+      }
      },
      {
       "name": "长生法靴",
@@ -4304,7 +5628,11 @@
       "learn_level": 8,
       "armor": 105,
       "magic": 299,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "真理之典": 2,
+       "灭世之核": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4331,7 +5659,11 @@
       "learn_level": 8,
       "armor": 111,
       "magic": 162,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "骑士徽记": 2,
+       "混沌龙鳞": 2
+      }
      },
      {
       "name": "缥缈魔法袍",
@@ -4339,7 +5671,11 @@
       "set_name": "缥缈套",
       "learn_level": 8,
       "armor": 208,
-      "magic": 270
+      "magic": 270,
+      "materials": {
+       "混沌龙鳞": 2,
+       "冥府之钥": 2
+      }
      },
      {
       "name": "缥缈魔法裙",
@@ -4347,7 +5683,11 @@
       "set_name": "缥缈套",
       "learn_level": 8,
       "armor": 139,
-      "magic": 108
+      "magic": 108,
+      "materials": {
+       "冥府之钥": 2,
+       "星核": 2
+      }
      },
      {
       "name": "缥缈法靴",
@@ -4356,7 +5696,11 @@
       "learn_level": 8,
       "armor": 97,
       "magic": 324,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "星核": 2,
+       "骑士徽记": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4383,7 +5727,11 @@
       "learn_level": 8,
       "armor": 102,
       "magic": 174,
-      "mp_reduce": 0.078
+      "mp_reduce": 0.078,
+      "materials": {
+       "初代魔核": 2,
+       "君王之戒": 2
+      }
      },
      {
       "name": "天音魔法袍",
@@ -4391,7 +5739,11 @@
       "set_name": "天音套",
       "learn_level": 8,
       "armor": 191,
-      "magic": 291
+      "magic": 291,
+      "materials": {
+       "君王之戒": 2,
+       "审判印记": 2
+      }
      },
      {
       "name": "天音魔法裙",
@@ -4399,7 +5751,11 @@
       "set_name": "天音套",
       "learn_level": 8,
       "armor": 127,
-      "magic": 116
+      "magic": 116,
+      "materials": {
+       "审判印记": 2,
+       "无光之影": 2
+      }
      },
      {
       "name": "天音法靴",
@@ -4408,7 +5764,11 @@
       "learn_level": 8,
       "armor": 89,
       "magic": 349,
-      "dmg_reduce": 0.06
+      "dmg_reduce": 0.06,
+      "materials": {
+       "无光之影": 2,
+       "初代魔核": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4435,7 +5795,11 @@
       "learn_level": 9,
       "armor": 211,
       "magic": 204,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "世界心跳": 2,
+       "混沌始祖之印": 2
+      }
      },
      {
       "name": "神威魔法袍",
@@ -4443,7 +5807,11 @@
       "set_name": "神威套",
       "learn_level": 9,
       "armor": 396,
-      "magic": 340
+      "magic": 340,
+      "materials": {
+       "混沌始祖之印": 2,
+       "议会玉印": 2
+      }
      },
      {
       "name": "神威魔法裙",
@@ -4451,7 +5819,11 @@
       "set_name": "神威套",
       "learn_level": 9,
       "armor": 264,
-      "magic": 136
+      "magic": 136,
+      "materials": {
+       "议会玉印": 2,
+       "宇宙之核": 2
+      }
      },
      {
       "name": "神威法靴",
@@ -4460,7 +5832,11 @@
       "learn_level": 9,
       "armor": 184,
       "magic": 408,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "宇宙之核": 2,
+       "世界心跳": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4487,7 +5863,11 @@
       "learn_level": 9,
       "armor": 197,
       "magic": 224,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "诸天之印": 2,
+       "魔君之血": 2
+      }
      },
      {
       "name": "创世魔法袍",
@@ -4495,7 +5875,11 @@
       "set_name": "创世套",
       "learn_level": 9,
       "armor": 369,
-      "magic": 374
+      "magic": 374,
+      "materials": {
+       "魔君之血": 2,
+       "灵魂之珠": 2
+      }
      },
      {
       "name": "创世魔法裙",
@@ -4503,7 +5887,11 @@
       "set_name": "创世套",
       "learn_level": 9,
       "armor": 246,
-      "magic": 149
+      "magic": 149,
+      "materials": {
+       "灵魂之珠": 2,
+       "无归之印": 2
+      }
      },
      {
       "name": "创世法靴",
@@ -4512,7 +5900,11 @@
       "learn_level": 9,
       "armor": 172,
       "magic": 448,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "无归之印": 2,
+       "诸天之印": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4539,7 +5931,11 @@
       "learn_level": 9,
       "armor": 183,
       "magic": 244,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "无归之印": 2,
+       "时间之源": 2
+      }
      },
      {
       "name": "永恒魔法袍",
@@ -4547,7 +5943,11 @@
       "set_name": "永恒套",
       "learn_level": 9,
       "armor": 343,
-      "magic": 408
+      "magic": 408,
+      "materials": {
+       "时间之源": 2,
+       "神魔碑文": 2
+      }
      },
      {
       "name": "永恒魔法裙",
@@ -4555,7 +5955,11 @@
       "set_name": "永恒套",
       "learn_level": 9,
       "armor": 228,
-      "magic": 163
+      "magic": 163,
+      "materials": {
+       "神魔碑文": 2,
+       "魔君之血": 2
+      }
      },
      {
       "name": "永恒法靴",
@@ -4564,7 +5968,11 @@
       "learn_level": 9,
       "armor": 160,
       "magic": 489,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "魔君之血": 2,
+       "无归之印": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4591,7 +5999,11 @@
       "learn_level": 9,
       "armor": 168,
       "magic": 265,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "本源之光": 2,
+       "无归之印": 2
+      }
      },
      {
       "name": "混沌魔法袍",
@@ -4599,7 +6011,11 @@
       "set_name": "混沌套",
       "learn_level": 9,
       "armor": 316,
-      "magic": 442
+      "magic": 442,
+      "materials": {
+       "无归之印": 2,
+       "神性精华": 2
+      }
      },
      {
       "name": "混沌魔法裙",
@@ -4607,7 +6023,11 @@
       "set_name": "混沌套",
       "learn_level": 9,
       "armor": 211,
-      "magic": 176
+      "magic": 176,
+      "materials": {
+       "神性精华": 2,
+       "虚空本源": 2
+      }
      },
      {
       "name": "混沌法靴",
@@ -4616,7 +6036,11 @@
       "learn_level": 9,
       "armor": 147,
       "magic": 530,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "虚空本源": 2,
+       "本源之光": 2
+      }
      }
     ],
     "bonus_2": {
@@ -4643,7 +6067,11 @@
       "learn_level": 9,
       "armor": 154,
       "magic": 285,
-      "mp_reduce": 0.084
+      "mp_reduce": 0.084,
+      "materials": {
+       "创世敌对晶": 2,
+       "时间之源": 2
+      }
      },
      {
       "name": "大道魔法袍",
@@ -4651,7 +6079,11 @@
       "set_name": "大道套",
       "learn_level": 9,
       "armor": 290,
-      "magic": 476
+      "magic": 476,
+      "materials": {
+       "时间之源": 2,
+       "神性精华": 2
+      }
      },
      {
       "name": "大道魔法裙",
@@ -4659,7 +6091,11 @@
       "set_name": "大道套",
       "learn_level": 9,
       "armor": 193,
-      "magic": 190
+      "magic": 190,
+      "materials": {
+       "神性精华": 2,
+       "诸天之印": 2
+      }
      },
      {
       "name": "大道法靴",
@@ -4668,7 +6104,11 @@
       "learn_level": 9,
       "armor": 135,
       "magic": 571,
-      "dmg_reduce": 0.065
+      "dmg_reduce": 0.065,
+      "materials": {
+       "诸天之印": 2,
+       "创世敌对晶": 2
+      }
      }
     ],
     "bonus_2": {

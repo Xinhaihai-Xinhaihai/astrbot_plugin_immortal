@@ -424,7 +424,9 @@ def forge_list(plugin, player: dict):
     rar = eco.craft["rarity_by_level"][level]
     lines = [f"当前辰：{player.get('coins', 0)}",
              f"【诺瓦德 · 铁匠铺】{player['char_class']} 全等级套装",
-             "◉=当前可造  ○=以后再来  （每件需辰+材料）", ""]
+             "◉=当前可造  ○=以后再来",
+             "发 查看装备材料 <套装名> 看每件要什么材料",
+             "发 装备背包 看已有装备，换装备 <装备名> 换装", ""]
     for lv in range(1, 11):
         lv_sets = eco.set_of(player["char_class"], lv)
         if not lv_sets:
@@ -438,7 +440,7 @@ def forge_list(plugin, player: dict):
         lines.append(f"{can_make} Lv.{lv}　{f_lv} 辰 + {need_c} 个{r_lv}材料　（{h}小时）" if h else
                      f"{can_make} Lv.{lv}　{f_lv} 辰 + {need_c} 个{r_lv}材料　（{mins}分钟）")
         for st_ in lv_sets:
-            lines.append("    " + " / ".join(pt["name"] for pt in st_["parts"]))
+            lines.append(f"    【{st_['set_name']}】" + " / ".join(pt["name"] for pt in st_["parts"]))
         lines.append("")
     lines.append("发送 制造装备 <装备名> / 强化装备 <部位> / 我的装备")
     return render_text_card("诺瓦德 · 铁匠铺", lines), None
@@ -461,27 +463,18 @@ def craft_equip(plugin, uid: str, player: dict, name: str):
     fee = eco.craft["fee_by_level"][item["learn_level"]]
     if player.get("coins", 0) < fee:
         return None, f"辰不够，制造 {name} 需要 {fee} 辰。"
-    rar = eco.craft["rarity_by_level"][item["learn_level"]]
-    need = eco.craft["material_count"]
-    pool = [m for m, v in plugin.materials.items() if v.get("rarity") == rar]
+    needed = dict(item.get("materials") or {})
     inv = dict(player.get("inventory") or {})
-    usable = [m for m in pool if inv.get(m, 0) > 0]
-    if len(usable) < 1 or sum(inv.get(m, 0) for m in usable) < need:
-        return None, f"材料不够，需要 {need} 个{rar}材料，你手里凑不齐。"
-
-    # 扣料（从多到少扣）
+    missing = {m: n - inv.get(m, 0) for m, n in needed.items() if inv.get(m, 0) < n}
+    if missing:
+        miss_txt = "、".join(f"{m}×{n}" for m, n in missing.items())
+        return None, f"材料不够，还缺：{miss_txt}\n发 `查看装备材料 {setdef['set_name']}` 看整套需求"
     picked = []
-    left = need
-    for m in sorted(usable, key=lambda x: -inv[x]):
-        take = min(left, inv[m])
-        if take:
-            inv[m] -= take
-            left -= take
-            picked.append(f"{m}×{take}")
-            if inv[m] <= 0:
-                del inv[m]
-        if left <= 0:
-            break
+    for m, n in needed.items():
+        inv[m] -= n
+        if inv[m] <= 0:
+            del inv[m]
+        picked.append(f"{m}×{n}")
 
     # 进制造队列
     queue = list(player.get("craft_queue") or [])
@@ -812,6 +805,125 @@ def change_element(plugin, uid: str, player: dict):
         warn = (f"\n注意：你已学的 {len(skills)} 个技能是「{cur}」系的，元素不匹配将无法在战斗中生效。"
                 f"\n建议 `遗忘技能` 清空后，去 `技能列表` 重新学{new_el}系。")
     return None, f"万象轮转，元素亲和从「{cur}」转为「{new_el}」！{warn}"
+
+
+def swap_equipment(plugin, uid: str, player: dict, raw: str):
+    """换装备：穿上背包里已有的装备."""
+    eco, store = plugin.eco, plugin.store
+    raw = (raw or "").strip()
+    if not raw:
+        # 列出可穿的
+        inv = player.get("inventory") or {}
+        owned = [n for n, c in inv.items() if n in eco.item_by_name]
+        if not owned:
+            return None, "背包里没有可穿的装备。去 `铁匠铺` 打造，或 `购买装备`。"
+        lines = ["【可穿戴装备】"]
+        for n in owned[:15]:
+            lines.append(f"· {n}（{eco.item_by_name[n][1]['set_name']}）")
+        lines.append("")
+        lines.append("发送 换装备 <装备名>")
+        return render_text_card("换装备", lines), None
+
+    name = raw
+    if name not in eco.item_by_name:
+        return None, f"没有叫「{name}」的装备。"
+    item, setdef = eco.item_by_name[name]
+    if setdef["class"] != player["char_class"]:
+        return None, f"{name} 是{setdef['class']}的装备。"
+    inv = dict(player.get("inventory") or {})
+    if inv.get(name, 0) <= 0:
+        return None, f"背包里没有 {name}。"
+    slot = item["slot"]
+    cur = (player.get("equipped") or {}).get(slot)
+    equipped = dict(player.get("equipped") or {})
+    equipped[slot] = {"name": name, "plus": 0}
+    # 把换下来的放回背包
+    if cur and cur.get("name") and cur["name"] != name:
+        inv[cur["name"]] = inv.get(cur["name"], 0) + 1
+    inv[name] -= 1
+    if inv[name] <= 0:
+        del inv[name]
+    store.update_player(uid, equipped=equipped, inventory=inv)
+    old = cur["name"] if cur else "空"
+    return None, f"已换上 {name}（{slot}部位），换下 {old}。"
+
+
+def equip_bag(plugin, player: dict):
+    """装备背包：查看身上和背包里已有的装备."""
+    eco = plugin.eco
+    lines = [f"身上装备（{player.get('char_class')}）"]
+    for slot in ("头", "身", "裤", "鞋"):
+        rec = (player.get("equipped") or {}).get(slot)
+        if not rec:
+            lines.append(f"  {slot}：空")
+            continue
+        item, setdef = eco.item_by_name.get(rec["name"], ({}, {}))
+        mult = 1 + eco.enhance["per_level_pct"] * rec.get("plus", 0)
+        props = []
+        if item.get("armor"):
+            props.append(f"护甲{int(item['armor'] * mult)}")
+        if item.get("attack"):
+            props.append(f"攻{int(item['attack'] * mult)}")
+        if item.get("magic"):
+            props.append(f"法强{int(item['magic'] * mult)}")
+        lines.append(f"  {slot}：{rec['name']} +{rec.get('plus', 0)}　" + "　".join(props))
+
+    inv = player.get("inventory") or {}
+    owned = [n for n, c in inv.items() if n in eco.item_by_name]
+    lines.append("")
+    lines.append(f"背包装备（{len(owned)} 件）")
+    if not owned:
+        lines.append("  无")
+    else:
+        for n in owned[:15]:
+            lines.append(f"  · {n} ×{inv[n]}")
+        if len(owned) > 15:
+            lines.append(f"  ……还有 {len(owned) - 15} 件")
+    lines.append("")
+    lines.append("发 换装备 <装备名> 换上新装备")
+    return render_text_card("装备背包", lines), None
+
+
+def view_set_materials(plugin, player: dict, set_name: str):
+    """查看某个套装每件装备所需的材料."""
+    eco = plugin.eco
+    set_name = (set_name or "").strip()
+    if not set_name:
+        # 列出本职业全部套装名
+        all_sets = eco.equip.get(player["char_class"], [])
+        seen, ordered = set(), []
+        for y in sorted(all_sets, key=lambda z: z["level"]):
+            if y["set_name"] not in seen:
+                seen.add(y["set_name"])
+                ordered.append((y["set_name"], y["level"]))
+        lines = ["【套装列表】"]
+        for sn, lv in ordered[:30]:
+            lines.append(f"· {sn}（{lv} 级）")
+        lines.append("")
+        lines.append("发送 查看装备材料 <套装名>")
+        return render_text_card("套装材料", lines), None
+
+    want = set_name if set_name.endswith("套") else set_name + "套"
+    all_sets = eco.equip.get(player["char_class"], [])
+    sets = [x for x in all_sets if x["set_name"] == want]
+    if not sets:
+        sets = [x for x in all_sets if set_name in x["set_name"]]
+    if not sets:
+        return None, f"没有叫「{set_name}」的套装。发 `查看装备材料` 看全部套装。"
+    sd = sets[0]
+    lines = [f"{sd['set_name']}（{sd['level']} 级 · 全元素通用）", ""]
+    total = {}
+    for part in sd["parts"]:
+        mats = part.get("materials") or {}
+        mat_txt = "　".join(f"{m}×{n}" for m, n in mats.items()) or "（无需材料）"
+        lines.append(f"  {part['slot']} · {part['name']}")
+        lines.append(f"      {mat_txt}")
+        for m, n in mats.items():
+            total[m] = total.get(m, 0) + n
+    lines.append("")
+    lines.append("整套合计：" + "　".join(f"{m}×{n}" for m, n in total.items()))
+    lines.append("发 制造装备 <装备名> 打造")
+    return render_text_card(f"{sd['set_name']} · 材料需求", lines), None
 
 
 def my_panel(plugin, player: dict):

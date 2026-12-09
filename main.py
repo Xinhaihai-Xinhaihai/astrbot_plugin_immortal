@@ -315,6 +315,9 @@ class ImmortalPlugin(Star):
             "　药剂铺 / 购买 <药>　　　｜米灵的药水（普通~传说五档品质）",
             "　杂货铺 / 购买杂货 <名>　｜伍珉贤的常规材料（五档品质都有）",
             "　铁匠铺　　　　　　　　　｜本职业全等级套装一览",
+            "　查看装备材料 <套装名>　｜看每件装备要什么材料",
+            "　装备背包 / 换装备 <名>　｜查看已有装备并换装",
+            "　吃灵材 <名>　　　　　　｜灵材直接服用（同 使用材料）",
             "　制造装备 <名>　　　　　｜按等级耗时 2 分钟 ~ 24 小时",
             "　锻造进度　　　　　　　　｜查看制造进度并领取",
             "　强化装备 部位　　　　　｜每级 +12%，成功率递减",
@@ -966,6 +969,39 @@ class ImmortalPlugin(Star):
             yield self._reply(event, img, text)
             return
         yield self._reply(event, *economy.use_potion(self, uid, player, raw or ""))
+
+    @filter.command("换装备", alias={"穿装备", "穿戴"})
+    async def cmd_swap_equip(self, event: AstrMessageEvent, raw: str = ""):
+        """换上背包里已有的装备."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.swap_equipment(self, uid, player, raw or ""))
+
+    @filter.command("装备背包", alias={"我的装备", "装备列表"})
+    async def cmd_equip_bag(self, event: AstrMessageEvent):
+        """查看身上和背包里已有的装备."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.equip_bag(self, player))
+
+    @filter.command("查看装备材料", alias={"装备材料", "套装材料"})
+    async def cmd_view_set_materials(self, event: AstrMessageEvent, raw: str = ""):
+        """查看套装每件装备所需的材料."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *economy.view_set_materials(self, player, raw or ""))
+
+    @filter.command("吃灵材", alias={"服用灵材", "吃材料"})
+    async def cmd_eat_material(self, event: AstrMessageEvent, raw: str = ""):
+        """吃灵材（使用材料 的别名，更直观）."""
+        async for r in self.cmd_use_material(event, raw):
+            yield r
 
     @filter.command("铁匠铺", alias={"诺瓦德", "锻造"})
     async def cmd_forge(self, event: AstrMessageEvent):
