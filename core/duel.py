@@ -7,8 +7,8 @@ from __future__ import annotations
 
 import time
 
-TURN_TIMEOUT = 30          # 每回合等待时长（秒）
-ACCEPT_TIMEOUT = 30       # 切磋邀请等待时长（秒）
+TURN_TIMEOUT = 60          # 每回合等待时长（秒）
+ACCEPT_TIMEOUT = 90       # 切磋邀请等待时长（秒）
 MAX_ROUNDS = 10            # 最多 10 回合，打不完按剩余血量判
 MAX_ROUNDS = 10            # 最多 10 回合，打不完按剩余血量判
 DEFAULT_ACTION = "普攻"

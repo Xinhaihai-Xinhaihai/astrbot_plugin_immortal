@@ -65,6 +65,27 @@ class Economy:
 
 # ---------------- 装备属性计算 ----------------
 
+# 等级基础属性：突破即 ×1.6 成长（方案 B：职业分化）
+# 剑士偏肉偏稳，法师偏脆偏爆
+LEVEL_BASE = {
+    "剑士":   {"atk": 10, "hp": 320, "def": 5,  "atk_m": 1.6, "hp_m": 1.6, "def_m": 1.2},
+    "魔法师": {"atk": 18, "hp": 224, "def": 20, "atk_m": 1.8, "hp_m": 1.4, "def_m": 0.8},
+}
+LEVEL_CAP = 10
+
+
+def level_stats(char_class: str, level: int) -> dict:
+    """按境界等级算出的基础属性（突破一次乘一次成长系数）."""
+    cfg = LEVEL_BASE.get(char_class) or LEVEL_BASE["剑士"]
+    lv = max(1, min(int(level or 1), LEVEL_CAP))
+    step = lv - 1
+    return {
+        "attack": int(cfg["atk"] * (cfg["atk_m"] ** step)),
+        "hp": int(cfg["hp"] * (cfg["hp_m"] ** step)),
+        "defense": int(cfg["def"] * (cfg["def_m"] ** step)),
+    }
+
+
 def equip_stats(economy: Economy, player: dict) -> dict:
     """汇总玩家已装备的属性，含强化加成与套装奖励."""
     worn = player.get("equipped") or {}
@@ -102,11 +123,18 @@ def equip_stats(economy: Economy, player: dict) -> dict:
             total["dmg_reduce"] += b4.get("dmg_reduce", 0)
             total["elem_all"] += b4.get("elem_all", 0)
 
+    # 境界基础属性（突破即成长，按方案 B 职业分化）
+    lv_stats = level_stats(player.get("char_class", "剑士"), player.get("level", 1))
+    total["attack"] += lv_stats["attack"]
+    total["armor"] += lv_stats["defense"]
+    total["bonus_hp"] = lv_stats["hp"]
+    total["lv_base"] = lv_stats
+
     # 体修加成
     trained = player.get("trained") or {}
     total["attack"] += trained.get("attack", 0)
     total["armor"] += trained.get("defense", 0)
-    total["bonus_hp"] = trained.get("hp", 0)
+    total["bonus_hp"] += trained.get("hp", 0)
 
     total["mp_reduce"] = min(0.5, round(total["mp_reduce"], 3))
     total["dmg_reduce"] = min(0.5, round(total["dmg_reduce"], 3))
@@ -922,6 +950,13 @@ def view_set_materials(plugin, player: dict, set_name: str):
             total[m] = total.get(m, 0) + n
     lines.append("")
     lines.append("整套合计：" + "　".join(f"{m}×{n}" for m, n in total.items()))
+    # 入手途径
+    lv = sd["level"]
+    if lv >= 5:
+        hint = "高级材料来源：迷宫 60 层往后掉落，或 `珍宝阁` 找旭无极（每日刷新）"
+    else:
+        hint = "常规材料来源：迷宫 60 层往前掉落，或 `杂货铺` 找伍珉贤随时买"
+    lines.append(hint)
     lines.append("发 制造装备 <装备名> 打造")
     return render_text_card(f"{sd['set_name']} · 材料需求", lines), None
 
@@ -931,15 +966,22 @@ def my_panel(plugin, player: dict):
     eco = plugin.eco
     stats = equip_stats(eco, player)
     equipped = player.get("equipped") or {}
+    lv_base = stats.get("lv_base") or {}
+    trained = player.get("trained") or {}
+    body_lv = (player.get("body") or {}).get("level", 1)
+    lv = player.get("level", 1)
+    total_hp = 200 + lv * 120 + stats.get("armor", 0) * 2 + stats.get("bonus_hp", 0)
     lines = [
-        f"{player['nickname']}　{player['char_class']} Lv.{player.get('level', 1)}",
+        f"{player['nickname']}　{player['char_class']} Lv.{lv}",
         f"元素：{player['element']}　辰：{player.get('coins', 0)}",
         f"灵力：{player.get('spirit', 0)}　魔力：{player.get('mp', 0)}",
-        f"总护甲：{stats['armor']}　减伤：{stats['dmg_reduce'] * 100:.0f}%　减蓝耗：{stats['mp_reduce'] * 100:.0f}%",
-        f"攻击：{stats['attack']}　法强：{stats['magic']}　全元素伤害：+{stats['elem_all'] * 100:.0f}%",
-        f"体修 Lv.{(player.get('body') or {}).get('level', 1)}："
-        f"攻击 +{(player.get('trained') or {}).get('attack', 0)} · "
-        f"气血 +{stats.get('bonus_hp', 0)} · 防御 +{(player.get('trained') or {}).get('defense', 0)}",
+        "【战斗属性】",
+        f"  气血：{total_hp}（基础 {lv_base.get('hp', 0)} + 体修 {trained.get('hp', 0)} + 护甲转气血 {stats.get('armor', 0) * 2}）",
+        f"  攻击：{stats.get('attack', 0)}（境界 {lv_base.get('attack', 0)} + 体修 {trained.get('attack', 0)} + 装备）",
+        f"  护甲：{stats.get('armor', 0)}（境界 {lv_base.get('defense', 0)} + 体修 {trained.get('defense', 0)} + 装备）",
+        f"  减伤：{stats['dmg_reduce'] * 100:.0f}%　减蓝耗：{stats['mp_reduce'] * 100:.0f}%",
+        f"  全元素伤害：+{stats['elem_all'] * 100:.0f}%",
+        f"  体修 Lv.{body_lv}（攻 +{trained.get('attack', 0)} / 血 +{trained.get('hp', 0)} / 防 +{trained.get('defense', 0)}）",
         "【装备】",
     ]
     for slot in ("头", "身", "裤", "鞋"):

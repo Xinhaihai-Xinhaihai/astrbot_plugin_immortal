@@ -14,7 +14,7 @@
  "decay_per_floor": 0.05,
  "min_rate": 0.05,
  "last_floor_rate": 0.3,
- "cooldown_minutes": 120,
+ "cooldown_minutes": 60,
  "proficiency_gain": [
   2,
   5
@@ -1628,5 +1628,5 @@
  "level10_boost": 2.0,
  "level10_reward_boost": 2.0,
  "max_floor": 100,
- "sweep_cooldown_minutes": 180
+ "sweep_cooldown_minutes": 120
 }

@@ -13,7 +13,7 @@ from astrbot.api.star import Context, Star, StarTools
 from astrbot.api.message_components import At, Plain
 
 from .core.render import render_text_card
-from .core import daily, economy, handlers, sect_system, social, story
+from .core import daily, economy, handlers, sect_system, social, story, story
 from .core.group import group_members
 from .core.sect import SectStore
 from .core.storage import PlayerStore
