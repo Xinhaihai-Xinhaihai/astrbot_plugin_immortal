@@ -22,10 +22,15 @@ class SkillBook:
         # 名字 -> 技能定义（含所属职业）
         self.by_name: dict[str, dict] = {}
         self.by_class: dict[str, list[dict]] = {}
+        self.universal: list[dict] = []   # 通用技能：不分职业、不分属性，谁都能学
         for cls, arr in data["skills"].items():
             self.by_class[cls] = arr
             for s in arr:
-                self.by_name[s["name"]] = {**s, "class": cls}
+                rec = {**s, "class": cls}
+                self.by_name[s["name"]] = rec
+                if s.get("universal") or cls == "通用":
+                    rec["universal"] = True
+                    self.universal.append(rec)
 
     def slots(self, level: int) -> int:
         """可学技能上限：等级 × 3."""
@@ -35,11 +40,11 @@ class SkillBook:
         return self.max_mp_table[min(max(level, 1), 9) - 1]
 
     def list_for(self, char_class: str, element: str, level: int) -> list[dict]:
-        """某职业 + 元素、学习等级 <= level 的技能."""
+        """某职业 + 元素、学习等级 <= level 的技能，外加通用技能."""
         return [
             s for s in self.by_class.get(char_class, [])
             if s["element"] == element and s["learn_level"] <= level
-        ]
+        ] + [s for s in self.universal if s["learn_level"] <= level]
 
     def effective_power(self, skill_name: str, owned: dict) -> int:
         """实际威力 = 基础威力 × 突破继承倍率 × (1 + 熟练度加成)."""

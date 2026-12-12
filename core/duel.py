@@ -31,6 +31,7 @@ class Duel:
         self.finished = False
         self.winner: str | None = None
         self.timeout_count = {a_id: 0, b_id: 0}
+        self.skill_cooldowns: dict[str, dict[str, float]] = {}   # 玩家 -> 技能 -> 冷却结束时间戳
 
     # ---------- 查询 ----------
 
@@ -100,6 +101,17 @@ class Duel:
         else:
             self.winner = self.a_id if pa > pb else self.b_id
         self.log.append(f"已战满 {MAX_ROUNDS} 回合，按剩余气血判定")
+
+    def check_skill_cooldown(self, uid: str, skill: str) -> int:
+        """技能冷却剩余秒数（0 表示可用），冷却只在本场切磋内生效."""
+        until = (self.skill_cooldowns.get(uid) or {}).get(skill, 0)
+        return max(0, int(until - time.time()))
+
+    def use_skill_cooldown(self, uid: str, skill: str, seconds: int) -> None:
+        """记一次技能冷却：从当前时刻起 seconds 秒内不能再释放该技能."""
+        bucket = self.skill_cooldowns.setdefault(uid, {})
+        if seconds > 0:
+            bucket[skill] = time.time() + seconds
 
     def tend_fn(self, uid: str) -> str:
         """当前该谁出手的提示文本."""
