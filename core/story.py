@@ -31,6 +31,7 @@ STORY = _load_story()
 CHAPTERS = STORY["chapters"]
 COOLDOWN_MINUTES = STORY.get("cooldown_minutes", 30)
 NEED_PER_CHAPTER = 3          # 每章做 3 条解锁下一章
+TOTAL_QUESTS = sum(len(ch["side_quests"]) for ch in CHAPTERS)
 
 
 def story_progress(player: dict) -> dict:
@@ -80,6 +81,76 @@ def story_view(plugin, player: dict):
 
     lines += ["", "发 `做支线 <支线名>` 推进剧情"]
     return render_text_card("主线", lines), None
+
+
+def story_pending(plugin, player: dict, chapter_filter: str = ""):
+    """查看未完成支线：按章节分组列出所有还没做的支线.
+
+    chapter_filter 支持章号（如 "3"）、章节标题关键字或 "全部"；
+    已全部完成的章节不列，全部做完时提示。
+    """
+    prog = story_progress(player)
+    done = set(prog["done"])
+    level = player.get("level", 1)
+
+    want = (chapter_filter or "").strip()
+    want_all = want in ("全部", "all", "所有", "ALL", "All")
+
+    def _match(ch: dict) -> bool:
+        if want_all or not want:
+            return True
+        if want.isdigit():
+            return int(want) == ch["chapter"]
+        return want in ch["title"] or ch["title"] in want
+
+    total_pending = 0
+    groups: list[tuple[dict, list[dict]]] = []
+    matched_any = False
+    for ch in CHAPTERS:
+        if _match(ch):
+            matched_any = True
+        pending = [q for q in ch["side_quests"] if q["id"] not in done]
+        if not pending:
+            continue
+        if _match(ch):
+            groups.append((ch, pending))
+        total_pending += len(pending)
+
+    if want and not matched_any:
+        return None, f"没有找到章节「{want}」。可以发章号（如 `未完成支线 3`）或章节标题关键字。"
+
+    if total_pending == 0:
+        return None, "50 条支线全部完成，主线剧情已经通关啦！"
+
+    lines = [
+        f"{STORY['title']} · 未完成支线",
+        f"总进度：{len(done)}/50 条，待做 {total_pending} 条",
+        f"当前章节：第 {prog['chapter']} 章 · {_chapter_of(prog['chapter'])['title']}",
+        "",
+    ]
+
+    accent: list[str] = []
+    for ch, pending in groups:
+        head = f"【第 {ch['chapter']} 章 · {ch['title']}】"
+        if ch["chapter"] == prog["chapter"]:
+            head += "（当前）"
+        done_n = len(ch["side_quests"]) - len(pending)
+        head += f" 已完成 {done_n}/{len(ch['side_quests'])}"
+        lines.append(head)
+        if ch["chapter"] == prog["chapter"]:
+            accent.append(head)
+        for q in pending:
+            mark = "○"
+            note = f"需 {q['level_need']} 级"
+            if level < q["level_need"]:
+                note += f" · 你 {level} 级"
+            lines.append(f"  {mark} {q['name']}（{note}）")
+        lines.append("")
+
+    lines.append("发 `做支线 <支线名>` 推进剧情，做过的不会重复")
+    if want and not want_all:
+        lines.append("发 `未完成支线` 或 `未完成支线 全部` 看全部章节")
+    return render_text_card("未完成支线", lines, accent_lines=accent), None
 
 
 def do_side_quest(plugin, uid: str, player: dict, name: str):

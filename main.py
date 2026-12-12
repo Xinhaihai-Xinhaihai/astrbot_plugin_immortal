@@ -301,6 +301,7 @@ class ImmortalPlugin(Star):
             "",
             "【主线 · 10 章 50 支线】",
             "　主线　　　　　　　　　　｜看当前章节故事与支线清单",
+            "　未完成支线 [章号/全部]　｜按章节分组看还没做完的支线",
             "　做支线 <名>　　　　　　｜完成一条，每章 3 条解锁下一章（15 分钟冷却）",
             "",
             "【商店 · 货币 辰】",
@@ -841,6 +842,15 @@ class ImmortalPlugin(Star):
             return
         sect_system.bump_progress(self, uid, "story_quests")
         yield self._reply(event, *story.do_side_quest(self, uid, player, raw or ""))
+
+    @filter.command("未完成支线", alias={"支线列表", "任务列表", "支线一览"})
+    async def cmd_story_pending(self, event: AstrMessageEvent, raw: str = ""):
+        """未完成支线 [章号/关键字/全部]：按章节分组查看没做完的支线."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *story.story_pending(self, player, (raw or "").strip()))
 
 
     @filter.command("切磋榜", alias={"PVP榜", "pvp榜", "斗法榜", "段位榜"})
