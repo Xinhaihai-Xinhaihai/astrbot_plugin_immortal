@@ -62,6 +62,18 @@ class Economy:
     def set_of(self, char_class: str, level: int) -> list[dict]:
         return self.sets_index.get((char_class, level), [])
 
+    def craft_cfg(self, level: int) -> dict | None:
+        """按等级取锻造配置（费用/稀有度/工时），等级未开放时返回 None."""
+        lv = int(level or 1)
+        fee = self.craft["fee_by_level"].get(lv)
+        if fee is None:
+            return None
+        return {
+            "fee": fee,
+            "rarity": self.craft["rarity_by_level"].get(lv, "？"),
+            "minutes": self.craft["minutes_by_level"].get(lv, 0),
+        }
+
 
 # ---------------- 装备属性计算 ----------------
 
@@ -348,7 +360,11 @@ def mall(plugin, player: dict):
     for name, cfg in eco.enhance_materials.items():
         lines.append(f"　· {name}　{cfg['price']} 辰　{cfg['desc']}")
     lv = player.get("level", 1)
-    price = int(eco.craft["fee_by_level"][lv] * eco.buy_equip_mult)
+    cur_cfg = eco.craft_cfg(lv)
+    if cur_cfg is None:
+        # 等级未开放直购（如 10 级），按最高开放等级估价，避免 KeyError
+        cur_cfg = eco.craft_cfg(max(eco.craft["fee_by_level"]))
+    price = int(cur_cfg["fee"] * eco.buy_equip_mult)
     lines += ["【装备 · 成品直购】",
               f"　当前 {lv} 级装备每件约 {price} 辰（比自制贵 3 倍，但不用等）",
               "　购买装备 <装备名> 直接到手",
@@ -447,11 +463,18 @@ def forge_list(plugin, player: dict):
     """诺瓦德铁匠铺：制造 / 强化 / 查看装备."""
     eco = plugin.eco
     level = player.get("level", 1)
-    sets = eco.set_of(player["char_class"], level)
-    fee = eco.craft["fee_by_level"][level]
-    rar = eco.craft["rarity_by_level"][level]
+    cur = eco.craft_cfg(level)
+    if cur is None:
+        # 该等级尚未开放锻造（如满级 10 级）：不抛异常，用最高可造等级兜底并提示
+        max_lv = max(eco.craft["fee_by_level"])
+        cur = eco.craft_cfg(max_lv)
+        lv_hint = f"　⚠ Lv.{level} 暂未开放，最高可造 Lv.{max_lv}"
+    else:
+        lv_hint = ""
+    fee = cur["fee"]
+    rar = cur["rarity"]
     lines = [f"当前辰：{player.get('coins', 0)}",
-             f"【诺瓦德 · 铁匠铺】{player['char_class']} 全等级套装",
+             f"【诺瓦德 · 铁匠铺】{player['char_class']} 全等级套装{lv_hint}",
              "◉=当前可造  ○=以后再来",
              "发 查看装备材料 <套装名> 看每件要什么材料",
              "发 装备背包 看已有装备，换装备 <装备名> 换装", ""]
