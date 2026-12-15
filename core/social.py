@@ -201,19 +201,26 @@ def duel_action(plugin, uid: str, player: dict, group_id: str, kind: str, arg: s
             return None, f"你没学会「{name}」。发 `我的技能` 看看。"
         sdef = book.by_name[name]
 
-        # 特殊技能：原子之力/虚式茈，按对手最大气血 60% 造成伤害，有冷却
+        # 特殊技能（原子之力/虚式茈等通用技）：按对手最大气血百分比造成真伤，有冷却
         if "special_dmg_pct" in sdef:
+            from .systems import incoming_reduced
+            # 冷却按技能定义里的秒数扣，读的是 "cooldown_seconds" 字段
             remain = d.check_skill_cooldown(uid, name)
             if remain > 0:
                 return None, f"{name} 冷却中，还需 {remain // 60} 分 {remain % 60} 秒。"
-            raw = int(opp_stats.get("max_hp", 200) * sdef["special_dmg_pct"])
+            # 直接用 Duel 记账的对手最大气血（最准确）
+            opp_max_hp = d.max_hp.get(d.other(uid)) or 200
+            raw = int(opp_max_hp * sdef["special_dmg_pct"])
             dmg = incoming_reduced(opp_stats, raw)
             cost = sdef.get("mp_cost", 0)
+            # 蓝耗先做一次上限兜底，避免超过当前魔力上限
+            cost = min(cost, book.max_mp(player.get("level", 1)))
             if player.get("mp", 0) < cost:
-                return None, f"魔力不够，「{name}」需要 {cost}。"
-            plugin.store.update_player(uid, mp=mp - cost)
+                return None, f"魔力不够，「{name}」需要 {cost}，你现在 {player.get('mp', 0)}。"
+            plugin.store.update_player(uid, mp=player.get("mp", 0) - cost)
             d.use_skill_cooldown(uid, name, sdef.get("cooldown_seconds", 0))
-            label = f"{name}（最大气血 60% → 原始 {raw}，护甲/免伤后 {dmg}）"
+            pct = int(sdef["special_dmg_pct"] * 100)
+            label = f"{name}（最大气血 {pct}% → 原始 {raw}，护甲/免伤后 {dmg}）"
             d.hit(uid, dmg, label)
             d.check_round_limit()
             if d.finished:

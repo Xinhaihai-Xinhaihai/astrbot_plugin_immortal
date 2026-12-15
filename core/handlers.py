@@ -48,10 +48,12 @@ def skill_learn(plugin, user_id: str, player: dict, name: str) -> tuple[str | No
     s = book.by_name.get(name)
     if not s:
         return None, f"没有叫「{name}」的技能。"
-    if s["class"] != player["char_class"]:
-        return None, f"{name} 是{s['class']}的技能，你学不了。"
-    if s["element"] != player["element"]:
-        return None, f"{name} 是{s['element']}元素技能，你的元素是{player['element']}。"
+    # 通用技能不分职业、不分属性，谁都能学
+    if not s.get("universal"):
+        if s["class"] != player["char_class"]:
+            return None, f"{name} 是{s['class']}的技能，你学不了。"
+        if s["element"] != player["element"]:
+            return None, f"{name} 是{s['element']}元素技能，你的元素是{player['element']}。"
     level = player.get("level", 1)
     if s["learn_level"] > level:
         return None, f"{name} 需要 {s['learn_level']} 级才能学，你现在 {level} 级。"
@@ -64,7 +66,7 @@ def skill_learn(plugin, user_id: str, player: dict, name: str) -> tuple[str | No
     plugin.store.learn_skill(user_id, name)
     return render_text_card("习得新技能", [
         f"技能：{name}",
-        f"元素：{s['element']} · 学习等级 {s['learn_level']}",
+        f"{'通用（不限属性）' if s.get('universal') else s['element']} · 学习等级 {s['learn_level']}",
         f"威力：{s['power']}",
         f"耗蓝：{s['mp_cost']}",
         f"技能栏：{len(learned) + 1}/{book.slots(level)}",
