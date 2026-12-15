@@ -301,6 +301,7 @@ class ImmortalPlugin(Star):
             "",
             "【主线 · 10 章 50 支线】",
             "　主线　　　　　　　　　　｜看当前章节故事与支线清单",
+            "　未完成支线 [章号/全部]　｜按章节分组看还没做完的支线",
             "　做支线 <名>　　　　　　｜完成一条，每章 3 条解锁下一章（15 分钟冷却）",
             "",
             "【商店 · 货币 辰】",
@@ -316,7 +317,8 @@ class ImmortalPlugin(Star):
             "　杂货铺 / 购买杂货 <名>　｜伍珉贤的常规材料（五档品质都有）",
             "　铁匠铺　　　　　　　　　｜本职业全等级套装一览",
             "　查看装备材料 <套装名>　｜看每件装备要什么材料",
-            "　装备背包 / 换装备 <名>　｜查看已有装备并换装",
+            "　装备背包 / 装备栏　　　｜查看身上、装备栏里的装备",
+            "　换装备 <名>　　　　　　｜从装备栏换上新装备",
             "　吃灵材 <名>　　　　　　｜灵材直接服用（同 使用材料）",
             "　制造装备 <名>　　　　　｜按等级耗时 2 分钟 ~ 24 小时",
             "　锻造进度　　　　　　　　｜查看制造进度并领取",
@@ -842,6 +844,15 @@ class ImmortalPlugin(Star):
         sect_system.bump_progress(self, uid, "story_quests")
         yield self._reply(event, *story.do_side_quest(self, uid, player, raw or ""))
 
+    @filter.command("未完成支线", alias={"支线列表", "任务列表", "支线一览", "支线未完", "待办支线"})
+    async def cmd_story_pending(self, event: AstrMessageEvent, raw: str = ""):
+        """未完成支线 [章号/关键字/全部]：按章节分组查看没做完的支线."""
+        uid, player = self._need_player(event)
+        if not player:
+            yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")
+            return
+        yield self._reply(event, *story.story_pending(self, player, (raw or "").strip()))
+
 
     @filter.command("切磋榜", alias={"PVP榜", "pvp榜", "斗法榜", "段位榜"})
     async def cmd_pvp_rank(self, event: AstrMessageEvent, raw: str = ""):
@@ -979,9 +990,9 @@ class ImmortalPlugin(Star):
             return
         yield self._reply(event, *economy.swap_equipment(self, uid, player, raw or ""))
 
-    @filter.command("装备背包", alias={"我的装备", "装备列表"})
+    @filter.command("装备背包", alias={"我的装备", "装备列表", "装备栏"})
     async def cmd_equip_bag(self, event: AstrMessageEvent):
-        """查看身上和背包里已有的装备."""
+        """查看身上、装备栏和背包里已有的装备."""
         uid, player = self._need_player(event)
         if not player:
             yield event.plain_result("你还未开启修仙之旅，发送 `开始修仙` 开始！")

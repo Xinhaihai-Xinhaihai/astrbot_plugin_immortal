@@ -5,6 +5,7 @@
 
 from __future__ import annotations
 
+from functools import lru_cache
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -28,13 +29,46 @@ EXTEND_COLOR_TOP = (233, 237, 250)
 EXTEND_COLOR_BOTTOM = (245, 246, 253)
 
 
+# 字体路径（_load_font 与字符集检测共用）
+_FONT_REGULAR = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
+_FONT_BOLD = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+
+
+@lru_cache(maxsize=4)
+def _font_cmap(path: str) -> frozenset:
+    """读取字体 cmap，返回支持的码位集合（用于剔除会渲染成方块的字符）."""
+    try:
+        from fontTools.ttLib import TTFont
+        font = TTFont(path, fontNumber=0)
+        cps = set()
+        for table in font["cmap"].tables:
+            cps.update(table.cmap)
+        font.close()
+        return frozenset(cps)
+    except Exception:
+        # 读不到字体信息时不做剔除，避免误删正常字符
+        return frozenset()
+
+
+def _drop_unsupported(text: str) -> str:
+    """去掉字体不支持的字符，防止昵称里的生僻字/装饰符渲染成方块."""
+    cmap = _font_cmap(_FONT_REGULAR) | _font_cmap(_FONT_BOLD)
+    if not cmap:
+        return text
+    return "".join(ch for ch in text if ord(ch) in cmap)
+
+
 def _load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
     """加载中文字体."""
     if bold:
-        path = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+        path = _FONT_BOLD
     else:
-        path = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
+        path = _FONT_REGULAR
     return ImageFont.truetype(path, size)
+
+
+# 不能出现在行首的收尾标点（避免“）”被挤到下一行）
+_NO_BREAK_BEFORE = "）】」』”’》〉！？，。、；：…—,.!?;:)]}"
 
 
 def _wrap(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, max_w: int) -> list[str]:
@@ -47,7 +81,7 @@ def _wrap(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, ma
         cur = ""
         for ch in raw_line:
             test = cur + ch
-            if draw.textlength(test, font=font) > max_w and cur:
+            if draw.textlength(test, font=font) > max_w and cur and ch not in _NO_BREAK_BEFORE:
                 lines.append(cur)
                 cur = ch
             else:
@@ -72,6 +106,11 @@ def _strip_emoji(text: str) -> str:
         flags=re.UNICODE,
     )
     return emoji_pattern.sub("", text).strip()
+
+
+def _clean_text(text: str) -> str:
+    """去 emoji 并剔除字体不支持的字符."""
+    return _drop_unsupported(_strip_emoji(text))
 
 
 def _load_template() -> Image.Image | None:
@@ -116,13 +155,13 @@ def _layout(template: Image.Image, title: str, body_lines: list[str],
     items: list[tuple] = []
 
     # 标题
-    items.append(("title", _strip_emoji(title), f_title, C_TITLE, x0, y))
+    items.append(("title", _clean_text(title), f_title, C_TITLE, x0, y))
     y += int(f_title.size * 1.4) + 8
     items.append(("rule", "", None, None, x0, y))
     y += 18
 
     for line in body_lines:
-        line = _strip_emoji(line)
+        line = _clean_text(line)
         if not line:
             continue
         is_section = line.startswith("【") and line.endswith("】")
@@ -186,9 +225,21 @@ def render_text_card(title: str, body_lines: list[str], accent_lines: list[str] 
     bottom_margin = int(H * _BOTTOM_MARGIN)
     canvas, new_h = _extend_canvas(template, content_bottom, bottom_margin)
 
-    draw = ImageDraw.Draw(canvas)
+    # 文字块背后垫一层半透明白底，避免压在深色背景上看不清
     x0 = int(W * _SAFE_X0)
     x1 = int(W * _SAFE_X1)
+    if items:
+        top = max(0, items[0][4] - 14)
+        bottom = min(canvas.height, content_bottom + 10)
+        overlay = Image.new("RGBA", canvas.size, (255, 255, 255, 0))
+        ImageDraw.Draw(overlay).rounded_rectangle(
+            (x0 - 26, top, x1 + 26, bottom),
+            radius=20,
+            fill=(252, 252, 255, 165),
+        )
+        canvas = Image.alpha_composite(canvas.convert("RGBA"), overlay).convert("RGB")
+
+    draw = ImageDraw.Draw(canvas)
 
     for kind, text, font, color, x, y in items:
         if kind == "rule":

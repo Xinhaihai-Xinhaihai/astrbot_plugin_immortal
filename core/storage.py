@@ -58,6 +58,8 @@ class PlayerStore:
             "last_mediate": 0,
             "last_explore": 0,
             "inventory": {},
+            "equipped": {},
+            "equip_bag": [],
         }
         self._data[user_id] = player
         self._save()
