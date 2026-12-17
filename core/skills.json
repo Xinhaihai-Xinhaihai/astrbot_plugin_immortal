@@ -11346,7 +11346,7 @@
     ],
     "通用": [
       {
-        "name": "原子之力",
+        "name": "atomic",
         "element": "雷",
         "learn_level": 10,
         "power": 1000000,

@@ -156,7 +156,7 @@ def maze_fight(plugin, user_id: str, player: dict, start_new: bool) -> tuple[str
 
     if random.randint(1, 100) <= rate:
         gain = cfg["spirit"]
-        drops = maze.roll_materials(floor_n, plugin.materials)
+        drops = maze.roll_materials(floor_n, plugin.materials, hidden_scale=1.0)
         inv = dict(player.get("inventory") or {})
         for k, v in drops.items():
             inv[k] = inv.get(k, 0) + v
@@ -259,7 +259,7 @@ def maze_sweep(plugin, user_id: str, player: dict):
         gain = cfg["spirit"]
         total_spirit += gain
         total_coins += cfg.get("coins", 0)
-        for k, v in maze.roll_materials(f, plugin.materials).items():
+        for k, v in maze.roll_materials(f, plugin.materials, hidden_scale=0.3).items():
             drops_all[k] = drops_all.get(k, 0) + v
         # 扫荡也扣魔力（用最省蓝方式）
         _, mp, _ = battle_damage(book, maze, player, mp, stats)

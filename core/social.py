@@ -201,7 +201,7 @@ def duel_action(plugin, uid: str, player: dict, group_id: str, kind: str, arg: s
             return None, f"你没学会「{name}」。发 `我的技能` 看看。"
         sdef = book.by_name[name]
 
-        # 特殊技能（原子之力/虚式茈等通用技）：按对手最大气血百分比造成真伤，有冷却
+        # 特殊技能（atomic/虚式茈等通用技）：按对手最大气血百分比造成真伤，有冷却
         if "special_dmg_pct" in sdef:
             from .systems import incoming_reduced
             # 冷却按技能定义里的秒数扣，读的是 "cooldown_seconds" 字段

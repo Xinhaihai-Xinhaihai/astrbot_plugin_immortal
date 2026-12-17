@@ -69,6 +69,14 @@ class Maze:
         self.prof_gain = data["proficiency_gain"]
         self.floors = data["floors"]
         self.max_floor = len(self.floors)
+        # 隐藏掉落：深层小概率额外产出稀有任务物品（诸天之印）
+        hd = data.get("hidden_drop") or {}
+        self.hidden = {
+            "item": hd.get("item", "诸天之印"),
+            "floor": int(hd.get("floor", 70)),
+            "rate": float(hd.get("rate", 8)),
+            "rate_per_floor": float(hd.get("rate_per_floor", 0.3)),
+        }
         self.level10_boost = data.get("level10_boost", 2.0)
         self.level10_reward_boost = data.get("level10_reward_boost", 2.0)
         battle = data.get("battle", {})
@@ -90,17 +98,23 @@ class Maze:
         # 满级加成：概率翻倍，上限 100%
         return min(100, int(round(pct * boost)))
 
-    def roll_materials(self, floor: int, materials: dict) -> dict[str, int]:
-        """按该层稀有度池随机掉落材料."""
+    def roll_materials(self, floor: int, materials: dict,
+                       hidden_scale: float = 1.0) -> dict[str, int]:
+        """按该层稀有度池随机掉落材料，深层追加隐藏掉落."""
         cfg = self.floor(floor)
         pool = [n for n, m in materials.items() if m.get("rarity") in cfg["rarity"]]
-        if not pool:
-            return {}
         lo, hi = cfg["material_kinds"]
-        kinds = random.sample(pool, min(len(pool), random.randint(lo, hi)))
+        kinds = random.sample(pool, min(len(pool), random.randint(lo, hi))) if pool else []
         # 越深掉得越多
         top = 2 + floor // 25
-        return {k: random.randint(1, top) for k in kinds}
+        drops = {k: random.randint(1, top) for k in kinds}
+        # 70 层起隐藏掉落；扫荡时按 0.3 倍概率，避免一次扫荡必出
+        h = self.hidden
+        if floor >= h["floor"] and h["item"] in materials and hidden_scale > 0:
+            rate = h["rate"] + (floor - h["floor"]) * h["rate_per_floor"]
+            if random.randint(1, 100) <= rate * hidden_scale:
+                drops[h["item"]] = drops.get(h["item"], 0) + 1
+        return drops
 
 
 def battle_damage(book: SkillBook, maze: Maze, player: dict, mp: int,
